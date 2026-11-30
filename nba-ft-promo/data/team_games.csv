@@ -7379,575 +7379,595 @@ season,source,game_id,game_date,team,team_name,opponent,role,arena,arena_home_te
 2025-26,nba_cdn,0022501199,2026-04-12,LAC,LA Clippers,GSW,Home,Intuit Dome,LAC,False,7,7,5.587,3,False,0.1143,,,False,19,17,2,5
 2025-26,nba_cdn,0022501200,2026-04-12,SAC,Sacramento Kings,POR,Away,Moda Center,POR,False,9,8,6.803,4,False,0.2871,,,False,31,23,-12,-12
 2025-26,nba_cdn,0022501200,2026-04-12,POR,Portland Trail Blazers,SAC,Home,Moda Center,POR,False,8,7,6.308,4,False,0.1759,,,False,15,12,12,12
-2026-27,espn,401909088,2026-10-20,BOS,Boston Celtics,DET,Away,Little Caesars Arena,DET,False,5,2,3.544,2,True,0.208,8.73,M. Robinson,True,21,16,6,-8
-2026-27,espn,401909088,2026-10-20,DET,Detroit Pistons,BOS,Home,Little Caesars Arena,DET,False,14,12,11.396,5,False,0.1936,,,False,32,28,-6,8
-2026-27,espn,401909089,2026-10-20,PHI,Philadelphia 76ers,NYK,Away,Madison Square Garden,NYK,False,11,8,8.995,5,False,0.1747,,,False,27,21,7,6
+2026-27,espn,401909088,2026-10-20,BOS,Boston Celtics,DET,Away,Little Caesars Arena,DET,False,5,2,3.537,2,True,0.2086,8.73,M. Robinson,True,21,16,6,-8
+2026-27,espn,401909088,2026-10-20,DET,Detroit Pistons,BOS,Home,Little Caesars Arena,DET,False,14,12,11.402,5,False,0.1918,,,False,32,28,-6,8
+2026-27,espn,401909089,2026-10-20,PHI,Philadelphia 76ers,NYK,Away,Madison Square Garden,NYK,False,11,8,8.996,5,False,0.1746,,,False,27,21,7,6
 2026-27,espn,401909089,2026-10-20,NYK,New York Knicks,PHI,Home,Madison Square Garden,NYK,False,0,0,0.0,0,False,0.0,,,False,27,19,-7,-6
-2026-27,espn,401909090,2026-10-20,OKC,Oklahoma City Thunder,SAS,Away,Frost Bank Center,SAS,False,2,1,1.59,1,False,0.0417,,,False,20,16,13,12
-2026-27,espn,401909090,2026-10-20,SAS,San Antonio Spurs,OKC,Home,Frost Bank Center,SAS,False,6,6,4.95,3,False,0.091,,,False,25,22,-13,-12
-2026-27,espn,401909091,2026-10-21,MIN,Minnesota Timberwolves,MIA,Away,Kaseya Center,MIA,False,11,6,8.462,5,True,0.2423,3.05,T. Shannon Jr.,True,29,18,18,25
-2026-27,espn,401909091,2026-10-21,MIA,Miami Heat,MIN,Home,Kaseya Center,MIA,False,10,10,7.527,4,False,0.238,,,False,26,20,-18,-25
-2026-27,espn,401909092,2026-10-21,GSW,Golden State Warriors,LAL,Away,crypto.com Arena,LAL,False,12,8,9.426,5,False,0.2132,,,True,27,21,-34,-22
-2026-27,espn,401909092,2026-10-21,LAL,Los Angeles Lakers,GSW,Home,crypto.com Arena,LAL,False,4,4,3.053,2,False,0.1411,,,False,27,24,34,22
-2026-27,espn,401909834,2026-10-21,ATL,Atlanta Hawks,ORL,Away,Kia Center,ORL,False,8,7,6.423,3,False,0.1519,,,False,36,30,-1,7
-2026-27,espn,401909834,2026-10-21,ORL,Orlando Magic,ATL,Home,Kia Center,ORL,False,2,2,1.512,0,False,0.0,,,False,39,30,1,-7
-2026-27,espn,401909835,2026-10-21,MIL,Milwaukee Bucks,WAS,Away,Capital One Arena,WAS,False,4,3,3.133,2,False,0.0935,,,False,23,19,3,-12
-2026-27,espn,401909835,2026-10-21,WAS,Washington Wizards,MIL,Home,Capital One Arena,WAS,False,7,6,5.836,3,False,0.0766,,,False,41,32,-3,12
-2026-27,espn,401909836,2026-10-21,CHA,Charlotte Hornets,BKN,Away,Barclays Center,BKN,False,5,3,4.11,2,False,0.0474,,,True,15,13,5,7
+2026-27,espn,401909090,2026-10-20,OKC,Oklahoma City Thunder,SAS,Away,Frost Bank Center,SAS,False,2,1,1.591,1,False,0.0416,,,False,20,16,13,12
+2026-27,espn,401909090,2026-10-20,SAS,San Antonio Spurs,OKC,Home,Frost Bank Center,SAS,False,6,6,4.951,3,False,0.0909,,,False,25,22,-13,-12
+2026-27,espn,401909091,2026-10-21,MIN,Minnesota Timberwolves,MIA,Away,Kaseya Center,MIA,False,11,6,8.434,5,True,0.2464,3.05,T. Shannon Jr.,True,29,18,18,25
+2026-27,espn,401909091,2026-10-21,MIA,Miami Heat,MIN,Home,Kaseya Center,MIA,False,10,10,7.56,4,False,0.2321,,,False,26,20,-18,-25
+2026-27,espn,401909092,2026-10-21,GSW,Golden State Warriors,LAL,Away,crypto.com Arena,LAL,False,12,8,9.44,5,False,0.2111,,,True,27,21,-34,-22
+2026-27,espn,401909092,2026-10-21,LAL,Los Angeles Lakers,GSW,Home,crypto.com Arena,LAL,False,4,4,3.044,2,False,0.1435,,,False,27,24,34,22
+2026-27,espn,401909834,2026-10-21,ATL,Atlanta Hawks,ORL,Away,Kia Center,ORL,False,8,7,6.417,3,False,0.1512,,,False,36,30,-1,7
+2026-27,espn,401909834,2026-10-21,ORL,Orlando Magic,ATL,Home,Kia Center,ORL,False,2,2,1.475,0,False,0.0,,,False,39,30,1,-7
+2026-27,espn,401909835,2026-10-21,MIL,Milwaukee Bucks,WAS,Away,Capital One Arena,WAS,False,4,3,3.133,2,False,0.0934,,,False,23,19,3,-12
+2026-27,espn,401909835,2026-10-21,WAS,Washington Wizards,MIL,Home,Capital One Arena,WAS,False,7,6,5.837,3,False,0.0765,,,False,41,32,-3,12
+2026-27,espn,401909836,2026-10-21,CHA,Charlotte Hornets,BKN,Away,Barclays Center,BKN,False,5,3,4.111,2,False,0.0473,,,True,15,13,5,7
 2026-27,espn,401909836,2026-10-21,BKN,Brooklyn Nets,CHA,Home,Barclays Center,BKN,False,3,2,2.406,1,False,0.0387,,,False,25,19,-5,-7
-2026-27,espn,401909837,2026-10-21,CHI,Chicago Bulls,TOR,Away,Scotiabank Arena,TOR,False,16,13,13.231,8,False,0.2377,,,True,47,34,-32,-43
-2026-27,espn,401909837,2026-10-21,TOR,Toronto Raptors,CHI,Home,Scotiabank Arena,TOR,False,8,6,6.338,3,False,0.1337,,,False,46,37,32,43
-2026-27,espn,401909838,2026-10-21,UTA,Utah Jazz,MEM,Away,FedExForum,MEM,False,12,9,9.56,6,True,0.2269,8.13,J. Hayes,True,33,22,-19,-20
-2026-27,espn,401909838,2026-10-21,MEM,Memphis Grizzlies,UTA,Home,FedExForum,MEM,False,6,4,5.144,3,False,0.0619,,,False,28,22,19,20
-2026-27,espn,401909839,2026-10-21,IND,Indiana Pacers,NOP,Away,Smoothie King Center,NOP,False,15,9,11.813,6,True,0.2592,11.82,P. Siakam,True,29,20,-6,3
-2026-27,espn,401909839,2026-10-21,NOP,New Orleans Pelicans,IND,Home,Smoothie King Center,NOP,False,9,8,7.301,3,False,0.1127,,,False,37,34,6,-3
-2026-27,espn,401909840,2026-10-21,DAL,Dallas Mavericks,HOU,Away,Toyota Center (Houston),HOU,False,13,8,10.083,4,False,0.2574,,,True,26,17,-24,-18
-2026-27,espn,401909840,2026-10-21,HOU,Houston Rockets,DAL,Home,Toyota Center (Houston),HOU,False,3,2,2.459,1,False,0.0176,,,False,25,18,24,18
-2026-27,espn,401909841,2026-10-21,PHX,Phoenix Suns,POR,Away,Moda Center,POR,False,5,3,3.645,2,False,0.1633,,,False,23,17,-41,-41
-2026-27,espn,401909841,2026-10-21,POR,Portland Trail Blazers,PHX,Home,Moda Center,POR,False,1,1,0.742,0,False,0.0,,,False,18,15,41,41
-2026-27,espn,401909842,2026-10-21,SAC,Sacramento Kings,LAC,Away,Intuit Dome,LAC,False,6,3,4.42,3,True,0.2213,8.68,Z. LaVine,True,28,16,-23,-25
-2026-27,espn,401909842,2026-10-21,LAC,LA Clippers,SAC,Home,Intuit Dome,LAC,False,4,3,3.255,2,False,0.0714,,,False,31,21,23,25
-2026-27,espn,401909093,2026-10-22,CLE,Cleveland Cavaliers,PHI,Away,Xfinity Mobile Arena,PHI,False,6,4,4.914,3,True,0.0998,1.32,D. Mitchell,True,28,21,8,-8
-2026-27,espn,401909093,2026-10-22,PHI,Philadelphia 76ers,CLE,Home,Xfinity Mobile Arena,PHI,False,5,5,4.112,2,False,0.0756,,,False,30,23,-8,8
-2026-27,espn,401909094,2026-10-22,DEN,Denver Nuggets,OKC,Away,Paycom Center,OKC,False,8,4,6.776,4,False,0.0924,,,False,22,14,-6,-12
-2026-27,espn,401909094,2026-10-22,OKC,Oklahoma City Thunder,DEN,Home,Paycom Center,OKC,False,4,4,3.075,2,False,0.1044,,,False,14,13,6,12
-2026-27,espn,401909095,2026-10-23,NYK,New York Knicks,BOS,Away,TD Garden,BOS,False,7,4,5.82,3,True,0.0726,0.06,J. Brunson,True,21,15,-10,-4
+2026-27,espn,401909837,2026-10-21,CHI,Chicago Bulls,TOR,Away,Scotiabank Arena,TOR,False,16,13,13.232,8,False,0.2376,,,True,47,34,-32,-43
+2026-27,espn,401909837,2026-10-21,TOR,Toronto Raptors,CHI,Home,Scotiabank Arena,TOR,False,8,6,6.306,3,False,0.1367,,,False,46,37,32,43
+2026-27,espn,401909838,2026-10-21,UTA,Utah Jazz,MEM,Away,FedExForum,MEM,False,12,9,9.491,6,True,0.2385,8.13,J. Hayes,True,33,22,-19,-20
+2026-27,espn,401909838,2026-10-21,MEM,Memphis Grizzlies,UTA,Home,FedExForum,MEM,False,6,4,5.15,3,False,0.0612,,,False,28,22,19,20
+2026-27,espn,401909839,2026-10-21,IND,Indiana Pacers,NOP,Away,Smoothie King Center,NOP,False,15,9,11.815,6,True,0.259,11.82,P. Siakam,True,29,20,-6,3
+2026-27,espn,401909839,2026-10-21,NOP,New Orleans Pelicans,IND,Home,Smoothie King Center,NOP,False,9,8,7.322,3,False,0.1125,,,False,37,34,6,-3
+2026-27,espn,401909840,2026-10-21,DAL,Dallas Mavericks,HOU,Away,Toyota Center (Houston),HOU,False,13,8,10.084,4,False,0.2572,,,True,26,17,-24,-18
+2026-27,espn,401909840,2026-10-21,HOU,Houston Rockets,DAL,Home,Toyota Center (Houston),HOU,False,3,2,2.46,1,False,0.0176,,,False,25,18,24,18
+2026-27,espn,401909841,2026-10-21,PHX,Phoenix Suns,POR,Away,Moda Center,POR,False,5,3,3.646,2,False,0.1631,,,False,23,17,-41,-41
+2026-27,espn,401909841,2026-10-21,POR,Portland Trail Blazers,PHX,Home,Moda Center,POR,False,1,1,0.743,0,False,0.0,,,False,18,15,41,41
+2026-27,espn,401909842,2026-10-21,SAC,Sacramento Kings,LAC,Away,Intuit Dome,LAC,False,6,3,4.472,3,True,0.2033,8.68,Z. LaVine,True,28,16,-23,-25
+2026-27,espn,401909842,2026-10-21,LAC,LA Clippers,SAC,Home,Intuit Dome,LAC,False,4,3,3.261,2,False,0.0706,,,False,31,21,23,25
+2026-27,espn,401909093,2026-10-22,CLE,Cleveland Cavaliers,PHI,Away,Xfinity Mobile Arena,PHI,False,6,4,4.909,3,True,0.1007,1.32,D. Mitchell,True,28,21,8,-8
+2026-27,espn,401909093,2026-10-22,PHI,Philadelphia 76ers,CLE,Home,Xfinity Mobile Arena,PHI,False,5,5,4.112,2,False,0.0755,,,False,30,23,-8,8
+2026-27,espn,401909094,2026-10-22,DEN,Denver Nuggets,OKC,Away,Paycom Center,OKC,False,8,4,6.814,4,False,0.0871,,,False,22,14,-6,-12
+2026-27,espn,401909094,2026-10-22,OKC,Oklahoma City Thunder,DEN,Home,Paycom Center,OKC,False,4,4,3.075,2,False,0.1043,,,False,14,13,6,12
+2026-27,espn,401909095,2026-10-23,NYK,New York Knicks,BOS,Away,TD Garden,BOS,False,7,4,5.819,3,True,0.0717,0.06,J. Brunson,True,21,15,-10,-4
 2026-27,espn,401909095,2026-10-23,BOS,Boston Celtics,NYK,Home,TD Garden,BOS,False,3,2,2.342,1,False,0.0229,,,False,16,12,10,4
-2026-27,espn,401909096,2026-10-23,HOU,Houston Rockets,SAS,Away,Moody Center,SAS,False,11,10,8.4,4,False,0.2145,,,False,31,28,4,4
+2026-27,espn,401909096,2026-10-23,HOU,Houston Rockets,SAS,Away,Moody Center,SAS,False,11,10,8.401,4,False,0.2144,,,False,31,28,4,4
 2026-27,espn,401909096,2026-10-23,SAS,San Antonio Spurs,HOU,Home,Moody Center,SAS,False,6,5,4.997,2,False,0.0539,,,False,25,18,-4,-4
-2026-27,espn,401909843,2026-10-23,ATL,Atlanta Hawks,CHA,Away,Spectrum Center,CHA,False,4,1,2.968,2,True,0.1294,7.3,A. Newell,True,22,14,35,47
-2026-27,espn,401909843,2026-10-23,CHA,Charlotte Hornets,ATL,Home,Spectrum Center,CHA,False,5,4,3.915,2,False,0.0856,,,False,12,10,-35,-47
-2026-27,espn,401909844,2026-10-23,DAL,Dallas Mavericks,IND,Away,Gainbridge Fieldhouse,IND,False,2,1,1.486,1,False,0.0657,,,False,23,19,22,16
-2026-27,espn,401909844,2026-10-23,IND,Indiana Pacers,DAL,Home,Gainbridge Fieldhouse,IND,False,11,7,8.703,4,True,0.2346,4.38,J. Slawson,True,28,20,-22,-16
-2026-27,espn,401909845,2026-10-23,MIN,Minnesota Timberwolves,ORL,Away,Kia Center,ORL,False,17,9,11.843,8,True,0.6254,5.38,J. Kuminga,True,30,17,26,22
-2026-27,espn,401909845,2026-10-23,ORL,Orlando Magic,MIN,Home,Kia Center,ORL,False,5,3,3.968,2,False,0.0822,,,False,19,11,-26,-22
-2026-27,espn,401909846,2026-10-23,TOR,Toronto Raptors,WAS,Away,Capital One Arena,WAS,False,8,6,6.091,3,False,0.1672,,,False,21,17,4,10
-2026-27,espn,401909846,2026-10-23,WAS,Washington Wizards,TOR,Home,Capital One Arena,WAS,False,10,8,7.908,5,False,0.2055,,,False,35,30,-4,-10
-2026-27,espn,401909847,2026-10-23,DET,Detroit Pistons,MIA,Away,Kaseya Center,MIA,False,7,6,6.003,3,False,0.0773,,,False,20,16,23,17
-2026-27,espn,401909847,2026-10-23,MIA,Miami Heat,DET,Home,Kaseya Center,MIA,False,6,3,4.415,2,False,0.1214,,,True,28,18,-23,-17
-2026-27,espn,401909848,2026-10-23,CHI,Chicago Bulls,MIL,Away,Fiserv Forum,MIL,False,12,11,9.288,6,False,0.2757,,,False,30,28,-2,7
-2026-27,espn,401909848,2026-10-23,MIL,Milwaukee Bucks,CHI,Home,Fiserv Forum,MIL,False,8,3,6.215,4,True,0.1891,1.87,J. Jaquez Jr.,True,26,14,2,-7
-2026-27,espn,401909849,2026-10-23,NOP,New Orleans Pelicans,UTA,Away,Delta Center,UTA,False,7,7,5.424,3,False,0.1563,,,False,27,23,4,-1
-2026-27,espn,401909849,2026-10-23,UTA,Utah Jazz,NOP,Home,Delta Center,UTA,False,13,12,9.887,6,False,0.311,,,False,33,25,-4,1
-2026-27,espn,401909850,2026-10-23,MEM,Memphis Grizzlies,GSW,Away,Chase Center,GSW,False,8,7,6.797,3,False,0.0665,,,False,22,16,-6,3
-2026-27,espn,401909850,2026-10-23,GSW,Golden State Warriors,MEM,Home,Chase Center,GSW,False,2,2,1.525,1,False,0.0564,,,False,29,26,6,-3
-2026-27,espn,401909851,2026-10-23,LAC,LA Clippers,LAL,Away,crypto.com Arena,LAL,False,6,4,5.127,3,False,0.0622,,,False,25,19,-13,-8
-2026-27,espn,401909851,2026-10-23,LAL,Los Angeles Lakers,LAC,Home,crypto.com Arena,LAL,False,4,4,2.818,2,False,0.1761,,,False,25,19,13,8
-2026-27,espn,401909852,2026-10-23,POR,Portland Trail Blazers,SAC,Away,Golden 1 Center,SAC,False,8,7,5.956,4,False,0.2629,,,False,30,22,13,8
-2026-27,espn,401909852,2026-10-23,SAC,Sacramento Kings,POR,Home,Golden 1 Center,SAC,False,6,6,4.85,1,False,0.0641,,,False,30,28,-13,-8
-2026-27,espn,401909853,2026-10-24,MIA,Miami Heat,CHA,Away,Spectrum Center,CHA,False,6,6,4.468,2,False,0.1269,,,False,25,23,-21,-5
-2026-27,espn,401909853,2026-10-24,CHA,Charlotte Hornets,MIA,Home,Spectrum Center,CHA,False,11,10,9.524,5,False,0.0915,,,False,25,23,21,5
-2026-27,espn,401909854,2026-10-24,BKN,Brooklyn Nets,CLE,Away,Rocket Arena,CLE,False,7,6,5.53,3,False,0.1321,,,False,27,23,-16,-4
-2026-27,espn,401909854,2026-10-24,CLE,Cleveland Cavaliers,BKN,Home,Rocket Arena,CLE,False,15,11,12.172,6,False,0.2525,,,True,38,29,16,4
-2026-27,espn,401909855,2026-10-24,MIL,Milwaukee Bucks,PHI,Away,Xfinity Mobile Arena,PHI,False,4,3,2.989,1,False,0.0605,,,False,28,21,-10,-11
-2026-27,espn,401909855,2026-10-24,PHI,Philadelphia 76ers,MIL,Home,Xfinity Mobile Arena,PHI,False,9,6,7.369,4,True,0.1735,3.3,D. Wade,True,34,28,10,11
-2026-27,espn,401909856,2026-10-24,HOU,Houston Rockets,ATL,Away,State Farm Arena,ATL,False,4,3,3.197,2,False,0.0886,,,False,23,21,11,7
-2026-27,espn,401909856,2026-10-24,ATL,Atlanta Hawks,HOU,Home,State Farm Arena,ATL,False,10,8,7.985,5,False,0.1974,,,False,21,15,-11,-7
+2026-27,espn,401909843,2026-10-23,ATL,Atlanta Hawks,CHA,Away,Spectrum Center,CHA,False,4,1,2.969,2,True,0.1292,7.3,A. Newell,True,22,14,35,47
+2026-27,espn,401909843,2026-10-23,CHA,Charlotte Hornets,ATL,Home,Spectrum Center,CHA,False,5,4,3.916,2,False,0.0855,,,False,12,10,-35,-47
+2026-27,espn,401909844,2026-10-23,DAL,Dallas Mavericks,IND,Away,Gainbridge Fieldhouse,IND,False,2,1,1.486,1,False,0.0656,,,False,23,19,22,16
+2026-27,espn,401909844,2026-10-23,IND,Indiana Pacers,DAL,Home,Gainbridge Fieldhouse,IND,False,11,7,8.704,4,True,0.2345,4.38,J. Slawson,True,28,20,-22,-16
+2026-27,espn,401909845,2026-10-23,MIN,Minnesota Timberwolves,ORL,Away,Kia Center,ORL,False,17,9,11.835,8,True,0.6303,5.38,J. Kuminga,True,30,17,26,22
+2026-27,espn,401909845,2026-10-23,ORL,Orlando Magic,MIN,Home,Kia Center,ORL,False,5,3,3.937,2,False,0.0811,,,False,19,11,-26,-22
+2026-27,espn,401909846,2026-10-23,TOR,Toronto Raptors,WAS,Away,Capital One Arena,WAS,False,8,6,6.085,3,False,0.1685,,,False,21,17,4,10
+2026-27,espn,401909846,2026-10-23,WAS,Washington Wizards,TOR,Home,Capital One Arena,WAS,False,10,8,7.909,5,False,0.2053,,,False,35,30,-4,-10
+2026-27,espn,401909847,2026-10-23,DET,Detroit Pistons,MIA,Away,Kaseya Center,MIA,False,7,6,6.004,3,False,0.0773,,,False,20,16,23,17
+2026-27,espn,401909847,2026-10-23,MIA,Miami Heat,DET,Home,Kaseya Center,MIA,False,6,3,4.41,2,False,0.1244,,,True,28,18,-23,-17
+2026-27,espn,401909848,2026-10-23,CHI,Chicago Bulls,MIL,Away,Fiserv Forum,MIL,False,12,11,9.289,6,False,0.2755,,,False,30,28,-2,7
+2026-27,espn,401909848,2026-10-23,MIL,Milwaukee Bucks,CHI,Home,Fiserv Forum,MIL,False,8,3,6.216,4,True,0.1889,1.87,J. Jaquez Jr.,True,26,14,2,-7
+2026-27,espn,401909849,2026-10-23,NOP,New Orleans Pelicans,UTA,Away,Delta Center,UTA,False,7,7,5.413,3,False,0.1563,,,False,27,23,4,-1
+2026-27,espn,401909849,2026-10-23,UTA,Utah Jazz,NOP,Home,Delta Center,UTA,False,13,12,9.827,6,False,0.3186,,,False,33,25,-4,1
+2026-27,espn,401909850,2026-10-23,MEM,Memphis Grizzlies,GSW,Away,Chase Center,GSW,False,8,7,6.8,3,False,0.0664,,,False,22,16,-6,3
+2026-27,espn,401909850,2026-10-23,GSW,Golden State Warriors,MEM,Home,Chase Center,GSW,False,2,2,1.524,1,False,0.0565,,,False,29,26,6,-3
+2026-27,espn,401909851,2026-10-23,LAC,LA Clippers,LAL,Away,crypto.com Arena,LAL,False,6,4,5.104,3,False,0.0656,,,False,25,19,-13,-8
+2026-27,espn,401909851,2026-10-23,LAL,Los Angeles Lakers,LAC,Home,crypto.com Arena,LAL,False,4,4,2.812,2,False,0.1782,,,False,25,19,13,8
+2026-27,espn,401909852,2026-10-23,POR,Portland Trail Blazers,SAC,Away,Golden 1 Center,SAC,False,8,7,5.928,4,False,0.2713,,,False,30,22,13,8
+2026-27,espn,401909852,2026-10-23,SAC,Sacramento Kings,POR,Home,Golden 1 Center,SAC,False,6,6,4.903,1,False,0.0562,,,False,30,28,-13,-8
+2026-27,espn,401909853,2026-10-24,MIA,Miami Heat,CHA,Away,Spectrum Center,CHA,False,6,6,4.457,2,False,0.1283,,,False,25,23,-21,-5
+2026-27,espn,401909853,2026-10-24,CHA,Charlotte Hornets,MIA,Home,Spectrum Center,CHA,False,11,10,9.525,5,False,0.0914,,,False,25,23,21,5
+2026-27,espn,401909854,2026-10-24,BKN,Brooklyn Nets,CLE,Away,Rocket Arena,CLE,False,7,6,5.531,3,False,0.132,,,False,27,23,-16,-4
+2026-27,espn,401909854,2026-10-24,CLE,Cleveland Cavaliers,BKN,Home,Rocket Arena,CLE,False,15,11,12.151,6,False,0.2564,,,True,38,29,16,4
+2026-27,espn,401909855,2026-10-24,MIL,Milwaukee Bucks,PHI,Away,Xfinity Mobile Arena,PHI,False,4,3,2.99,1,False,0.0604,,,False,28,21,-10,-11
+2026-27,espn,401909855,2026-10-24,PHI,Philadelphia 76ers,MIL,Home,Xfinity Mobile Arena,PHI,False,9,6,7.37,4,True,0.1734,3.3,D. Wade,True,34,28,10,11
+2026-27,espn,401909856,2026-10-24,HOU,Houston Rockets,ATL,Away,State Farm Arena,ATL,False,4,3,3.197,2,False,0.0885,,,False,23,21,11,7
+2026-27,espn,401909856,2026-10-24,ATL,Atlanta Hawks,HOU,Home,State Farm Arena,ATL,False,10,8,7.932,5,False,0.2056,,,False,21,15,-11,-7
 2026-27,espn,401909857,2026-10-24,WAS,Washington Wizards,CHI,Away,United Center,CHI,False,10,10,8.381,4,False,0.0973,,,False,28,24,15,4
-2026-27,espn,401909857,2026-10-24,CHI,Chicago Bulls,WAS,Home,United Center,CHI,False,10,9,7.643,3,False,0.2083,,,False,30,28,-15,-4
-2026-27,espn,401909858,2026-10-24,SAS,San Antonio Spurs,DAL,Away,American Airlines Center,DAL,False,5,4,3.925,2,False,0.0866,,,False,16,11,3,16
+2026-27,espn,401909857,2026-10-24,CHI,Chicago Bulls,WAS,Home,United Center,CHI,False,10,9,7.644,3,False,0.2082,,,False,30,28,-15,-4
+2026-27,espn,401909858,2026-10-24,SAS,San Antonio Spurs,DAL,Away,American Airlines Center,DAL,False,5,4,3.955,2,False,0.0822,,,False,16,11,3,16
 2026-27,espn,401909858,2026-10-24,DAL,Dallas Mavericks,SAS,Home,American Airlines Center,DAL,False,0,0,0.0,0,False,0.0,,,False,8,5,-3,-16
-2026-27,espn,401909859,2026-10-24,NOP,New Orleans Pelicans,DEN,Away,Ball Arena,DEN,False,11,9,8.599,5,False,0.2162,,,False,30,24,19,-6
-2026-27,espn,401909859,2026-10-24,DEN,Denver Nuggets,NOP,Home,Ball Arena,DEN,False,11,8,9.059,5,False,0.1708,,,False,39,30,-19,6
-2026-27,espn,401909860,2026-10-24,GSW,Golden State Warriors,PHX,Away,Mortgage Matchup Center,PHX,False,7,4,5.694,3,True,0.1039,11.17,B. Williams,True,32,23,-10,-9
-2026-27,espn,401909860,2026-10-24,PHX,Phoenix Suns,GSW,Home,Mortgage Matchup Center,PHX,False,4,3,3.28,1,False,0.0376,,,False,22,17,10,9
-2026-27,espn,401909861,2026-10-25,LAL,Los Angeles Lakers,UTA,Away,Delta Center,UTA,False,14,10,12.169,6,True,0.1176,5.07,S. Mamukelashvili,True,38,32,3,9
-2026-27,espn,401909861,2026-10-25,UTA,Utah Jazz,LAL,Home,Delta Center,UTA,False,8,6,6.381,4,False,0.1578,,,False,27,21,-3,-9
-2026-27,espn,401909862,2026-10-25,IND,Indiana Pacers,BKN,Away,Barclays Center,BKN,False,9,6,7.133,4,False,0.1709,,,False,22,17,22,27
-2026-27,espn,401909862,2026-10-25,BKN,Brooklyn Nets,IND,Home,Barclays Center,BKN,False,7,4,5.282,3,True,0.1675,7.15,D. Powell,True,37,26,-22,-27
-2026-27,espn,401909863,2026-10-25,ORL,Orlando Magic,NYK,Away,Madison Square Garden,NYK,False,13,11,10.635,6,False,0.1841,,,False,21,17,-4,9
-2026-27,espn,401909863,2026-10-25,NYK,New York Knicks,ORL,Home,Madison Square Garden,NYK,False,10,6,8.3,4,True,0.106,1.87,J. Brunson,True,24,17,4,-9
-2026-27,espn,401909864,2026-10-25,TOR,Toronto Raptors,MIN,Away,Target Center,MIN,False,9,6,6.761,3,True,0.2008,10.22,R. Barrett,True,21,14,-28,-23
-2026-27,espn,401909864,2026-10-25,MIN,Minnesota Timberwolves,TOR,Home,Target Center,MIN,False,6,5,4.626,2,False,0.1378,,,False,25,16,28,23
-2026-27,espn,401909865,2026-10-25,LAC,LA Clippers,OKC,Away,Paycom Center,OKC,False,6,3,4.53,2,True,0.1409,6.82,I. Jackson,True,15,12,-1,-7
-2026-27,espn,401909865,2026-10-25,OKC,Oklahoma City Thunder,LAC,Home,Paycom Center,OKC,False,13,12,10.589,6,False,0.1886,,,False,17,16,1,7
-2026-27,espn,401909866,2026-10-25,DET,Detroit Pistons,PHI,Away,Xfinity Mobile Arena,PHI,False,9,6,7.311,4,True,0.1431,9.1,P. Reed,True,25,16,10,13
+2026-27,espn,401909859,2026-10-24,NOP,New Orleans Pelicans,DEN,Away,Ball Arena,DEN,False,11,9,8.567,5,False,0.2212,,,False,30,24,19,-6
+2026-27,espn,401909859,2026-10-24,DEN,Denver Nuggets,NOP,Home,Ball Arena,DEN,False,11,8,9.095,5,False,0.1657,,,False,39,30,-19,6
+2026-27,espn,401909860,2026-10-24,GSW,Golden State Warriors,PHX,Away,Mortgage Matchup Center,PHX,False,7,4,5.711,3,True,0.102,11.17,B. Williams,True,32,23,-10,-9
+2026-27,espn,401909860,2026-10-24,PHX,Phoenix Suns,GSW,Home,Mortgage Matchup Center,PHX,False,4,3,3.268,1,False,0.0429,,,False,22,17,10,9
+2026-27,espn,401909861,2026-10-25,LAL,Los Angeles Lakers,UTA,Away,Delta Center,UTA,False,14,10,12.147,6,True,0.1207,5.07,S. Mamukelashvili,True,38,32,3,9
+2026-27,espn,401909861,2026-10-25,UTA,Utah Jazz,LAL,Home,Delta Center,UTA,False,8,6,6.349,4,False,0.164,,,False,27,21,-3,-9
+2026-27,espn,401909862,2026-10-25,IND,Indiana Pacers,BKN,Away,Barclays Center,BKN,False,9,6,7.134,4,False,0.1707,,,False,22,17,22,27
+2026-27,espn,401909862,2026-10-25,BKN,Brooklyn Nets,IND,Home,Barclays Center,BKN,False,7,4,5.283,3,True,0.1673,7.15,D. Powell,True,37,26,-22,-27
+2026-27,espn,401909863,2026-10-25,ORL,Orlando Magic,NYK,Away,Madison Square Garden,NYK,False,13,11,10.723,6,False,0.171,,,False,21,17,-4,9
+2026-27,espn,401909863,2026-10-25,NYK,New York Knicks,ORL,Home,Madison Square Garden,NYK,False,10,6,8.299,4,True,0.1057,1.87,J. Brunson,True,24,17,4,-9
+2026-27,espn,401909864,2026-10-25,TOR,Toronto Raptors,MIN,Away,Target Center,MIN,False,9,6,6.736,3,True,0.2006,10.22,R. Barrett,True,21,14,-28,-23
+2026-27,espn,401909864,2026-10-25,MIN,Minnesota Timberwolves,TOR,Home,Target Center,MIN,False,6,5,4.651,2,False,0.1329,,,False,25,16,28,23
+2026-27,espn,401909865,2026-10-25,LAC,LA Clippers,OKC,Away,Paycom Center,OKC,False,6,3,4.51,2,True,0.1442,6.82,I. Jackson,True,15,12,-1,-7
+2026-27,espn,401909865,2026-10-25,OKC,Oklahoma City Thunder,LAC,Home,Paycom Center,OKC,False,13,12,10.591,6,False,0.1885,,,False,17,16,1,7
+2026-27,espn,401909866,2026-10-25,DET,Detroit Pistons,PHI,Away,Xfinity Mobile Arena,PHI,False,9,6,7.32,4,True,0.1411,9.1,P. Reed,True,25,16,10,13
 2026-27,espn,401909866,2026-10-25,PHI,Philadelphia 76ers,DET,Home,Xfinity Mobile Arena,PHI,False,4,3,3.479,2,False,0.0336,,,False,23,14,-10,-13
-2026-27,espn,401909867,2026-10-25,MEM,Memphis Grizzlies,SAC,Away,Golden 1 Center,SAC,False,4,4,3.489,1,False,0.0144,,,False,27,24,6,11
-2026-27,espn,401909867,2026-10-25,SAC,Sacramento Kings,MEM,Home,Golden 1 Center,SAC,False,2,1,1.391,1,False,0.0,,,False,22,14,-6,-11
+2026-27,espn,401909867,2026-10-25,MEM,Memphis Grizzlies,SAC,Away,Golden 1 Center,SAC,False,4,4,3.505,1,False,0.0137,,,False,27,24,6,11
+2026-27,espn,401909867,2026-10-25,SAC,Sacramento Kings,MEM,Home,Golden 1 Center,SAC,False,2,1,1.429,1,False,0.0,,,False,22,14,-6,-11
 2026-27,espn,401909868,2026-10-26,WAS,Washington Wizards,CHA,Away,Spectrum Center,CHA,False,0,0,0.0,0,False,0.0,,,False,15,12,-12,-7
-2026-27,espn,401909868,2026-10-26,CHA,Charlotte Hornets,WAS,Home,Spectrum Center,CHA,False,7,5,5.992,3,False,0.0444,,,True,17,14,12,7
-2026-27,espn,401909869,2026-10-26,MIN,Minnesota Timberwolves,CLE,Away,Rocket Arena,CLE,False,2,1,1.35,1,False,0.1055,,,False,23,14,0,-2
+2026-27,espn,401909868,2026-10-26,CHA,Charlotte Hornets,WAS,Home,Spectrum Center,CHA,False,7,5,5.992,3,False,0.0443,,,True,17,14,12,7
+2026-27,espn,401909869,2026-10-26,MIN,Minnesota Timberwolves,CLE,Away,Rocket Arena,CLE,False,2,1,1.365,1,False,0.1007,,,False,23,14,0,-2
 2026-27,espn,401909869,2026-10-26,CLE,Cleveland Cavaliers,MIN,Home,Rocket Arena,CLE,False,0,0,0.0,0,False,0.0,,,False,23,17,0,2
-2026-27,espn,401909870,2026-10-26,CHI,Chicago Bulls,BOS,Away,TD Garden,BOS,False,9,4,7.062,4,True,0.1975,9.18,N. Essengue,True,31,21,-30,-35
-2026-27,espn,401909870,2026-10-26,BOS,Boston Celtics,CHI,Home,TD Garden,BOS,False,11,9,7.94,5,False,0.3443,,,True,29,21,30,35
-2026-27,espn,401909871,2026-10-26,DAL,Dallas Mavericks,MIA,Away,Kaseya Center,MIA,False,4,3,2.94,1,False,0.11,,,False,14,13,-1,4
-2026-27,espn,401909871,2026-10-26,MIA,Miami Heat,DAL,Home,Kaseya Center,MIA,False,8,5,6.42,4,False,0.155,,,True,25,14,1,-4
-2026-27,espn,401909872,2026-10-26,IND,Indiana Pacers,MIL,Away,Fiserv Forum,MIL,False,11,8,8.582,5,False,0.2347,,,True,18,11,1,-8
-2026-27,espn,401909872,2026-10-26,MIL,Milwaukee Bucks,IND,Home,Fiserv Forum,MIL,False,10,6,7.806,5,True,0.2285,2.72,T. Herro,True,21,15,-1,8
-2026-27,espn,401909873,2026-10-26,PHX,Phoenix Suns,OKC,Away,Paycom Center,OKC,False,5,5,3.758,2,False,0.1568,,,False,25,18,-14,-11
-2026-27,espn,401909873,2026-10-26,OKC,Oklahoma City Thunder,PHX,Home,Paycom Center,OKC,False,17,13,13.106,7,False,0.3579,,,False,29,25,14,11
-2026-27,espn,401909874,2026-10-26,ATL,Atlanta Hawks,HOU,Away,Toyota Center (Houston),HOU,False,7,4,5.491,3,False,0.1365,,,False,21,15,-6,-10
-2026-27,espn,401909874,2026-10-26,HOU,Houston Rockets,ATL,Home,Toyota Center (Houston),HOU,False,8,6,6.341,3,False,0.1262,,,False,32,26,6,10
-2026-27,espn,401909875,2026-10-26,MEM,Memphis Grizzlies,UTA,Away,Delta Center,UTA,False,6,6,5.089,3,False,0.0701,,,False,22,20,13,5
-2026-27,espn,401909875,2026-10-26,UTA,Utah Jazz,MEM,Home,Delta Center,UTA,False,5,5,3.873,1,False,0.0563,,,False,25,19,-13,-5
-2026-27,espn,401909876,2026-10-26,GSW,Golden State Warriors,DEN,Away,Ball Arena,DEN,False,4,4,3.411,1,False,0.0564,,,False,21,20,16,20
-2026-27,espn,401909876,2026-10-26,DEN,Denver Nuggets,GSW,Home,Ball Arena,DEN,False,10,7,7.887,4,False,0.1677,,,False,23,20,-16,-20
+2026-27,espn,401909870,2026-10-26,CHI,Chicago Bulls,BOS,Away,TD Garden,BOS,False,9,4,7.062,4,True,0.1974,9.18,N. Essengue,True,31,21,-30,-35
+2026-27,espn,401909870,2026-10-26,BOS,Boston Celtics,CHI,Home,TD Garden,BOS,False,11,9,7.954,5,False,0.3427,,,True,29,21,30,35
+2026-27,espn,401909871,2026-10-26,DAL,Dallas Mavericks,MIA,Away,Kaseya Center,MIA,False,4,3,2.941,1,False,0.1099,,,False,14,13,-1,4
+2026-27,espn,401909871,2026-10-26,MIA,Miami Heat,DAL,Home,Kaseya Center,MIA,False,8,5,6.407,4,False,0.1579,,,True,25,14,1,-4
+2026-27,espn,401909872,2026-10-26,IND,Indiana Pacers,MIL,Away,Fiserv Forum,MIL,False,11,8,8.583,5,False,0.2346,,,True,18,11,1,-8
+2026-27,espn,401909872,2026-10-26,MIL,Milwaukee Bucks,IND,Home,Fiserv Forum,MIL,False,10,6,7.807,5,True,0.2283,2.72,T. Herro,True,21,15,-1,8
+2026-27,espn,401909873,2026-10-26,PHX,Phoenix Suns,OKC,Away,Paycom Center,OKC,False,5,5,3.734,2,False,0.1639,,,False,25,18,-14,-11
+2026-27,espn,401909873,2026-10-26,OKC,Oklahoma City Thunder,PHX,Home,Paycom Center,OKC,False,17,13,13.108,7,False,0.3577,,,False,29,25,14,11
+2026-27,espn,401909874,2026-10-26,ATL,Atlanta Hawks,HOU,Away,Toyota Center (Houston),HOU,False,7,4,5.465,3,False,0.1432,,,False,21,15,-6,-10
+2026-27,espn,401909874,2026-10-26,HOU,Houston Rockets,ATL,Home,Toyota Center (Houston),HOU,False,8,6,6.342,3,False,0.1261,,,False,32,26,6,10
+2026-27,espn,401909875,2026-10-26,MEM,Memphis Grizzlies,UTA,Away,Delta Center,UTA,False,6,6,5.095,3,False,0.0694,,,False,22,20,13,5
+2026-27,espn,401909875,2026-10-26,UTA,Utah Jazz,MEM,Home,Delta Center,UTA,False,5,5,3.873,1,False,0.0562,,,False,25,19,-13,-5
+2026-27,espn,401909876,2026-10-26,GSW,Golden State Warriors,DEN,Away,Ball Arena,DEN,False,4,4,3.41,1,False,0.0565,,,False,21,20,16,20
+2026-27,espn,401909876,2026-10-26,DEN,Denver Nuggets,GSW,Home,Ball Arena,DEN,False,10,7,7.902,4,False,0.1662,,,False,23,20,-16,-20
 2026-27,espn,401909877,2026-10-27,BKN,Brooklyn Nets,BOS,Away,TD Garden,BOS,False,4,3,3.148,2,False,0.0892,,,False,22,17,-4,-1
-2026-27,espn,401909877,2026-10-27,BOS,Boston Celtics,BKN,Home,TD Garden,BOS,False,14,10,11.166,6,True,0.2746,0.05,M. Robinson,True,38,30,4,1
-2026-27,espn,401909878,2026-10-27,DET,Detroit Pistons,NYK,Away,Madison Square Garden,NYK,False,5,3,3.959,2,False,0.0849,,,False,24,14,-25,-14
-2026-27,espn,401909878,2026-10-27,NYK,New York Knicks,DET,Home,Madison Square Garden,NYK,False,3,3,2.54,1,False,0.0251,,,False,28,23,25,14
-2026-27,espn,401909879,2026-10-27,SAC,Sacramento Kings,SAS,Away,Frost Bank Center,SAS,False,2,2,1.63,1,False,0.0342,,,False,13,10,-27,-27
-2026-27,espn,401909879,2026-10-27,SAS,San Antonio Spurs,SAC,Home,Frost Bank Center,SAS,False,5,4,3.697,2,False,0.1305,,,False,19,15,27,27
-2026-27,espn,401909880,2026-10-27,POR,Portland Trail Blazers,LAL,Away,crypto.com Arena,LAL,False,7,3,5.433,3,True,0.175,0.43,D. Avdija,True,41,26,-1,7
-2026-27,espn,401909880,2026-10-27,LAL,Los Angeles Lakers,POR,Home,crypto.com Arena,LAL,False,7,3,5.514,2,True,0.1602,1.73,W. Kessler,True,30,22,1,-7
-2026-27,espn,401909881,2026-10-28,MIA,Miami Heat,ATL,Away,State Farm Arena,ATL,False,8,5,5.835,3,False,0.1907,,,False,23,16,12,12
-2026-27,espn,401909881,2026-10-28,ATL,Atlanta Hawks,MIA,Home,State Farm Arena,ATL,False,3,1,2.259,1,False,0.0543,,,True,14,9,-12,-12
+2026-27,espn,401909877,2026-10-27,BOS,Boston Celtics,BKN,Home,TD Garden,BOS,False,14,10,11.234,6,True,0.2668,0.05,M. Robinson,True,38,30,4,1
+2026-27,espn,401909878,2026-10-27,DET,Detroit Pistons,NYK,Away,Madison Square Garden,NYK,False,5,3,3.934,2,False,0.0894,,,False,24,14,-25,-14
+2026-27,espn,401909878,2026-10-27,NYK,New York Knicks,DET,Home,Madison Square Garden,NYK,False,3,3,2.543,1,False,0.0251,,,False,28,23,25,14
+2026-27,espn,401909879,2026-10-27,SAC,Sacramento Kings,SAS,Away,Frost Bank Center,SAS,False,2,2,1.582,1,False,0.0437,,,False,13,10,-27,-27
+2026-27,espn,401909879,2026-10-27,SAS,San Antonio Spurs,SAC,Home,Frost Bank Center,SAS,False,5,4,3.734,2,False,0.1235,,,False,19,15,27,27
+2026-27,espn,401909880,2026-10-27,POR,Portland Trail Blazers,LAL,Away,crypto.com Arena,LAL,False,7,3,5.466,3,True,0.1701,0.43,D. Avdija,True,41,26,-1,7
+2026-27,espn,401909880,2026-10-27,LAL,Los Angeles Lakers,POR,Home,crypto.com Arena,LAL,False,7,3,5.509,2,True,0.1623,1.73,W. Kessler,True,30,22,1,-7
+2026-27,espn,401909881,2026-10-28,MIA,Miami Heat,ATL,Away,State Farm Arena,ATL,False,8,5,5.9,3,False,0.1803,,,False,23,16,12,12
+2026-27,espn,401909881,2026-10-28,ATL,Atlanta Hawks,MIA,Home,State Farm Arena,ATL,False,3,1,2.287,1,False,0.0484,,,True,14,9,-12,-12
 2026-27,espn,401909882,2026-10-28,WAS,Washington Wizards,CLE,Away,Rocket Arena,CLE,False,2,2,1.707,1,False,0.0215,,,False,17,15,0,-10
-2026-27,espn,401909882,2026-10-28,CLE,Cleveland Cavaliers,WAS,Home,Rocket Arena,CLE,False,4,4,3.081,2,False,0.126,,,False,22,21,0,10
+2026-27,espn,401909882,2026-10-28,CLE,Cleveland Cavaliers,WAS,Home,Rocket Arena,CLE,False,4,4,3.079,2,False,0.1261,,,False,22,21,0,10
 2026-27,espn,401909883,2026-10-28,CHA,Charlotte Hornets,DET,Away,Little Caesars Arena,DET,False,0,0,0.0,0,False,0.0,,,False,19,15,-6,-8
 2026-27,espn,401909883,2026-10-28,DET,Detroit Pistons,CHA,Home,Little Caesars Arena,DET,False,2,0,1.656,1,True,0.0296,10.53,C. Cunningham,True,20,16,6,8
-2026-27,espn,401909884,2026-10-28,PHI,Philadelphia 76ers,IND,Away,Gainbridge Fieldhouse,IND,False,12,10,10.135,5,False,0.1195,,,False,24,21,-13,5
-2026-27,espn,401909884,2026-10-28,IND,Indiana Pacers,PHI,Home,Gainbridge Fieldhouse,IND,False,10,9,7.865,5,False,0.2124,,,False,35,28,13,-5
-2026-27,espn,401909885,2026-10-28,ORL,Orlando Magic,TOR,Away,Scotiabank Arena,TOR,False,7,7,5.357,3,False,0.174,,,False,29,23,-27,-30
-2026-27,espn,401909885,2026-10-28,TOR,Toronto Raptors,ORL,Home,Scotiabank Arena,TOR,False,10,9,7.35,5,False,0.3171,,,False,31,26,27,30
-2026-27,espn,401909886,2026-10-28,NYK,New York Knicks,CHI,Away,United Center,CHI,False,4,3,3.334,2,False,0.0558,,,False,20,17,-6,6
-2026-27,espn,401909886,2026-10-28,CHI,Chicago Bulls,NYK,Home,United Center,CHI,False,4,4,3.178,2,False,0.0883,,,False,30,21,6,-6
-2026-27,espn,401909887,2026-10-28,HOU,Houston Rockets,MIL,Away,Fiserv Forum,MIL,False,3,3,2.416,1,False,0.0685,,,False,26,23,26,32
-2026-27,espn,401909887,2026-10-28,MIL,Milwaukee Bucks,HOU,Home,Fiserv Forum,MIL,False,8,6,5.985,4,False,0.2309,,,False,18,14,-26,-32
-2026-27,espn,401909888,2026-10-28,GSW,Golden State Warriors,MIN,Away,Target Center,MIN,False,14,12,12.116,6,False,0.1459,,,True,37,30,12,5
-2026-27,espn,401909888,2026-10-28,MIN,Minnesota Timberwolves,GSW,Home,Target Center,MIN,False,2,2,1.499,0,False,0.0,,,False,27,19,-12,-5
-2026-27,espn,401909889,2026-10-28,DEN,Denver Nuggets,NOP,Away,Smoothie King Center,NOP,False,4,4,3.269,2,False,0.0657,,,False,19,18,6,13
-2026-27,espn,401909889,2026-10-28,NOP,New Orleans Pelicans,DEN,Home,Smoothie King Center,NOP,False,6,5,4.792,3,False,0.1222,,,False,22,16,-6,-13
-2026-27,espn,401909890,2026-10-28,SAS,San Antonio Spurs,UTA,Away,Delta Center,UTA,False,5,4,3.987,2,False,0.0915,,,False,21,17,0,6
-2026-27,espn,401909890,2026-10-28,UTA,Utah Jazz,SAS,Home,Delta Center,UTA,False,4,4,3.239,1,False,0.0664,,,False,19,18,0,-6
-2026-27,espn,401909891,2026-10-28,OKC,Oklahoma City Thunder,DAL,Away,American Airlines Center,DAL,False,6,3,4.807,2,True,0.1146,1.88,B. Barnhizer,True,23,19,-13,-24
+2026-27,espn,401909884,2026-10-28,PHI,Philadelphia 76ers,IND,Away,Gainbridge Fieldhouse,IND,False,12,10,10.135,5,False,0.1194,,,False,24,21,-13,5
+2026-27,espn,401909884,2026-10-28,IND,Indiana Pacers,PHI,Home,Gainbridge Fieldhouse,IND,False,10,9,7.866,5,False,0.2122,,,False,35,28,13,-5
+2026-27,espn,401909885,2026-10-28,ORL,Orlando Magic,TOR,Away,Scotiabank Arena,TOR,False,7,7,5.364,3,False,0.1729,,,False,29,23,-27,-30
+2026-27,espn,401909885,2026-10-28,TOR,Toronto Raptors,ORL,Home,Scotiabank Arena,TOR,False,10,9,7.361,5,False,0.3146,,,False,31,26,27,30
+2026-27,espn,401909886,2026-10-28,NYK,New York Knicks,CHI,Away,United Center,CHI,False,4,3,3.336,2,False,0.0556,,,False,20,17,-6,6
+2026-27,espn,401909886,2026-10-28,CHI,Chicago Bulls,NYK,Home,United Center,CHI,False,4,4,3.178,2,False,0.0882,,,False,30,21,6,-6
+2026-27,espn,401909887,2026-10-28,HOU,Houston Rockets,MIL,Away,Fiserv Forum,MIL,False,3,3,2.416,1,False,0.0684,,,False,26,23,26,32
+2026-27,espn,401909887,2026-10-28,MIL,Milwaukee Bucks,HOU,Home,Fiserv Forum,MIL,False,8,6,5.985,4,False,0.2308,,,False,18,14,-26,-32
+2026-27,espn,401909888,2026-10-28,GSW,Golden State Warriors,MIN,Away,Target Center,MIN,False,14,12,12.121,6,False,0.1463,,,True,37,30,12,5
+2026-27,espn,401909888,2026-10-28,MIN,Minnesota Timberwolves,GSW,Home,Target Center,MIN,False,2,2,1.506,0,False,0.0,,,False,27,19,-12,-5
+2026-27,espn,401909889,2026-10-28,DEN,Denver Nuggets,NOP,Away,Smoothie King Center,NOP,False,4,4,3.287,2,False,0.0625,,,False,19,18,6,13
+2026-27,espn,401909889,2026-10-28,NOP,New Orleans Pelicans,DEN,Home,Smoothie King Center,NOP,False,6,5,4.77,3,False,0.1271,,,False,22,16,-6,-13
+2026-27,espn,401909890,2026-10-28,SAS,San Antonio Spurs,UTA,Away,Delta Center,UTA,False,5,4,4.017,2,False,0.0852,,,False,21,17,0,6
+2026-27,espn,401909890,2026-10-28,UTA,Utah Jazz,SAS,Home,Delta Center,UTA,False,4,4,3.167,1,False,0.082,,,False,19,18,0,-6
+2026-27,espn,401909891,2026-10-28,OKC,Oklahoma City Thunder,DAL,Away,American Airlines Center,DAL,False,6,3,4.808,2,True,0.1145,1.88,B. Barnhizer,True,23,19,-13,-24
 2026-27,espn,401909891,2026-10-28,DAL,Dallas Mavericks,OKC,Home,American Airlines Center,DAL,False,0,0,0.0,0,False,0.0,,,False,15,12,13,24
-2026-27,espn,401909892,2026-10-28,LAL,Los Angeles Lakers,LAC,Away,Intuit Dome,LAC,False,12,6,9.016,6,True,0.3288,8.37,C. Sexton,True,33,24,19,16
-2026-27,espn,401909892,2026-10-28,LAC,LA Clippers,LAL,Home,Intuit Dome,LAC,False,4,4,3.286,2,False,0.065,,,False,27,25,-19,-16
-2026-27,espn,401909893,2026-10-29,CLE,Cleveland Cavaliers,ATL,Away,State Farm Arena,ATL,False,14,10,10.681,6,False,0.3676,,,True,29,22,-7,-3
-2026-27,espn,401909893,2026-10-29,ATL,Atlanta Hawks,CLE,Home,State Farm Arena,ATL,False,2,2,1.711,1,False,0.0209,,,False,18,13,7,3
-2026-27,espn,401909894,2026-10-29,SAC,Sacramento Kings,NOP,Away,Smoothie King Center,NOP,False,6,5,4.79,3,False,0.1208,,,False,20,16,-14,-12
-2026-27,espn,401909894,2026-10-29,NOP,New Orleans Pelicans,SAC,Home,Smoothie King Center,NOP,False,7,4,5.644,2,False,0.0495,,,True,32,22,14,12
-2026-27,espn,401909895,2026-10-29,MEM,Memphis Grizzlies,POR,Away,Moda Center,POR,False,4,4,3.458,2,False,0.0369,,,False,12,12,8,21
-2026-27,espn,401909895,2026-10-29,POR,Portland Trail Blazers,MEM,Home,Moda Center,POR,False,9,6,6.732,4,True,0.2279,10.95,S. Cissoko,True,26,17,-8,-21
-2026-27,espn,401909277,2026-10-30,CHA,Charlotte Hornets,WAS,Away,Capital One Arena,WAS,False,4,1,2.908,2,True,0.1432,2.9,N. Reid,True,12,7,-20,-16
-2026-27,espn,401909277,2026-10-30,WAS,Washington Wizards,CHA,Home,Capital One Arena,WAS,False,5,4,3.949,2,False,0.084,,,False,35,29,20,16
-2026-27,espn,401909278,2026-10-30,CHI,Chicago Bulls,BOS,Away,TD Garden,BOS,False,14,7,9.896,5,True,0.3945,0.19,T. Awaka,True,40,26,-25,-14
-2026-27,espn,401909278,2026-10-30,BOS,Boston Celtics,CHI,Home,TD Garden,BOS,False,18,13,13.61,8,False,0.4685,,,True,40,31,25,14
-2026-27,espn,401909279,2026-10-30,DET,Detroit Pistons,BKN,Away,Barclays Center,BKN,False,2,0,1.606,1,True,0.0388,7.93,J. Collins,True,28,22,26,16
-2026-27,espn,401909279,2026-10-30,BKN,Brooklyn Nets,DET,Home,Barclays Center,BKN,False,5,3,3.796,2,False,0.156,,,False,26,21,-26,-16
-2026-27,espn,401909280,2026-10-30,NYK,New York Knicks,PHI,Away,Xfinity Mobile Arena,PHI,False,4,2,3.182,1,False,0.0361,,,False,14,10,-9,-5
+2026-27,espn,401909892,2026-10-28,LAL,Los Angeles Lakers,LAC,Away,Intuit Dome,LAC,False,12,6,9.011,6,True,0.3304,8.37,C. Sexton,True,33,24,19,16
+2026-27,espn,401909892,2026-10-28,LAC,LA Clippers,LAL,Home,Intuit Dome,LAC,False,4,4,3.292,2,False,0.0641,,,False,27,25,-19,-16
+2026-27,espn,401909893,2026-10-29,CLE,Cleveland Cavaliers,ATL,Away,State Farm Arena,ATL,False,14,10,10.649,6,False,0.3739,,,True,29,22,-7,-3
+2026-27,espn,401909893,2026-10-29,ATL,Atlanta Hawks,CLE,Home,State Farm Arena,ATL,False,2,2,1.723,1,False,0.0192,,,False,18,13,7,3
+2026-27,espn,401909894,2026-10-29,SAC,Sacramento Kings,NOP,Away,Smoothie King Center,NOP,False,6,5,4.828,3,False,0.1135,,,False,20,16,-14,-12
+2026-27,espn,401909894,2026-10-29,NOP,New Orleans Pelicans,SAC,Home,Smoothie King Center,NOP,False,7,4,5.721,2,False,0.0383,,,True,32,22,14,12
+2026-27,espn,401909895,2026-10-29,MEM,Memphis Grizzlies,POR,Away,Moda Center,POR,False,4,4,3.479,2,False,0.0339,,,False,12,12,8,21
+2026-27,espn,401909895,2026-10-29,POR,Portland Trail Blazers,MEM,Home,Moda Center,POR,False,9,6,6.785,4,True,0.2172,10.95,S. Cissoko,True,26,17,-8,-21
+2026-27,espn,401909277,2026-10-30,CHA,Charlotte Hornets,WAS,Away,Capital One Arena,WAS,False,4,1,2.909,2,True,0.1431,2.9,N. Reid,True,12,7,-20,-16
+2026-27,espn,401909277,2026-10-30,WAS,Washington Wizards,CHA,Home,Capital One Arena,WAS,False,5,4,3.95,2,False,0.084,,,False,35,29,20,16
+2026-27,espn,401909278,2026-10-30,CHI,Chicago Bulls,BOS,Away,TD Garden,BOS,False,14,7,9.898,5,True,0.3942,0.19,T. Awaka,True,40,26,-25,-14
+2026-27,espn,401909278,2026-10-30,BOS,Boston Celtics,CHI,Home,TD Garden,BOS,False,18,13,13.637,8,False,0.4671,,,True,40,31,25,14
+2026-27,espn,401909279,2026-10-30,DET,Detroit Pistons,BKN,Away,Barclays Center,BKN,False,2,0,1.584,1,True,0.0432,7.93,J. Collins,True,28,22,26,16
+2026-27,espn,401909279,2026-10-30,BKN,Brooklyn Nets,DET,Home,Barclays Center,BKN,False,5,3,3.796,2,False,0.1559,,,False,26,21,-26,-16
+2026-27,espn,401909280,2026-10-30,NYK,New York Knicks,PHI,Away,Xfinity Mobile Arena,PHI,False,4,2,3.178,1,False,0.0367,,,False,14,10,-9,-5
 2026-27,espn,401909280,2026-10-30,PHI,Philadelphia 76ers,NYK,Home,Xfinity Mobile Arena,PHI,False,4,3,3.479,2,False,0.0336,,,False,16,12,9,5
-2026-27,espn,401909281,2026-10-30,ORL,Orlando Magic,TOR,Away,Scotiabank Arena,TOR,False,5,5,4.063,2,False,0.0714,,,False,29,25,7,7
-2026-27,espn,401909281,2026-10-30,TOR,Toronto Raptors,ORL,Home,Scotiabank Arena,TOR,False,2,1,1.46,1,False,0.073,,,False,15,11,-7,-7
-2026-27,espn,401909282,2026-10-30,IND,Indiana Pacers,MIA,Away,Kaseya Center,MIA,False,13,9,9.832,5,False,0.3097,,,True,27,20,-15,-20
-2026-27,espn,401909282,2026-10-30,MIA,Miami Heat,IND,Home,Kaseya Center,MIA,False,3,1,2.34,1,False,0.0259,,,True,23,19,15,20
-2026-27,espn,401909283,2026-10-30,HOU,Houston Rockets,DAL,Away,American Airlines Center,DAL,False,17,11,13.787,8,True,0.2869,1.88,K. Durant,True,33,24,8,-5
-2026-27,espn,401909283,2026-10-30,DAL,Dallas Mavericks,HOU,Home,American Airlines Center,DAL,False,10,9,8.08,4,False,0.1697,,,False,27,20,-8,5
-2026-27,espn,401909284,2026-10-30,LAC,LA Clippers,MIN,Away,Target Center,MIN,False,5,5,4.195,2,False,0.042,,,False,22,19,-17,-26
-2026-27,espn,401909284,2026-10-30,MIN,Minnesota Timberwolves,LAC,Home,Target Center,MIN,False,4,2,3.046,2,False,0.1155,,,True,11,7,17,26
-2026-27,espn,401909285,2026-10-30,LAL,Los Angeles Lakers,GSW,Away,Chase Center,GSW,False,7,4,5.094,3,True,0.2607,2.75,J. LaRavia,True,24,18,-5,-17
-2026-27,espn,401909285,2026-10-30,GSW,Golden State Warriors,LAL,Home,Chase Center,GSW,False,3,2,2.373,1,False,0.0811,,,False,17,14,5,17
-2026-27,espn,401909286,2026-10-30,DEN,Denver Nuggets,PHX,Away,Mortgage Matchup Center,PHX,False,7,7,5.962,3,False,0.0834,,,False,30,23,10,7
-2026-27,espn,401909286,2026-10-30,PHX,Phoenix Suns,DEN,Home,Mortgage Matchup Center,PHX,False,4,4,3.416,2,False,0.0469,,,False,11,10,-10,-7
-2026-27,espn,401909896,2026-10-31,POR,Portland Trail Blazers,UTA,Away,Delta Center,UTA,False,10,9,7.871,5,False,0.2319,,,False,41,34,24,22
-2026-27,espn,401909896,2026-10-31,UTA,Utah Jazz,POR,Home,Delta Center,UTA,False,4,4,3.134,2,False,0.0915,,,False,26,21,-24,-22
-2026-27,espn,401909897,2026-10-31,PHI,Philadelphia 76ers,CHA,Away,Spectrum Center,CHA,False,10,9,8.399,5,False,0.1381,,,False,23,15,-6,5
+2026-27,espn,401909281,2026-10-30,ORL,Orlando Magic,TOR,Away,Scotiabank Arena,TOR,False,5,5,4.103,2,False,0.0648,,,False,29,25,7,7
+2026-27,espn,401909281,2026-10-30,TOR,Toronto Raptors,ORL,Home,Scotiabank Arena,TOR,False,2,1,1.482,1,False,0.0671,,,False,15,11,-7,-7
+2026-27,espn,401909282,2026-10-30,IND,Indiana Pacers,MIA,Away,Kaseya Center,MIA,False,13,9,9.834,5,False,0.3094,,,True,27,20,-15,-20
+2026-27,espn,401909282,2026-10-30,MIA,Miami Heat,IND,Home,Kaseya Center,MIA,False,3,1,2.354,1,False,0.0259,,,True,23,19,15,20
+2026-27,espn,401909283,2026-10-30,HOU,Houston Rockets,DAL,Away,American Airlines Center,DAL,False,17,11,13.789,8,True,0.2867,1.88,K. Durant,True,33,24,8,-5
+2026-27,espn,401909283,2026-10-30,DAL,Dallas Mavericks,HOU,Home,American Airlines Center,DAL,False,10,9,8.081,4,False,0.1696,,,False,27,20,-8,5
+2026-27,espn,401909284,2026-10-30,LAC,LA Clippers,MIN,Away,Target Center,MIN,False,5,5,4.207,2,False,0.0404,,,False,22,19,-17,-26
+2026-27,espn,401909284,2026-10-30,MIN,Minnesota Timberwolves,LAC,Home,Target Center,MIN,False,4,2,3.032,2,False,0.1179,,,True,11,7,17,26
+2026-27,espn,401909285,2026-10-30,LAL,Los Angeles Lakers,GSW,Away,Chase Center,GSW,False,7,4,5.089,3,True,0.2624,2.75,J. LaRavia,True,24,18,-5,-17
+2026-27,espn,401909285,2026-10-30,GSW,Golden State Warriors,LAL,Home,Chase Center,GSW,False,3,2,2.362,1,False,0.0842,,,False,17,14,5,17
+2026-27,espn,401909286,2026-10-30,DEN,Denver Nuggets,PHX,Away,Mortgage Matchup Center,PHX,False,7,7,5.996,3,False,0.0781,,,False,30,23,10,7
+2026-27,espn,401909286,2026-10-30,PHX,Phoenix Suns,DEN,Home,Mortgage Matchup Center,PHX,False,4,4,3.394,2,False,0.0518,,,False,11,10,-10,-7
+2026-27,espn,401909896,2026-10-31,POR,Portland Trail Blazers,UTA,Away,Delta Center,UTA,False,10,9,7.804,5,False,0.2474,,,False,41,34,24,22
+2026-27,espn,401909896,2026-10-31,UTA,Utah Jazz,POR,Home,Delta Center,UTA,False,4,4,3.135,2,False,0.0914,,,False,26,21,-24,-22
+2026-27,espn,401909897,2026-10-31,PHI,Philadelphia 76ers,CHA,Away,Spectrum Center,CHA,False,10,9,8.4,5,False,0.138,,,False,23,15,-6,5
 2026-27,espn,401909897,2026-10-31,CHA,Charlotte Hornets,PHI,Home,Spectrum Center,CHA,False,2,1,1.731,1,False,0.018,,,False,16,14,6,-5
-2026-27,espn,401909898,2026-10-31,ATL,Atlanta Hawks,NOP,Away,Smoothie King Center,NOP,False,8,8,6.366,4,False,0.1709,,,False,23,21,-18,-22
-2026-27,espn,401909898,2026-10-31,NOP,New Orleans Pelicans,ATL,Home,Smoothie King Center,NOP,False,4,4,3.242,2,False,0.0715,,,False,35,28,18,22
-2026-27,espn,401909899,2026-10-31,SAC,Sacramento Kings,MEM,Away,FedExForum,MEM,False,6,4,4.405,3,True,0.2154,11.38,P. Achiuwa,True,29,24,-28,-31
-2026-27,espn,401909899,2026-10-31,MEM,Memphis Grizzlies,SAC,Home,FedExForum,MEM,False,4,2,3.089,2,False,0.1098,,,False,27,23,28,31
+2026-27,espn,401909898,2026-10-31,ATL,Atlanta Hawks,NOP,Away,Smoothie King Center,NOP,False,8,8,6.418,4,False,0.162,,,False,23,21,-18,-22
+2026-27,espn,401909898,2026-10-31,NOP,New Orleans Pelicans,ATL,Home,Smoothie King Center,NOP,False,4,4,3.259,2,False,0.0675,,,False,35,28,18,22
+2026-27,espn,401909899,2026-10-31,SAC,Sacramento Kings,MEM,Away,FedExForum,MEM,False,6,4,4.507,3,True,0.1905,11.38,P. Achiuwa,True,29,24,-28,-31
+2026-27,espn,401909899,2026-10-31,MEM,Memphis Grizzlies,SAC,Home,FedExForum,MEM,False,4,2,3.09,2,False,0.1097,,,False,27,23,28,31
 2026-27,espn,401909900,2026-10-31,CLE,Cleveland Cavaliers,MIL,Away,Fiserv Forum,MIL,False,2,2,1.56,1,False,0.0484,,,False,18,12,33,25
 2026-27,espn,401909900,2026-10-31,MIL,Milwaukee Bucks,CLE,Home,Fiserv Forum,MIL,False,3,3,2.241,1,False,0.0608,,,False,18,12,-33,-25
-2026-27,espn,401909901,2026-10-31,MIN,Minnesota Timberwolves,SAS,Away,Frost Bank Center,SAS,False,4,4,2.834,2,False,0.1706,,,False,26,22,-5,-10
-2026-27,espn,401909901,2026-10-31,SAS,San Antonio Spurs,MIN,Home,Frost Bank Center,SAS,False,3,2,2.546,1,False,0.0224,,,False,31,25,5,10
+2026-27,espn,401909901,2026-10-31,MIN,Minnesota Timberwolves,SAS,Away,Frost Bank Center,SAS,False,4,4,2.836,2,False,0.1699,,,False,26,22,-5,-10
+2026-27,espn,401909901,2026-10-31,SAS,San Antonio Spurs,MIN,Home,Frost Bank Center,SAS,False,3,2,2.551,1,False,0.0224,,,False,31,25,5,10
 2026-27,espn,401909902,2026-10-31,OKC,Oklahoma City Thunder,HOU,Away,Toyota Center (Houston),HOU,False,3,3,2.324,1,False,0.0508,,,False,15,14,-17,-21
-2026-27,espn,401909902,2026-10-31,HOU,Houston Rockets,OKC,Home,Toyota Center (Houston),HOU,False,7,5,5.191,3,False,0.1797,,,False,23,19,17,21
-2026-27,espn,401909903,2026-11-01,BOS,Boston Celtics,ORL,Away,Kia Center,ORL,False,5,5,4.09,2,False,0.0709,,,False,26,22,3,11
-2026-27,espn,401909903,2026-11-01,ORL,Orlando Magic,BOS,Home,Kia Center,ORL,False,7,7,5.248,3,False,0.1771,,,False,19,15,-3,-11
-2026-27,espn,401909904,2026-11-01,BKN,Brooklyn Nets,IND,Away,Gainbridge Fieldhouse,IND,False,9,9,6.836,4,False,0.214,,,False,31,25,9,8
-2026-27,espn,401909904,2026-11-01,IND,Indiana Pacers,BKN,Home,Gainbridge Fieldhouse,IND,False,4,2,3.149,2,False,0.0938,,,False,30,21,-9,-8
-2026-27,espn,401909905,2026-11-01,LAC,LA Clippers,GSW,Away,Chase Center,GSW,False,6,6,4.862,2,False,0.0867,,,False,19,18,-7,-12
-2026-27,espn,401909905,2026-11-01,GSW,Golden State Warriors,LAC,Home,Chase Center,GSW,False,4,3,3.022,1,False,0.0564,,,False,14,10,7,12
-2026-27,espn,401909906,2026-11-01,TOR,Toronto Raptors,LAL,Away,crypto.com Arena,LAL,False,7,6,5.435,2,False,0.0924,,,False,25,18,-22,-6
-2026-27,espn,401909906,2026-11-01,LAL,Los Angeles Lakers,TOR,Home,crypto.com Arena,LAL,False,15,12,11.984,7,False,0.2942,,,False,32,27,22,6
+2026-27,espn,401909902,2026-10-31,HOU,Houston Rockets,OKC,Home,Toyota Center (Houston),HOU,False,7,5,5.192,3,False,0.1796,,,False,23,19,17,21
+2026-27,espn,401909903,2026-11-01,BOS,Boston Celtics,ORL,Away,Kia Center,ORL,False,5,5,4.099,2,False,0.0698,,,False,26,22,3,11
+2026-27,espn,401909903,2026-11-01,ORL,Orlando Magic,BOS,Home,Kia Center,ORL,False,7,7,5.229,3,False,0.1814,,,False,19,15,-3,-11
+2026-27,espn,401909904,2026-11-01,BKN,Brooklyn Nets,IND,Away,Gainbridge Fieldhouse,IND,False,9,9,6.837,4,False,0.2139,,,False,31,25,9,8
+2026-27,espn,401909904,2026-11-01,IND,Indiana Pacers,BKN,Home,Gainbridge Fieldhouse,IND,False,4,2,3.149,2,False,0.0937,,,False,30,21,-9,-8
+2026-27,espn,401909905,2026-11-01,LAC,LA Clippers,GSW,Away,Chase Center,GSW,False,6,6,4.858,2,False,0.0866,,,False,19,18,-7,-12
+2026-27,espn,401909905,2026-11-01,GSW,Golden State Warriors,LAC,Home,Chase Center,GSW,False,4,3,3.017,1,False,0.0565,,,False,14,10,7,12
+2026-27,espn,401909906,2026-11-01,TOR,Toronto Raptors,LAL,Away,crypto.com Arena,LAL,False,7,6,5.44,2,False,0.0947,,,False,25,18,-22,-6
+2026-27,espn,401909906,2026-11-01,LAL,Los Angeles Lakers,TOR,Home,crypto.com Arena,LAL,False,15,12,12.005,7,False,0.2929,,,False,32,27,22,6
 2026-27,espn,401909907,2026-11-02,OKC,Oklahoma City Thunder,CLE,Away,Rocket Arena,CLE,False,5,5,3.956,1,False,0.0444,,,False,23,21,6,5
-2026-27,espn,401909907,2026-11-02,CLE,Cleveland Cavaliers,OKC,Home,Rocket Arena,CLE,False,14,9,10.685,6,True,0.3461,3.85,J. Allen,True,24,14,-6,-5
-2026-27,espn,401909908,2026-11-02,DET,Detroit Pistons,CHA,Away,Spectrum Center,CHA,False,2,1,1.474,1,False,0.0691,,,False,15,12,23,33
-2026-27,espn,401909908,2026-11-02,CHA,Charlotte Hornets,DET,Home,Spectrum Center,CHA,False,4,3,3.112,1,False,0.0689,,,False,19,14,-23,-33
-2026-27,espn,401909909,2026-11-02,ATL,Atlanta Hawks,IND,Away,Gainbridge Fieldhouse,IND,False,5,3,3.853,2,False,0.103,,,False,8,5,8,4
-2026-27,espn,401909909,2026-11-02,IND,Indiana Pacers,ATL,Home,Gainbridge Fieldhouse,IND,False,11,10,8.612,4,False,0.1797,,,False,23,20,-8,-4
-2026-27,espn,401909910,2026-11-02,BKN,Brooklyn Nets,NYK,Away,Madison Square Garden,NYK,False,6,3,4.762,3,True,0.1228,1.43,K. Ellis,True,27,19,4,-13
-2026-27,espn,401909910,2026-11-02,NYK,New York Knicks,BKN,Home,Madison Square Garden,NYK,False,6,4,5.058,3,False,0.0738,,,False,29,24,-4,13
+2026-27,espn,401909907,2026-11-02,CLE,Cleveland Cavaliers,OKC,Home,Rocket Arena,CLE,False,14,9,10.639,6,True,0.356,3.85,J. Allen,True,24,14,-6,-5
+2026-27,espn,401909908,2026-11-02,DET,Detroit Pistons,CHA,Away,Spectrum Center,CHA,False,2,1,1.457,1,False,0.0737,,,False,15,12,23,33
+2026-27,espn,401909908,2026-11-02,CHA,Charlotte Hornets,DET,Home,Spectrum Center,CHA,False,4,3,3.112,1,False,0.0688,,,False,19,14,-23,-33
+2026-27,espn,401909909,2026-11-02,ATL,Atlanta Hawks,IND,Away,Gainbridge Fieldhouse,IND,False,5,3,3.858,2,False,0.1018,,,False,8,5,8,4
+2026-27,espn,401909909,2026-11-02,IND,Indiana Pacers,ATL,Home,Gainbridge Fieldhouse,IND,False,11,10,8.613,4,False,0.1794,,,False,23,20,-8,-4
+2026-27,espn,401909910,2026-11-02,BKN,Brooklyn Nets,NYK,Away,Madison Square Garden,NYK,False,6,3,4.762,3,True,0.1227,1.43,K. Ellis,True,27,19,4,-13
+2026-27,espn,401909910,2026-11-02,NYK,New York Knicks,BKN,Home,Madison Square Garden,NYK,False,6,4,5.066,3,False,0.0729,,,False,29,24,-4,13
 2026-27,espn,401909911,2026-11-02,WAS,Washington Wizards,ORL,Away,Kia Center,ORL,False,2,2,1.491,1,False,0.0648,,,False,18,14,11,9
-2026-27,espn,401909911,2026-11-02,ORL,Orlando Magic,WAS,Home,Kia Center,ORL,False,3,3,2.476,1,False,0.0305,,,False,10,9,-11,-9
-2026-27,espn,401909912,2026-11-02,CHI,Chicago Bulls,PHI,Away,Xfinity Mobile Arena,PHI,False,14,10,10.733,6,False,0.3496,,,False,32,21,-11,-19
-2026-27,espn,401909912,2026-11-02,PHI,Philadelphia 76ers,CHI,Home,Xfinity Mobile Arena,PHI,False,8,6,6.563,2,False,0.0923,,,True,27,19,11,19
-2026-27,espn,401909913,2026-11-02,SAC,Sacramento Kings,DAL,Away,American Airlines Center,DAL,False,2,2,1.624,1,False,0.0354,,,False,15,10,7,15
-2026-27,espn,401909913,2026-11-02,DAL,Dallas Mavericks,SAC,Home,American Airlines Center,DAL,False,5,5,3.855,2,False,0.1182,,,False,35,29,-7,-15
+2026-27,espn,401909911,2026-11-02,ORL,Orlando Magic,WAS,Home,Kia Center,ORL,False,3,3,2.486,1,False,0.0293,,,False,10,9,-11,-9
+2026-27,espn,401909912,2026-11-02,CHI,Chicago Bulls,PHI,Away,Xfinity Mobile Arena,PHI,False,14,10,10.734,6,False,0.3494,,,False,32,21,-11,-19
+2026-27,espn,401909912,2026-11-02,PHI,Philadelphia 76ers,CHI,Home,Xfinity Mobile Arena,PHI,False,8,6,6.564,2,False,0.0923,,,True,27,19,11,19
+2026-27,espn,401909913,2026-11-02,SAC,Sacramento Kings,DAL,Away,American Airlines Center,DAL,False,2,2,1.649,1,False,0.0308,,,False,15,10,7,15
+2026-27,espn,401909913,2026-11-02,DAL,Dallas Mavericks,SAC,Home,American Airlines Center,DAL,False,5,5,3.855,2,False,0.1181,,,False,35,29,-7,-15
 2026-27,espn,401909914,2026-11-02,NOP,New Orleans Pelicans,MEM,Away,FedExForum,MEM,False,0,0,0.0,0,False,0.0,,,False,30,25,5,1
-2026-27,espn,401909914,2026-11-02,MEM,Memphis Grizzlies,NOP,Home,FedExForum,MEM,False,8,7,6.841,3,False,0.0886,,,False,27,22,-5,-1
+2026-27,espn,401909914,2026-11-02,MEM,Memphis Grizzlies,NOP,Home,FedExForum,MEM,False,8,7,6.854,3,False,0.0838,,,False,27,22,-5,-1
 2026-27,espn,401909915,2026-11-02,MIL,Milwaukee Bucks,MIN,Away,Target Center,MIN,False,3,2,2.389,1,False,0.0321,,,False,12,9,-4,-12
-2026-27,espn,401909915,2026-11-02,MIN,Minnesota Timberwolves,MIL,Home,Target Center,MIN,False,14,8,8.284,7,True,0.7724,6.98,R. Gobert,True,26,14,4,12
+2026-27,espn,401909915,2026-11-02,MIN,Minnesota Timberwolves,MIL,Home,Target Center,MIN,False,14,8,8.21,7,True,0.7844,6.98,R. Gobert,True,26,14,4,12
 2026-27,espn,401909916,2026-11-02,BOS,Boston Celtics,HOU,Away,Toyota Center (Houston),HOU,False,2,1,1.697,0,False,0.0,,,False,20,17,-9,-16
 2026-27,espn,401909916,2026-11-02,HOU,Houston Rockets,BOS,Home,Toyota Center (Houston),HOU,False,0,0,0.0,0,False,0.0,,,False,13,9,9,16
-2026-27,espn,401909917,2026-11-02,UTA,Utah Jazz,SAS,Away,Frost Bank Center,SAS,False,12,8,8.706,6,True,0.3962,2.0,T. Bradley,True,22,17,-25,-22
-2026-27,espn,401909917,2026-11-02,SAS,San Antonio Spurs,UTA,Home,Frost Bank Center,SAS,False,4,4,3.043,2,False,0.1119,,,False,30,24,25,22
-2026-27,espn,401909918,2026-11-02,POR,Portland Trail Blazers,DEN,Away,Ball Arena,DEN,False,8,6,6.375,3,False,0.1362,,,True,21,17,-2,8
-2026-27,espn,401909918,2026-11-02,DEN,Denver Nuggets,POR,Home,Ball Arena,DEN,False,2,2,1.736,1,False,0.0175,,,False,34,29,2,-8
-2026-27,espn,401909919,2026-11-02,PHX,Phoenix Suns,GSW,Away,Chase Center,GSW,False,4,3,3.107,2,False,0.0991,,,False,30,22,0,-3
-2026-27,espn,401909919,2026-11-02,GSW,Golden State Warriors,PHX,Home,Chase Center,GSW,False,13,12,10.902,6,False,0.1916,,,False,37,31,0,3
-2026-27,espn,401909920,2026-11-02,TOR,Toronto Raptors,LAC,Away,Intuit Dome,LAC,False,26,19,19.507,12,True,0.5461,0.76,S. Barnes,True,48,31,-13,7
-2026-27,espn,401909920,2026-11-02,LAC,LA Clippers,TOR,Home,Intuit Dome,LAC,False,10,7,8.605,5,False,0.094,,,False,27,21,13,-7
-2026-27,espn,401909921,2026-11-02,MIA,Miami Heat,LAL,Away,crypto.com Arena,LAL,False,18,13,13.286,9,False,0.4965,,,False,35,25,-18,-21
-2026-27,espn,401909921,2026-11-02,LAL,Los Angeles Lakers,MIA,Home,crypto.com Arena,LAL,False,6,4,4.483,3,False,0.1961,,,False,24,17,18,21
+2026-27,espn,401909917,2026-11-02,UTA,Utah Jazz,SAS,Away,Frost Bank Center,SAS,False,12,8,8.641,6,True,0.405,2.0,T. Bradley,True,22,17,-25,-22
+2026-27,espn,401909917,2026-11-02,SAS,San Antonio Spurs,UTA,Home,Frost Bank Center,SAS,False,4,4,3.043,2,False,0.1118,,,False,30,24,25,22
+2026-27,espn,401909918,2026-11-02,POR,Portland Trail Blazers,DEN,Away,Ball Arena,DEN,False,8,6,6.378,3,False,0.1357,,,True,21,17,-2,8
+2026-27,espn,401909918,2026-11-02,DEN,Denver Nuggets,POR,Home,Ball Arena,DEN,False,2,2,1.744,1,False,0.0164,,,False,34,29,2,-8
+2026-27,espn,401909919,2026-11-02,PHX,Phoenix Suns,GSW,Away,Chase Center,GSW,False,4,3,3.016,2,False,0.1206,,,False,30,22,0,-3
+2026-27,espn,401909919,2026-11-02,GSW,Golden State Warriors,PHX,Home,Chase Center,GSW,False,13,12,10.872,6,False,0.1983,,,False,37,31,0,3
+2026-27,espn,401909920,2026-11-02,TOR,Toronto Raptors,LAC,Away,Intuit Dome,LAC,False,26,19,19.539,12,True,0.5384,0.76,S. Barnes,True,48,31,-13,7
+2026-27,espn,401909920,2026-11-02,LAC,LA Clippers,TOR,Home,Intuit Dome,LAC,False,10,7,8.587,5,False,0.0966,,,False,27,21,13,-7
+2026-27,espn,401909921,2026-11-02,MIA,Miami Heat,LAL,Away,crypto.com Arena,LAL,False,18,13,13.383,9,False,0.479,,,False,35,25,-18,-21
+2026-27,espn,401909921,2026-11-02,LAL,Los Angeles Lakers,MIA,Home,crypto.com Arena,LAL,False,6,4,4.452,3,False,0.202,,,False,24,17,18,21
 2026-27,espn,401909922,2026-11-04,PHI,Philadelphia 76ers,DET,Away,Little Caesars Arena,DET,False,8,8,6.933,4,False,0.0693,,,False,28,25,16,6
-2026-27,espn,401909922,2026-11-04,DET,Detroit Pistons,PHI,Home,Little Caesars Arena,DET,False,8,6,6.563,3,False,0.1442,,,False,23,18,-16,-6
-2026-27,espn,401909923,2026-11-04,ATL,Atlanta Hawks,WAS,Away,Capital One Arena,WAS,False,3,3,2.54,1,False,0.0209,,,False,14,11,8,15
+2026-27,espn,401909922,2026-11-04,DET,Detroit Pistons,PHI,Home,Little Caesars Arena,DET,False,8,6,6.564,3,False,0.1441,,,False,23,18,-16,-6
+2026-27,espn,401909923,2026-11-04,ATL,Atlanta Hawks,WAS,Away,Capital One Arena,WAS,False,3,3,2.552,1,False,0.0192,,,False,14,11,8,15
 2026-27,espn,401909923,2026-11-04,WAS,Washington Wizards,ATL,Home,Capital One Arena,WAS,False,5,3,3.882,2,False,0.1038,,,False,21,15,-8,-15
-2026-27,espn,401909924,2026-11-04,MIL,Milwaukee Bucks,BOS,Away,TD Garden,BOS,False,10,6,7.531,5,True,0.2979,2.1,J. Jaquez Jr.,True,19,13,-8,-7
-2026-27,espn,401909924,2026-11-04,BOS,Boston Celtics,MIL,Home,TD Garden,BOS,False,12,9,9.856,5,True,0.1524,3.83,P. George,True,25,19,8,7
-2026-27,espn,401909925,2026-11-04,CHA,Charlotte Hornets,BKN,Away,Barclays Center,BKN,False,7,6,5.889,3,False,0.0667,,,False,36,30,0,-10
-2026-27,espn,401909925,2026-11-04,BKN,Brooklyn Nets,CHA,Home,Barclays Center,BKN,False,9,6,6.739,4,False,0.2262,,,True,28,20,0,10
-2026-27,espn,401909926,2026-11-04,CHI,Chicago Bulls,NYK,Away,Madison Square Garden,NYK,False,13,9,9.918,5,False,0.3117,,,False,28,21,-34,-30
+2026-27,espn,401909924,2026-11-04,MIL,Milwaukee Bucks,BOS,Away,TD Garden,BOS,False,10,6,7.532,5,True,0.2977,2.1,J. Jaquez Jr.,True,19,13,-8,-7
+2026-27,espn,401909924,2026-11-04,BOS,Boston Celtics,MIL,Home,TD Garden,BOS,False,12,9,9.89,5,True,0.1489,3.83,P. George,True,25,19,8,7
+2026-27,espn,401909925,2026-11-04,CHA,Charlotte Hornets,BKN,Away,Barclays Center,BKN,False,7,6,5.89,3,False,0.0666,,,False,36,30,0,-10
+2026-27,espn,401909925,2026-11-04,BKN,Brooklyn Nets,CHA,Home,Barclays Center,BKN,False,9,6,6.739,4,False,0.2261,,,True,28,20,0,10
+2026-27,espn,401909926,2026-11-04,CHI,Chicago Bulls,NYK,Away,Madison Square Garden,NYK,False,13,9,9.92,5,False,0.3114,,,False,28,21,-34,-30
 2026-27,espn,401909926,2026-11-04,NYK,New York Knicks,CHI,Home,Madison Square Garden,NYK,False,0,0,0.0,0,False,0.0,,,False,37,30,34,30
 2026-27,espn,401909927,2026-11-04,IND,Indiana Pacers,MEM,Away,FedExForum,MEM,False,4,3,3.134,1,False,0.0503,,,False,17,15,-2,4
-2026-27,espn,401909927,2026-11-04,MEM,Memphis Grizzlies,IND,Home,FedExForum,MEM,False,6,4,5.032,3,False,0.0785,,,False,15,9,2,-4
-2026-27,espn,401909928,2026-11-04,UTA,Utah Jazz,NOP,Away,Smoothie King Center,NOP,False,3,2,2.451,1,False,0.0343,,,False,30,20,10,-7
-2026-27,espn,401909928,2026-11-04,NOP,New Orleans Pelicans,UTA,Home,Smoothie King Center,NOP,False,15,15,11.86,6,False,0.2447,,,False,43,39,-10,7
-2026-27,espn,401909929,2026-11-04,CLE,Cleveland Cavaliers,OKC,Away,Paycom Center,OKC,False,5,4,3.651,2,False,0.1502,,,False,19,17,-14,-8
-2026-27,espn,401909929,2026-11-04,OKC,Oklahoma City Thunder,CLE,Home,Paycom Center,OKC,False,16,13,12.603,8,False,0.3223,,,False,35,27,14,8
-2026-27,espn,401909930,2026-11-04,MIN,Minnesota Timberwolves,HOU,Away,Toyota Center (Houston),HOU,False,5,3,3.332,2,False,0.2857,,,False,19,10,-2,10
-2026-27,espn,401909930,2026-11-04,HOU,Houston Rockets,MIN,Home,Toyota Center (Houston),HOU,False,10,7,7.873,5,False,0.2202,,,False,30,24,2,-10
-2026-27,espn,401909931,2026-11-04,TOR,Toronto Raptors,DEN,Away,Ball Arena,DEN,False,8,5,5.872,4,True,0.2644,6.4,R. Barrett,True,22,15,-23,-19
-2026-27,espn,401909931,2026-11-04,DEN,Denver Nuggets,TOR,Home,Ball Arena,DEN,False,6,6,4.805,3,False,0.1215,,,False,27,23,23,19
-2026-27,espn,401909932,2026-11-04,POR,Portland Trail Blazers,PHX,Away,Mortgage Matchup Center,PHX,False,15,10,11.846,7,True,0.3017,7.65,T. Camara,True,41,30,19,13
-2026-27,espn,401909932,2026-11-04,PHX,Phoenix Suns,POR,Home,Mortgage Matchup Center,PHX,False,7,7,5.361,3,False,0.1663,,,False,31,27,-19,-13
-2026-27,espn,401909933,2026-11-04,DAL,Dallas Mavericks,SAS,Away,Frost Bank Center,SAS,False,7,5,5.515,3,False,0.1459,,,False,26,19,-10,-1
-2026-27,espn,401909933,2026-11-04,SAS,San Antonio Spurs,DAL,Home,Frost Bank Center,SAS,False,7,3,5.456,3,True,0.1384,2.17,V. Wembanyama,True,39,33,10,1
-2026-27,espn,401909934,2026-11-04,LAL,Los Angeles Lakers,SAC,Away,Golden 1 Center,SAC,False,17,15,13.285,8,False,0.3852,,,False,38,34,13,13
-2026-27,espn,401909934,2026-11-04,SAC,Sacramento Kings,LAL,Home,Golden 1 Center,SAC,False,14,10,11.093,7,True,0.2708,3.75,D. Sabonis,True,28,21,-13,-13
-2026-27,espn,401909935,2026-11-04,MIA,Miami Heat,LAC,Away,Intuit Dome,LAC,False,12,9,8.344,5,False,0.3948,,,False,26,21,-9,1
-2026-27,espn,401909935,2026-11-04,LAC,LA Clippers,MIA,Home,Intuit Dome,LAC,False,5,4,3.884,2,False,0.0969,,,False,20,14,9,-1
+2026-27,espn,401909927,2026-11-04,MEM,Memphis Grizzlies,IND,Home,FedExForum,MEM,False,6,4,5.049,3,False,0.0752,,,False,15,9,2,-4
+2026-27,espn,401909928,2026-11-04,UTA,Utah Jazz,NOP,Away,Smoothie King Center,NOP,False,3,2,2.447,1,False,0.0342,,,False,30,20,10,-7
+2026-27,espn,401909928,2026-11-04,NOP,New Orleans Pelicans,UTA,Home,Smoothie King Center,NOP,False,15,15,11.915,6,False,0.2345,,,False,43,39,-10,7
+2026-27,espn,401909929,2026-11-04,CLE,Cleveland Cavaliers,OKC,Away,Paycom Center,OKC,False,5,4,3.62,2,False,0.1501,,,False,19,17,-14,-8
+2026-27,espn,401909929,2026-11-04,OKC,Oklahoma City Thunder,CLE,Home,Paycom Center,OKC,False,16,13,12.604,8,False,0.3221,,,False,35,27,14,8
+2026-27,espn,401909930,2026-11-04,MIN,Minnesota Timberwolves,HOU,Away,Toyota Center (Houston),HOU,False,5,3,3.315,2,False,0.2936,,,False,19,10,-2,10
+2026-27,espn,401909930,2026-11-04,HOU,Houston Rockets,MIN,Home,Toyota Center (Houston),HOU,False,10,7,7.873,5,False,0.2201,,,False,30,24,2,-10
+2026-27,espn,401909931,2026-11-04,TOR,Toronto Raptors,DEN,Away,Ball Arena,DEN,False,8,5,5.834,4,True,0.2714,6.4,R. Barrett,True,22,15,-23,-19
+2026-27,espn,401909931,2026-11-04,DEN,Denver Nuggets,TOR,Home,Ball Arena,DEN,False,6,6,4.813,3,False,0.1205,,,False,27,23,23,19
+2026-27,espn,401909932,2026-11-04,POR,Portland Trail Blazers,PHX,Away,Mortgage Matchup Center,PHX,False,15,10,11.88,7,True,0.2989,7.65,T. Camara,True,41,30,19,13
+2026-27,espn,401909932,2026-11-04,PHX,Phoenix Suns,POR,Home,Mortgage Matchup Center,PHX,False,7,7,5.224,3,False,0.1966,,,False,31,27,-19,-13
+2026-27,espn,401909933,2026-11-04,DAL,Dallas Mavericks,SAS,Away,Frost Bank Center,SAS,False,7,5,5.515,3,False,0.1458,,,False,26,19,-10,-1
+2026-27,espn,401909933,2026-11-04,SAS,San Antonio Spurs,DAL,Home,Frost Bank Center,SAS,False,7,3,5.503,3,True,0.1302,2.17,V. Wembanyama,True,39,33,10,1
+2026-27,espn,401909934,2026-11-04,LAL,Los Angeles Lakers,SAC,Away,Golden 1 Center,SAC,False,17,15,13.3,8,False,0.3844,,,False,38,34,13,13
+2026-27,espn,401909934,2026-11-04,SAC,Sacramento Kings,LAL,Home,Golden 1 Center,SAC,False,14,10,11.182,7,True,0.2551,3.75,D. Sabonis,True,28,21,-13,-13
+2026-27,espn,401909935,2026-11-04,MIA,Miami Heat,LAC,Away,Intuit Dome,LAC,False,12,9,8.453,5,False,0.3723,,,False,26,21,-9,1
+2026-27,espn,401909935,2026-11-04,LAC,LA Clippers,MIA,Home,Intuit Dome,LAC,False,5,4,3.884,2,False,0.0968,,,False,20,14,9,-1
 2026-27,espn,401909936,2026-11-05,ORL,Orlando Magic,PHX,Away,Mortgage Matchup Center,PHX,False,0,0,0.0,0,False,0.0,,,False,24,13,-23,-13
-2026-27,espn,401909936,2026-11-05,PHX,Phoenix Suns,ORL,Home,Mortgage Matchup Center,PHX,False,3,0,1.877,1,True,0.2064,4.63,O. Ighodaro,True,13,10,23,13
-2026-27,espn,401909937,2026-11-05,MIA,Miami Heat,GSW,Away,Chase Center,GSW,False,5,4,3.754,2,False,0.1374,,,False,23,17,-15,-20
+2026-27,espn,401909936,2026-11-05,PHX,Phoenix Suns,ORL,Home,Mortgage Matchup Center,PHX,False,3,0,1.877,1,True,0.2063,4.63,O. Ighodaro,True,13,10,23,13
+2026-27,espn,401909937,2026-11-05,MIA,Miami Heat,GSW,Away,Chase Center,GSW,False,5,4,3.787,2,False,0.1279,,,False,23,17,-15,-20
 2026-27,espn,401909937,2026-11-05,GSW,Golden State Warriors,MIA,Home,Chase Center,GSW,False,2,2,1.641,1,False,0.0322,,,False,25,20,15,20
-2026-27,espn,401909287,2026-11-06,WAS,Washington Wizards,ATL,Away,State Farm Arena,ATL,False,13,11,10.519,6,True,0.2292,10.15,K. George,True,24,22,-11,-7
-2026-27,espn,401909287,2026-11-06,ATL,Atlanta Hawks,WAS,Home,State Farm Arena,ATL,False,12,12,9.744,6,False,0.2126,,,False,20,19,11,7
-2026-27,espn,401909288,2026-11-06,BOS,Boston Celtics,CHA,Away,Spectrum Center,CHA,False,6,3,4.317,3,True,0.2185,11.52,L. Garza,True,23,19,39,39
-2026-27,espn,401909288,2026-11-06,CHA,Charlotte Hornets,BOS,Home,Spectrum Center,CHA,False,4,4,3.131,2,False,0.0999,,,False,17,15,-39,-39
-2026-27,espn,401909289,2026-11-06,PHI,Philadelphia 76ers,CLE,Away,Rocket Arena,CLE,False,10,6,7.403,5,True,0.3015,1.33,J. Walker,True,29,23,-17,-24
-2026-27,espn,401909289,2026-11-06,CLE,Cleveland Cavaliers,PHI,Home,Rocket Arena,CLE,False,11,9,8.532,5,False,0.2781,,,False,34,26,17,24
-2026-27,espn,401909290,2026-11-06,UTA,Utah Jazz,DAL,Away,American Airlines Center,DAL,False,10,9,8.115,5,False,0.1656,,,False,14,13,-13,-12
-2026-27,espn,401909290,2026-11-06,DAL,Dallas Mavericks,UTA,Home,American Airlines Center,DAL,False,7,6,5.407,3,False,0.1829,,,False,31,25,13,12
-2026-27,espn,401909291,2026-11-06,OKC,Oklahoma City Thunder,MEM,Away,FedExForum,MEM,False,5,5,4.0,2,False,0.0768,,,False,16,10,22,31
-2026-27,espn,401909291,2026-11-06,MEM,Memphis Grizzlies,OKC,Home,FedExForum,MEM,False,10,9,8.16,5,False,0.1649,,,False,31,29,-22,-31
-2026-27,espn,401909292,2026-11-06,TOR,Toronto Raptors,MIL,Away,Fiserv Forum,MIL,False,7,6,5.207,3,False,0.1926,,,False,31,24,2,14
-2026-27,espn,401909292,2026-11-06,MIL,Milwaukee Bucks,TOR,Home,Fiserv Forum,MIL,False,8,5,6.38,4,True,0.1599,9.25,B. Burries,True,25,21,-2,-14
-2026-27,espn,401909293,2026-11-06,MIN,Minnesota Timberwolves,NOP,Away,Smoothie King Center,NOP,False,12,7,8.416,5,True,0.459,9.77,R. Gobert,True,37,27,-2,6
-2026-27,espn,401909293,2026-11-06,NOP,New Orleans Pelicans,MIN,Home,Smoothie King Center,NOP,False,6,6,4.881,2,False,0.0916,,,False,26,21,2,-6
-2026-27,espn,401909294,2026-11-06,POR,Portland Trail Blazers,LAL,Away,crypto.com Arena,LAL,False,14,11,10.366,6,False,0.3513,,,False,37,27,-12,-6
-2026-27,espn,401909294,2026-11-06,LAL,Los Angeles Lakers,POR,Home,crypto.com Arena,LAL,False,14,12,11.732,7,True,0.1946,7.53,J. LaRavia,True,37,29,12,6
-2026-27,espn,401909295,2026-11-06,SAS,San Antonio Spurs,SAC,Away,Golden 1 Center,SAC,False,8,8,6.477,4,False,0.1395,,,False,42,33,19,15
-2026-27,espn,401909295,2026-11-06,SAC,Sacramento Kings,SAS,Home,Golden 1 Center,SAC,False,7,5,4.842,3,False,0.273,,,False,19,13,-19,-15
-2026-27,espn,401909938,2026-11-07,DEN,Denver Nuggets,IND,Away,Arena CDMX,IND,True,8,8,6.324,4,False,0.1755,,,False,19,16,12,12
+2026-27,espn,401909287,2026-11-06,WAS,Washington Wizards,ATL,Away,State Farm Arena,ATL,False,13,11,10.519,6,True,0.2291,10.15,K. George,True,24,22,-11,-7
+2026-27,espn,401909287,2026-11-06,ATL,Atlanta Hawks,WAS,Home,State Farm Arena,ATL,False,12,12,9.809,6,False,0.2024,,,False,20,19,11,7
+2026-27,espn,401909288,2026-11-06,BOS,Boston Celtics,CHA,Away,Spectrum Center,CHA,False,6,3,4.318,3,True,0.2183,11.52,L. Garza,True,23,19,39,39
+2026-27,espn,401909288,2026-11-06,CHA,Charlotte Hornets,BOS,Home,Spectrum Center,CHA,False,4,4,3.131,2,False,0.0997,,,False,17,15,-39,-39
+2026-27,espn,401909289,2026-11-06,PHI,Philadelphia 76ers,CLE,Away,Rocket Arena,CLE,False,10,6,7.404,5,True,0.3012,1.33,J. Walker,True,29,23,-17,-24
+2026-27,espn,401909289,2026-11-06,CLE,Cleveland Cavaliers,PHI,Home,Rocket Arena,CLE,False,11,9,8.53,5,False,0.2783,,,False,34,26,17,24
+2026-27,espn,401909290,2026-11-06,UTA,Utah Jazz,DAL,Away,American Airlines Center,DAL,False,10,9,7.96,5,False,0.1921,,,False,14,13,-13,-12
+2026-27,espn,401909290,2026-11-06,DAL,Dallas Mavericks,UTA,Home,American Airlines Center,DAL,False,7,6,5.408,3,False,0.1826,,,False,31,25,13,12
+2026-27,espn,401909291,2026-11-06,OKC,Oklahoma City Thunder,MEM,Away,FedExForum,MEM,False,5,5,4.0,2,False,0.0767,,,False,16,10,22,31
+2026-27,espn,401909291,2026-11-06,MEM,Memphis Grizzlies,OKC,Home,FedExForum,MEM,False,10,9,8.142,5,False,0.1692,,,False,31,29,-22,-31
+2026-27,espn,401909292,2026-11-06,TOR,Toronto Raptors,MIL,Away,Fiserv Forum,MIL,False,7,6,5.17,3,False,0.2026,,,False,31,24,2,14
+2026-27,espn,401909292,2026-11-06,MIL,Milwaukee Bucks,TOR,Home,Fiserv Forum,MIL,False,8,5,6.381,4,True,0.1599,9.25,B. Burries,True,25,21,-2,-14
+2026-27,espn,401909293,2026-11-06,MIN,Minnesota Timberwolves,NOP,Away,Smoothie King Center,NOP,False,12,7,8.434,5,True,0.4594,9.77,R. Gobert,True,37,27,-2,6
+2026-27,espn,401909293,2026-11-06,NOP,New Orleans Pelicans,MIN,Home,Smoothie King Center,NOP,False,6,6,4.85,2,False,0.0976,,,False,26,21,2,-6
+2026-27,espn,401909294,2026-11-06,POR,Portland Trail Blazers,LAL,Away,crypto.com Arena,LAL,False,14,11,10.324,6,False,0.3583,,,False,37,27,-12,-6
+2026-27,espn,401909294,2026-11-06,LAL,Los Angeles Lakers,POR,Home,crypto.com Arena,LAL,False,14,12,11.742,7,True,0.1931,7.53,J. LaRavia,True,37,29,12,6
+2026-27,espn,401909295,2026-11-06,SAS,San Antonio Spurs,SAC,Away,Golden 1 Center,SAC,False,8,8,6.488,4,False,0.138,,,False,42,33,19,15
+2026-27,espn,401909295,2026-11-06,SAC,Sacramento Kings,SAS,Home,Golden 1 Center,SAC,False,7,5,4.843,3,False,0.2728,,,False,19,13,-19,-15
+2026-27,espn,401909938,2026-11-07,DEN,Denver Nuggets,IND,Away,Arena CDMX,IND,True,8,8,6.347,4,False,0.1722,,,False,19,16,12,12
 2026-27,espn,401909938,2026-11-07,IND,Indiana Pacers,DEN,Home,Arena CDMX,IND,True,2,1,1.549,0,False,0.0,,,False,7,5,-12,-12
-2026-27,espn,401909939,2026-11-07,BKN,Brooklyn Nets,ATL,Away,State Farm Arena,ATL,False,5,2,3.784,2,True,0.1573,4.27,D. Wolf,True,29,21,7,-3
-2026-27,espn,401909939,2026-11-07,ATL,Atlanta Hawks,BKN,Home,State Farm Arena,ATL,False,16,10,12.162,7,True,0.3836,0.39,J. Johnson,True,25,18,-7,3
-2026-27,espn,401909940,2026-11-07,NYK,New York Knicks,CLE,Away,Rocket Arena,CLE,False,4,3,3.334,2,False,0.0558,,,False,14,13,18,12
-2026-27,espn,401909940,2026-11-07,CLE,Cleveland Cavaliers,NYK,Home,Rocket Arena,CLE,False,2,1,1.582,1,False,0.0437,,,False,19,11,-18,-12
-2026-27,espn,401909941,2026-11-07,WAS,Washington Wizards,OKC,Away,Paycom Center,OKC,False,2,1,1.588,1,False,0.0419,,,False,15,10,-31,-39
+2026-27,espn,401909939,2026-11-07,BKN,Brooklyn Nets,ATL,Away,State Farm Arena,ATL,False,5,2,3.784,2,True,0.1572,4.27,D. Wolf,True,29,21,7,-3
+2026-27,espn,401909939,2026-11-07,ATL,Atlanta Hawks,BKN,Home,State Farm Arena,ATL,False,16,10,12.113,7,True,0.3886,0.39,J. Johnson,True,25,18,-7,3
+2026-27,espn,401909940,2026-11-07,NYK,New York Knicks,CLE,Away,Rocket Arena,CLE,False,4,3,3.336,2,False,0.0556,,,False,14,13,18,12
+2026-27,espn,401909940,2026-11-07,CLE,Cleveland Cavaliers,NYK,Home,Rocket Arena,CLE,False,2,1,1.58,1,False,0.0441,,,False,19,11,-18,-12
+2026-27,espn,401909941,2026-11-07,WAS,Washington Wizards,OKC,Away,Paycom Center,OKC,False,2,1,1.589,1,False,0.0418,,,False,15,10,-31,-39
 2026-27,espn,401909941,2026-11-07,OKC,Oklahoma City Thunder,WAS,Home,Paycom Center,OKC,False,0,0,0.0,0,False,0.0,,,False,18,14,31,39
-2026-27,espn,401909942,2026-11-07,ORL,Orlando Magic,GSW,Away,Chase Center,GSW,False,7,7,5.701,3,False,0.1026,,,False,21,15,1,-7
-2026-27,espn,401909942,2026-11-07,GSW,Golden State Warriors,ORL,Home,Chase Center,GSW,False,8,6,6.75,4,True,0.1325,8.72,D. Green,True,31,25,-1,7
+2026-27,espn,401909942,2026-11-07,ORL,Orlando Magic,GSW,Away,Chase Center,GSW,False,7,7,5.719,3,False,0.1003,,,False,21,15,1,-7
+2026-27,espn,401909942,2026-11-07,GSW,Golden State Warriors,ORL,Home,Chase Center,GSW,False,8,6,6.732,4,True,0.1366,8.72,D. Green,True,31,25,-1,7
 2026-27,espn,401909943,2026-11-07,HOU,Houston Rockets,PHX,Away,Mortgage Matchup Center,PHX,False,2,2,1.455,1,False,0.0743,,,False,19,17,-1,-3
-2026-27,espn,401909943,2026-11-07,PHX,Phoenix Suns,HOU,Home,Mortgage Matchup Center,PHX,False,3,2,2.264,1,False,0.0639,,,False,11,8,1,3
-2026-27,espn,401909944,2026-11-07,SAS,San Antonio Spurs,POR,Away,Moda Center,POR,False,4,4,2.946,2,False,0.134,,,False,30,28,33,22
-2026-27,espn,401909944,2026-11-07,POR,Portland Trail Blazers,SAS,Home,Moda Center,POR,False,6,5,4.633,3,False,0.1489,,,False,30,24,-33,-22
-2026-27,espn,401909945,2026-11-08,PHI,Philadelphia 76ers,CHI,Away,United Center,CHI,False,12,10,9.192,6,True,0.2989,11.73,J. Brown,True,25,21,6,6
-2026-27,espn,401909945,2026-11-08,CHI,Chicago Bulls,PHI,Home,United Center,CHI,False,10,9,7.584,4,False,0.2104,,,False,23,19,-6,-6
-2026-27,espn,401909946,2026-11-08,LAL,Los Angeles Lakers,DET,Away,Little Caesars Arena,DET,False,17,15,13.249,8,False,0.3494,,,False,33,26,7,5
-2026-27,espn,401909946,2026-11-08,DET,Detroit Pistons,LAL,Home,Little Caesars Arena,DET,False,9,6,7.155,4,True,0.1988,1.22,P. Reed,True,20,13,-7,-5
-2026-27,espn,401909947,2026-11-08,UTA,Utah Jazz,MIN,Away,Target Center,MIN,False,5,4,3.678,2,False,0.1347,,,False,24,19,-12,-15
-2026-27,espn,401909947,2026-11-08,MIN,Minnesota Timberwolves,UTA,Home,Target Center,MIN,False,4,3,3.318,2,False,0.0577,,,False,32,27,12,15
-2026-27,espn,401909948,2026-11-08,BKN,Brooklyn Nets,DAL,Away,American Airlines Center,DAL,False,6,5,4.458,3,False,0.1857,,,False,28,20,-29,-37
-2026-27,espn,401909948,2026-11-08,DAL,Dallas Mavericks,BKN,Home,American Airlines Center,DAL,False,6,6,4.591,3,False,0.159,,,False,22,20,29,37
-2026-27,espn,401909949,2026-11-08,BOS,Boston Celtics,MIL,Away,Fiserv Forum,MIL,False,6,4,4.449,3,False,0.2033,,,False,14,9,17,20
-2026-27,espn,401909949,2026-11-08,MIL,Milwaukee Bucks,BOS,Home,Fiserv Forum,MIL,False,6,4,4.345,3,False,0.234,,,False,14,12,-17,-20
-2026-27,espn,401909950,2026-11-08,NOP,New Orleans Pelicans,LAC,Away,Intuit Dome,LAC,False,2,2,1.689,1,False,0.0242,,,False,35,31,-7,-16
-2026-27,espn,401909950,2026-11-08,LAC,LA Clippers,NOP,Home,Intuit Dome,LAC,False,13,12,10.585,6,False,0.2202,,,False,38,31,7,16
-2026-27,espn,401909951,2026-11-08,MIA,Miami Heat,SAC,Away,Golden 1 Center,SAC,False,8,3,5.634,4,True,0.3135,0.64,G. Antetokounmpo,True,18,8,10,6
-2026-27,espn,401909951,2026-11-08,SAC,Sacramento Kings,MIA,Home,Golden 1 Center,SAC,False,8,7,5.986,4,False,0.2544,,,False,23,21,-10,-6
-2026-27,espn,401909952,2026-11-09,LAL,Los Angeles Lakers,ATL,Away,State Farm Arena,ATL,False,6,4,4.392,3,False,0.2133,,,False,23,19,5,10
-2026-27,espn,401909952,2026-11-09,ATL,Atlanta Hawks,LAL,Home,State Farm Arena,ATL,False,3,2,2.238,1,False,0.0543,,,False,23,17,-5,-10
-2026-27,espn,401909953,2026-11-09,CLE,Cleveland Cavaliers,CHA,Away,Spectrum Center,CHA,False,4,4,3.162,1,False,0.0484,,,False,18,14,-27,-12
-2026-27,espn,401909953,2026-11-09,CHA,Charlotte Hornets,CLE,Home,Spectrum Center,CHA,False,3,2,2.297,1,False,0.0791,,,False,16,13,27,12
+2026-27,espn,401909943,2026-11-07,PHX,Phoenix Suns,HOU,Home,Mortgage Matchup Center,PHX,False,3,2,2.199,1,False,0.0811,,,False,11,8,1,3
+2026-27,espn,401909944,2026-11-07,SAS,San Antonio Spurs,POR,Away,Moda Center,POR,False,4,4,2.976,2,False,0.1268,,,False,30,28,33,22
+2026-27,espn,401909944,2026-11-07,POR,Portland Trail Blazers,SAS,Home,Moda Center,POR,False,6,5,4.634,3,False,0.1487,,,False,30,24,-33,-22
+2026-27,espn,401909945,2026-11-08,PHI,Philadelphia 76ers,CHI,Away,United Center,CHI,False,12,10,9.192,6,True,0.2988,11.73,J. Brown,True,25,21,6,6
+2026-27,espn,401909945,2026-11-08,CHI,Chicago Bulls,PHI,Home,United Center,CHI,False,10,9,7.585,4,False,0.2102,,,False,23,19,-6,-6
+2026-27,espn,401909946,2026-11-08,LAL,Los Angeles Lakers,DET,Away,Little Caesars Arena,DET,False,17,15,13.238,8,False,0.3499,,,False,33,26,7,5
+2026-27,espn,401909946,2026-11-08,DET,Detroit Pistons,LAL,Home,Little Caesars Arena,DET,False,9,6,7.125,4,True,0.207,1.22,P. Reed,True,20,13,-7,-5
+2026-27,espn,401909947,2026-11-08,UTA,Utah Jazz,MIN,Away,Target Center,MIN,False,5,4,3.675,2,False,0.134,,,False,24,19,-12,-15
+2026-27,espn,401909947,2026-11-08,MIN,Minnesota Timberwolves,UTA,Home,Target Center,MIN,False,4,3,3.343,2,False,0.0535,,,False,32,27,12,15
+2026-27,espn,401909948,2026-11-08,BKN,Brooklyn Nets,DAL,Away,American Airlines Center,DAL,False,6,5,4.458,3,False,0.1856,,,False,28,20,-29,-37
+2026-27,espn,401909948,2026-11-08,DAL,Dallas Mavericks,BKN,Home,American Airlines Center,DAL,False,6,6,4.592,3,False,0.1588,,,False,22,20,29,37
+2026-27,espn,401909949,2026-11-08,BOS,Boston Celtics,MIL,Away,Fiserv Forum,MIL,False,6,4,4.45,3,False,0.2031,,,False,14,9,17,20
+2026-27,espn,401909949,2026-11-08,MIL,Milwaukee Bucks,BOS,Home,Fiserv Forum,MIL,False,6,4,4.346,3,False,0.2339,,,False,14,12,-17,-20
+2026-27,espn,401909950,2026-11-08,NOP,New Orleans Pelicans,LAC,Away,Intuit Dome,LAC,False,2,2,1.689,1,False,0.0241,,,False,35,31,-7,-16
+2026-27,espn,401909950,2026-11-08,LAC,LA Clippers,NOP,Home,Intuit Dome,LAC,False,13,12,10.541,6,False,0.2274,,,False,38,31,7,16
+2026-27,espn,401909951,2026-11-08,MIA,Miami Heat,SAC,Away,Golden 1 Center,SAC,False,8,3,5.666,4,True,0.3034,0.64,G. Antetokounmpo,True,18,8,10,6
+2026-27,espn,401909951,2026-11-08,SAC,Sacramento Kings,MIA,Home,Golden 1 Center,SAC,False,8,7,6.098,4,False,0.2287,,,False,23,21,-10,-6
+2026-27,espn,401909952,2026-11-09,LAL,Los Angeles Lakers,ATL,Away,State Farm Arena,ATL,False,6,4,4.362,3,False,0.2192,,,False,23,19,5,10
+2026-27,espn,401909952,2026-11-09,ATL,Atlanta Hawks,LAL,Home,State Farm Arena,ATL,False,3,2,2.264,1,False,0.0484,,,False,23,17,-5,-10
+2026-27,espn,401909953,2026-11-09,CLE,Cleveland Cavaliers,CHA,Away,Spectrum Center,CHA,False,4,4,3.163,1,False,0.0484,,,False,18,14,-27,-12
+2026-27,espn,401909953,2026-11-09,CHA,Charlotte Hornets,CLE,Home,Spectrum Center,CHA,False,3,2,2.297,1,False,0.079,,,False,16,13,27,12
 2026-27,espn,401909954,2026-11-09,WAS,Washington Wizards,DET,Away,Little Caesars Arena,DET,False,2,2,1.491,1,False,0.0648,,,False,28,20,-16,-11
-2026-27,espn,401909954,2026-11-09,DET,Detroit Pistons,WAS,Home,Little Caesars Arena,DET,False,4,4,3.356,1,False,0.017,,,False,31,28,16,11
-2026-27,espn,401909955,2026-11-09,MEM,Memphis Grizzlies,TOR,Away,Scotiabank Arena,TOR,False,8,8,6.936,4,False,0.0692,,,False,19,18,8,16
+2026-27,espn,401909954,2026-11-09,DET,Detroit Pistons,WAS,Home,Little Caesars Arena,DET,False,4,4,3.357,1,False,0.017,,,False,31,28,16,11
+2026-27,espn,401909955,2026-11-09,MEM,Memphis Grizzlies,TOR,Away,Scotiabank Arena,TOR,False,8,8,6.942,4,False,0.0685,,,False,19,18,8,16
 2026-27,espn,401909955,2026-11-09,TOR,Toronto Raptors,MEM,Home,Scotiabank Arena,TOR,False,0,0,0.0,0,False,0.0,,,False,17,11,-8,-16
-2026-27,espn,401909956,2026-11-09,IND,Indiana Pacers,DAL,Away,American Airlines Center,DAL,False,6,6,4.732,2,False,0.1269,,,False,28,21,3,-3
-2026-27,espn,401909956,2026-11-09,DAL,Dallas Mavericks,IND,Home,American Airlines Center,DAL,False,20,16,15.784,9,True,0.3636,0.07,P. Washington,True,34,25,-3,3
-2026-27,espn,401909957,2026-11-09,DEN,Denver Nuggets,HOU,Away,Toyota Center (Houston),HOU,False,11,7,8.888,5,True,0.189,4.7,C. Braun,True,25,18,-9,-10
-2026-27,espn,401909957,2026-11-09,HOU,Houston Rockets,DEN,Home,Toyota Center (Houston),HOU,False,5,3,3.932,2,False,0.0886,,,True,17,14,9,10
-2026-27,espn,401909958,2026-11-09,SAS,San Antonio Spurs,PHX,Away,Mortgage Matchup Center,PHX,False,6,5,4.623,2,False,0.1025,,,False,25,19,25,26
-2026-27,espn,401909958,2026-11-09,PHX,Phoenix Suns,SAS,Home,Mortgage Matchup Center,PHX,False,2,2,1.539,1,False,0.0531,,,False,19,17,-25,-26
-2026-27,espn,401909959,2026-11-09,NOP,New Orleans Pelicans,GSW,Away,Chase Center,GSW,False,8,7,6.753,4,False,0.104,,,False,24,21,-47,-51
+2026-27,espn,401909956,2026-11-09,IND,Indiana Pacers,DAL,Away,American Airlines Center,DAL,False,6,6,4.733,2,False,0.1268,,,False,28,21,3,-3
+2026-27,espn,401909956,2026-11-09,DAL,Dallas Mavericks,IND,Home,American Airlines Center,DAL,False,20,16,15.786,9,True,0.3635,0.07,P. Washington,True,34,25,-3,3
+2026-27,espn,401909957,2026-11-09,DEN,Denver Nuggets,HOU,Away,Toyota Center (Houston),HOU,False,11,7,8.927,5,True,0.1848,4.7,C. Braun,True,25,18,-9,-10
+2026-27,espn,401909957,2026-11-09,HOU,Houston Rockets,DEN,Home,Toyota Center (Houston),HOU,False,5,3,3.932,2,False,0.0885,,,True,17,14,9,10
+2026-27,espn,401909958,2026-11-09,SAS,San Antonio Spurs,PHX,Away,Mortgage Matchup Center,PHX,False,6,5,4.633,2,False,0.1023,,,False,25,19,25,26
+2026-27,espn,401909958,2026-11-09,PHX,Phoenix Suns,SAS,Home,Mortgage Matchup Center,PHX,False,2,2,1.537,1,False,0.0537,,,False,19,17,-25,-26
+2026-27,espn,401909959,2026-11-09,NOP,New Orleans Pelicans,GSW,Away,Chase Center,GSW,False,8,7,6.76,4,False,0.1041,,,False,24,21,-47,-51
 2026-27,espn,401909959,2026-11-09,GSW,Golden State Warriors,NOP,Home,Chase Center,GSW,False,0,0,0.0,0,False,0.0,,,False,19,17,47,51
 2026-27,espn,401909960,2026-11-10,MIL,Milwaukee Bucks,NYK,Away,Madison Square Garden,NYK,False,0,0,0.0,0,False,0.0,,,False,10,9,-13,-32
-2026-27,espn,401909960,2026-11-10,NYK,New York Knicks,MIL,Home,Madison Square Garden,NYK,False,7,3,5.344,3,True,0.1618,11.07,K. Towns,True,25,20,13,32
-2026-27,espn,401909961,2026-11-10,BOS,Boston Celtics,PHI,Away,Xfinity Mobile Arena,PHI,False,2,2,1.545,0,False,0.0,,,False,5,5,9,22
-2026-27,espn,401909961,2026-11-10,PHI,Philadelphia 76ers,BOS,Home,Xfinity Mobile Arena,PHI,False,2,2,1.405,1,False,0.0886,,,False,28,24,-9,-22
-2026-27,espn,401909962,2026-11-10,LAC,LA Clippers,PHX,Away,Mortgage Matchup Center,PHX,False,10,8,8.133,4,False,0.1365,,,True,26,19,-27,-23
-2026-27,espn,401909962,2026-11-10,PHX,Phoenix Suns,LAC,Home,Mortgage Matchup Center,PHX,False,9,6,7.025,3,True,0.1424,7.33,L. Kennard,True,20,13,27,23
-2026-27,espn,401909963,2026-11-10,MIA,Miami Heat,UTA,Away,Delta Center,UTA,False,13,9,9.797,6,True,0.3373,1.0,G. Antetokounmpo,True,44,33,20,6
-2026-27,espn,401909963,2026-11-10,UTA,Utah Jazz,MIA,Home,Delta Center,UTA,False,4,3,2.551,2,False,0.2453,,,False,22,14,-20,-6
-2026-27,espn,401909964,2026-11-10,ORL,Orlando Magic,SAC,Away,Golden 1 Center,SAC,False,3,3,2.476,1,False,0.0305,,,False,18,17,8,7
-2026-27,espn,401909964,2026-11-10,SAC,Sacramento Kings,ORL,Home,Golden 1 Center,SAC,False,7,5,5.715,2,False,0.0923,,,False,22,18,-8,-7
+2026-27,espn,401909960,2026-11-10,NYK,New York Knicks,MIL,Home,Madison Square Garden,NYK,False,7,3,5.29,3,True,0.1735,11.07,K. Towns,True,25,20,13,32
+2026-27,espn,401909961,2026-11-10,BOS,Boston Celtics,PHI,Away,Xfinity Mobile Arena,PHI,False,2,2,1.543,0,False,0.0,,,False,5,5,9,22
+2026-27,espn,401909961,2026-11-10,PHI,Philadelphia 76ers,BOS,Home,Xfinity Mobile Arena,PHI,False,2,2,1.405,1,False,0.0884,,,False,28,24,-9,-22
+2026-27,espn,401909962,2026-11-10,LAC,LA Clippers,PHX,Away,Mortgage Matchup Center,PHX,False,10,8,8.14,4,False,0.1356,,,True,26,19,-27,-23
+2026-27,espn,401909962,2026-11-10,PHX,Phoenix Suns,LAC,Home,Mortgage Matchup Center,PHX,False,9,6,7.027,3,True,0.1422,7.33,L. Kennard,True,20,13,27,23
+2026-27,espn,401909963,2026-11-10,MIA,Miami Heat,UTA,Away,Delta Center,UTA,False,13,9,9.822,6,True,0.3325,1.0,G. Antetokounmpo,True,44,33,20,6
+2026-27,espn,401909963,2026-11-10,UTA,Utah Jazz,MIA,Home,Delta Center,UTA,False,4,3,2.551,2,False,0.2452,,,False,22,14,-20,-6
+2026-27,espn,401909964,2026-11-10,ORL,Orlando Magic,SAC,Away,Golden 1 Center,SAC,False,3,3,2.486,1,False,0.0293,,,False,18,17,8,7
+2026-27,espn,401909964,2026-11-10,SAC,Sacramento Kings,ORL,Home,Golden 1 Center,SAC,False,7,5,5.732,2,False,0.0846,,,False,22,18,-8,-7
 2026-27,espn,401909965,2026-11-10,OKC,Oklahoma City Thunder,POR,Away,Moda Center,POR,False,3,2,2.198,1,False,0.0579,,,False,27,21,-17,-20
-2026-27,espn,401909965,2026-11-10,POR,Portland Trail Blazers,OKC,Home,Moda Center,POR,False,7,6,5.351,3,False,0.1517,,,False,26,24,17,20
-2026-27,espn,401909966,2026-11-11,WAS,Washington Wizards,IND,Away,Gainbridge Fieldhouse,IND,False,8,6,6.448,4,False,0.1425,,,False,22,16,0,-13
-2026-27,espn,401909966,2026-11-11,IND,Indiana Pacers,WAS,Home,Gainbridge Fieldhouse,IND,False,8,8,5.911,4,False,0.2462,,,False,24,21,0,13
-2026-27,espn,401909967,2026-11-11,CLE,Cleveland Cavaliers,NYK,Away,Madison Square Garden,NYK,False,7,6,5.652,2,False,0.0801,,,False,25,20,6,8
-2026-27,espn,401909967,2026-11-11,NYK,New York Knicks,CLE,Home,Madison Square Garden,NYK,False,8,8,6.652,4,False,0.1165,,,False,11,11,-6,-8
-2026-27,espn,401909968,2026-11-11,BOS,Boston Celtics,TOR,Away,Scotiabank Arena,TOR,False,10,8,7.449,5,False,0.3153,,,True,28,24,-5,5
-2026-27,espn,401909968,2026-11-11,TOR,Toronto Raptors,BOS,Home,Scotiabank Arena,TOR,False,2,2,1.47,1,False,0.0703,,,False,18,13,5,-5
-2026-27,espn,401909969,2026-11-11,SAS,San Antonio Spurs,CHI,Away,United Center,CHI,False,5,5,3.842,2,False,0.1041,,,False,18,13,1,5
-2026-27,espn,401909969,2026-11-11,CHI,Chicago Bulls,SAS,Home,United Center,CHI,False,6,6,4.709,2,False,0.0753,,,False,18,16,-1,-5
-2026-27,espn,401909970,2026-11-11,DEN,Denver Nuggets,MEM,Away,FedExForum,MEM,False,5,4,4.12,2,False,0.0751,,,False,16,11,4,5
-2026-27,espn,401909970,2026-11-11,MEM,Memphis Grizzlies,DEN,Home,FedExForum,MEM,False,4,3,3.506,2,False,0.0303,,,False,21,19,-4,-5
-2026-27,espn,401909971,2026-11-11,LAL,Los Angeles Lakers,MIL,Away,Fiserv Forum,MIL,False,9,9,7.138,4,False,0.1741,,,False,23,20,21,11
-2026-27,espn,401909971,2026-11-11,MIL,Milwaukee Bucks,LAL,Home,Fiserv Forum,MIL,False,18,16,14.181,9,False,0.3491,,,False,33,29,-21,-11
-2026-27,espn,401909972,2026-11-11,BKN,Brooklyn Nets,NOP,Away,Smoothie King Center,NOP,False,16,12,12.292,7,False,0.3529,,,True,42,35,26,34
-2026-27,espn,401909972,2026-11-11,NOP,New Orleans Pelicans,BKN,Home,Smoothie King Center,NOP,False,14,10,11.436,7,True,0.2242,4.25,J. Poole,True,38,31,-26,-34
-2026-27,espn,401909973,2026-11-11,ORL,Orlando Magic,UTA,Away,Delta Center,UTA,False,8,7,6.399,4,False,0.1592,,,False,28,23,-2,15
-2026-27,espn,401909973,2026-11-11,UTA,Utah Jazz,ORL,Home,Delta Center,UTA,False,5,5,3.878,1,False,0.0698,,,False,34,28,2,-15
-2026-27,espn,401909974,2026-11-11,GSW,Golden State Warriors,HOU,Away,Toyota Center (Houston),HOU,False,5,5,3.88,2,False,0.0839,,,False,26,19,-6,-7
-2026-27,espn,401909974,2026-11-11,HOU,Houston Rockets,GSW,Home,Toyota Center (Houston),HOU,False,8,4,6.058,4,True,0.2244,11.23,A. Thompson,True,19,14,6,7
-2026-27,espn,401909975,2026-11-11,OKC,Oklahoma City Thunder,POR,Away,Moda Center,POR,False,12,9,9.375,6,False,0.2593,,,False,28,23,-3,-10
-2026-27,espn,401909975,2026-11-11,POR,Portland Trail Blazers,OKC,Home,Moda Center,POR,False,14,14,10.76,7,False,0.3424,,,False,26,25,3,10
-2026-27,espn,401909976,2026-11-12,TOR,Toronto Raptors,PHI,Away,Xfinity Mobile Arena,PHI,False,10,8,7.932,5,False,0.1978,,,False,24,18,-9,-11
-2026-27,espn,401909976,2026-11-12,PHI,Philadelphia 76ers,TOR,Home,Xfinity Mobile Arena,PHI,False,4,2,3.203,2,True,0.0871,7.7,J. Brown,True,23,18,9,11
-2026-27,espn,401909977,2026-11-12,DET,Detroit Pistons,WAS,Away,Capital One Arena,WAS,False,10,9,8.027,5,False,0.1851,,,False,39,33,4,4
-2026-27,espn,401909977,2026-11-12,WAS,Washington Wizards,DET,Home,Capital One Arena,WAS,False,15,14,12.313,7,False,0.2385,,,False,29,26,-4,-4
-2026-27,espn,401909978,2026-11-12,DAL,Dallas Mavericks,MIN,Away,Target Center,MIN,False,5,4,3.893,2,False,0.0928,,,False,14,11,-34,-39
-2026-27,espn,401909978,2026-11-12,MIN,Minnesota Timberwolves,DAL,Home,Target Center,MIN,False,9,6,6.052,4,False,0.3414,,,True,19,14,34,39
+2026-27,espn,401909965,2026-11-10,POR,Portland Trail Blazers,OKC,Home,Moda Center,POR,False,7,6,5.405,3,False,0.1392,,,False,26,24,17,20
+2026-27,espn,401909966,2026-11-11,WAS,Washington Wizards,IND,Away,Gainbridge Fieldhouse,IND,False,8,6,6.449,4,False,0.1425,,,False,22,16,0,-13
+2026-27,espn,401909966,2026-11-11,IND,Indiana Pacers,WAS,Home,Gainbridge Fieldhouse,IND,False,8,8,5.911,4,False,0.2461,,,False,24,21,0,13
+2026-27,espn,401909967,2026-11-11,CLE,Cleveland Cavaliers,NYK,Away,Madison Square Garden,NYK,False,7,6,5.67,2,False,0.0768,,,False,25,20,6,8
+2026-27,espn,401909967,2026-11-11,NYK,New York Knicks,CLE,Home,Madison Square Garden,NYK,False,8,8,6.652,4,False,0.1184,,,False,11,11,-6,-8
+2026-27,espn,401909968,2026-11-11,BOS,Boston Celtics,TOR,Away,Scotiabank Arena,TOR,False,10,8,7.474,5,False,0.3122,,,True,28,24,-5,5
+2026-27,espn,401909968,2026-11-11,TOR,Toronto Raptors,BOS,Home,Scotiabank Arena,TOR,False,2,2,1.486,1,False,0.0659,,,False,18,13,5,-5
+2026-27,espn,401909969,2026-11-11,SAS,San Antonio Spurs,CHI,Away,United Center,CHI,False,5,5,3.868,2,False,0.1003,,,False,18,13,1,5
+2026-27,espn,401909969,2026-11-11,CHI,Chicago Bulls,SAS,Home,United Center,CHI,False,6,6,4.709,2,False,0.0752,,,False,18,16,-1,-5
+2026-27,espn,401909970,2026-11-11,DEN,Denver Nuggets,MEM,Away,FedExForum,MEM,False,5,4,4.137,2,False,0.0735,,,False,16,11,4,5
+2026-27,espn,401909970,2026-11-11,MEM,Memphis Grizzlies,DEN,Home,FedExForum,MEM,False,4,3,3.511,2,False,0.0297,,,False,21,19,-4,-5
+2026-27,espn,401909971,2026-11-11,LAL,Los Angeles Lakers,MIL,Away,Fiserv Forum,MIL,False,9,9,7.145,4,False,0.1738,,,False,23,20,21,11
+2026-27,espn,401909971,2026-11-11,MIL,Milwaukee Bucks,LAL,Home,Fiserv Forum,MIL,False,18,16,14.183,9,False,0.3488,,,False,33,29,-21,-11
+2026-27,espn,401909972,2026-11-11,BKN,Brooklyn Nets,NOP,Away,Smoothie King Center,NOP,False,16,12,12.294,7,False,0.3525,,,True,42,35,26,34
+2026-27,espn,401909972,2026-11-11,NOP,New Orleans Pelicans,BKN,Home,Smoothie King Center,NOP,False,14,10,11.448,7,True,0.2223,4.25,J. Poole,True,38,31,-26,-34
+2026-27,espn,401909973,2026-11-11,ORL,Orlando Magic,UTA,Away,Delta Center,UTA,False,8,7,6.409,4,False,0.159,,,False,28,23,-2,15
+2026-27,espn,401909973,2026-11-11,UTA,Utah Jazz,ORL,Home,Delta Center,UTA,False,5,5,3.837,1,False,0.0735,,,False,34,28,2,-15
+2026-27,espn,401909974,2026-11-11,GSW,Golden State Warriors,HOU,Away,Toyota Center (Houston),HOU,False,5,5,3.876,2,False,0.0838,,,False,26,19,-6,-7
+2026-27,espn,401909974,2026-11-11,HOU,Houston Rockets,GSW,Home,Toyota Center (Houston),HOU,False,8,4,6.059,4,True,0.2243,11.23,A. Thompson,True,19,14,6,7
+2026-27,espn,401909975,2026-11-11,OKC,Oklahoma City Thunder,POR,Away,Moda Center,POR,False,12,9,9.376,6,False,0.2592,,,False,28,23,-3,-10
+2026-27,espn,401909975,2026-11-11,POR,Portland Trail Blazers,OKC,Home,Moda Center,POR,False,14,14,10.868,7,False,0.3254,,,False,26,25,3,10
+2026-27,espn,401909976,2026-11-12,TOR,Toronto Raptors,PHI,Away,Xfinity Mobile Arena,PHI,False,10,8,7.883,5,False,0.2061,,,False,24,18,-9,-11
+2026-27,espn,401909976,2026-11-12,PHI,Philadelphia 76ers,TOR,Home,Xfinity Mobile Arena,PHI,False,4,2,3.204,2,True,0.0871,7.7,J. Brown,True,23,18,9,11
+2026-27,espn,401909977,2026-11-12,DET,Detroit Pistons,WAS,Away,Capital One Arena,WAS,False,10,9,8.01,5,False,0.189,,,False,39,33,4,4
+2026-27,espn,401909977,2026-11-12,WAS,Washington Wizards,DET,Home,Capital One Arena,WAS,False,15,14,12.313,7,False,0.2384,,,False,29,26,-4,-4
+2026-27,espn,401909978,2026-11-12,DAL,Dallas Mavericks,MIN,Away,Target Center,MIN,False,5,4,3.894,2,False,0.0926,,,False,14,11,-34,-39
+2026-27,espn,401909978,2026-11-12,MIN,Minnesota Timberwolves,DAL,Home,Target Center,MIN,False,9,6,6.063,4,False,0.3385,,,True,19,14,34,39
 2026-27,espn,401909979,2026-11-12,CHA,Charlotte Hornets,PHX,Away,Mortgage Matchup Center,PHX,False,7,5,5.501,3,False,0.1437,,,False,20,16,4,-5
-2026-27,espn,401909979,2026-11-12,PHX,Phoenix Suns,CHA,Home,Mortgage Matchup Center,PHX,False,5,5,4.222,2,False,0.0469,,,False,15,12,-4,5
-2026-27,espn,401909296,2026-11-13,NYK,New York Knicks,IND,Away,Gainbridge Fieldhouse,IND,False,2,1,1.519,1,False,0.0578,,,False,13,10,-1,-2
-2026-27,espn,401909296,2026-11-13,IND,Indiana Pacers,NYK,Home,Gainbridge Fieldhouse,IND,False,5,2,3.861,2,True,0.1079,0.39,P. Siakam,True,25,18,1,2
-2026-27,espn,401909297,2026-11-13,MIL,Milwaukee Bucks,ORL,Away,Kia Center,ORL,False,16,11,11.105,7,False,0.5642,,,True,31,18,-12,-8
-2026-27,espn,401909297,2026-11-13,ORL,Orlando Magic,MIL,Home,Kia Center,ORL,False,3,3,2.218,1,False,0.0787,,,False,14,14,12,8
-2026-27,espn,401909298,2026-11-13,CLE,Cleveland Cavaliers,MIA,Away,Kaseya Center,MIA,False,3,2,2.457,1,False,0.0437,,,False,25,19,-1,-12
-2026-27,espn,401909298,2026-11-13,MIA,Miami Heat,CLE,Home,Kaseya Center,MIA,False,16,15,11.87,7,False,0.4046,,,False,37,29,1,12
-2026-27,espn,401909299,2026-11-13,ATL,Atlanta Hawks,CHI,Away,United Center,CHI,False,5,4,3.864,2,False,0.1131,,,False,20,15,-1,-8
-2026-27,espn,401909299,2026-11-13,CHI,Chicago Bulls,ATL,Home,United Center,CHI,False,6,5,4.64,3,False,0.1559,,,False,21,15,1,8
-2026-27,espn,401909300,2026-11-13,MEM,Memphis Grizzlies,NOP,Away,Smoothie King Center,NOP,False,12,9,9.679,6,False,0.2115,,,False,41,36,19,31
-2026-27,espn,401909300,2026-11-13,NOP,New Orleans Pelicans,MEM,Home,Smoothie King Center,NOP,False,7,4,5.645,2,False,0.0662,,,False,37,32,-19,-31
-2026-27,espn,401909301,2026-11-13,UTA,Utah Jazz,HOU,Away,Toyota Center (Houston),HOU,False,7,6,5.469,2,False,0.0699,,,False,26,21,-3,-7
-2026-27,espn,401909301,2026-11-13,HOU,Houston Rockets,UTA,Home,Toyota Center (Houston),HOU,False,7,5,5.519,3,False,0.1349,,,False,34,27,3,7
-2026-27,espn,401909302,2026-11-13,GSW,Golden State Warriors,SAS,Away,Frost Bank Center,SAS,False,4,4,3.189,2,False,0.0808,,,False,11,8,-37,-38
-2026-27,espn,401909302,2026-11-13,SAS,San Antonio Spurs,GSW,Home,Frost Bank Center,SAS,False,4,2,3.029,2,True,0.1153,1.35,T. Reed Jr.,True,23,17,37,38
-2026-27,espn,401909303,2026-11-13,POR,Portland Trail Blazers,SAC,Away,Golden 1 Center,SAC,False,8,8,6.235,3,False,0.1766,,,False,31,29,15,13
-2026-27,espn,401909303,2026-11-13,SAC,Sacramento Kings,POR,Home,Golden 1 Center,SAC,False,2,2,1.624,1,False,0.0354,,,False,23,18,-15,-13
-2026-27,espn,401909304,2026-11-13,OKC,Oklahoma City Thunder,LAC,Away,Intuit Dome,LAC,False,5,4,3.943,2,False,0.0826,,,False,19,13,2,-1
-2026-27,espn,401909304,2026-11-13,LAC,LA Clippers,OKC,Home,Intuit Dome,LAC,False,4,2,3.183,1,True,0.0855,10.6,G. Dick,True,21,17,-2,1
-2026-27,espn,401909980,2026-11-14,DEN,Denver Nuggets,NOP,Away,Smoothie King Center,NOP,False,10,7,8.151,5,False,0.1711,,,False,37,28,4,8
-2026-27,espn,401909980,2026-11-14,NOP,New Orleans Pelicans,DEN,Home,Smoothie King Center,NOP,False,16,10,12.775,6,True,0.2542,9.9,D. Queen,True,33,21,-4,-8
-2026-27,espn,401909981,2026-11-14,DAL,Dallas Mavericks,CLE,Away,Rocket Arena,CLE,False,5,4,3.907,2,False,0.1077,,,False,31,25,-14,-10
-2026-27,espn,401909981,2026-11-14,CLE,Cleveland Cavaliers,DAL,Home,Rocket Arena,CLE,False,8,6,6.146,4,False,0.2045,,,False,18,16,14,10
-2026-27,espn,401909982,2026-11-14,DET,Detroit Pistons,MIA,Away,Kaseya Center,MIA,False,12,10,9.109,5,False,0.2749,,,False,32,28,-17,-20
-2026-27,espn,401909982,2026-11-14,MIA,Miami Heat,DET,Home,Kaseya Center,MIA,False,10,8,7.475,4,False,0.2156,,,False,40,33,17,20
+2026-27,espn,401909979,2026-11-12,PHX,Phoenix Suns,CHA,Home,Mortgage Matchup Center,PHX,False,5,5,4.186,2,False,0.0518,,,False,15,12,-4,5
+2026-27,espn,401909296,2026-11-13,NYK,New York Knicks,IND,Away,Gainbridge Fieldhouse,IND,False,2,1,1.501,1,False,0.0622,,,False,13,10,-1,-2
+2026-27,espn,401909296,2026-11-13,IND,Indiana Pacers,NYK,Home,Gainbridge Fieldhouse,IND,False,5,2,3.862,2,True,0.1078,0.39,P. Siakam,True,25,18,1,2
+2026-27,espn,401909297,2026-11-13,MIL,Milwaukee Bucks,ORL,Away,Kia Center,ORL,False,16,11,11.106,7,False,0.564,,,True,31,18,-12,-8
+2026-27,espn,401909297,2026-11-13,ORL,Orlando Magic,MIL,Home,Kia Center,ORL,False,3,3,2.171,1,False,0.0817,,,False,14,14,12,8
+2026-27,espn,401909298,2026-11-13,CLE,Cleveland Cavaliers,MIA,Away,Kaseya Center,MIA,False,3,2,2.455,1,False,0.0441,,,False,25,19,-1,-12
+2026-27,espn,401909298,2026-11-13,MIA,Miami Heat,CLE,Home,Kaseya Center,MIA,False,16,15,11.934,7,False,0.3924,,,False,37,29,1,12
+2026-27,espn,401909299,2026-11-13,ATL,Atlanta Hawks,CHI,Away,United Center,CHI,False,5,4,3.839,2,False,0.1154,,,False,20,15,-1,-8
+2026-27,espn,401909299,2026-11-13,CHI,Chicago Bulls,ATL,Home,United Center,CHI,False,6,5,4.641,3,False,0.1558,,,False,21,15,1,8
+2026-27,espn,401909300,2026-11-13,MEM,Memphis Grizzlies,NOP,Away,Smoothie King Center,NOP,False,12,9,9.665,6,False,0.215,,,False,41,36,19,31
+2026-27,espn,401909300,2026-11-13,NOP,New Orleans Pelicans,MEM,Home,Smoothie King Center,NOP,False,7,4,5.633,2,False,0.0656,,,False,37,32,-19,-31
+2026-27,espn,401909301,2026-11-13,UTA,Utah Jazz,HOU,Away,Toyota Center (Houston),HOU,False,7,6,5.41,2,False,0.0804,,,False,26,21,-3,-7
+2026-27,espn,401909301,2026-11-13,HOU,Houston Rockets,UTA,Home,Toyota Center (Houston),HOU,False,7,5,5.52,3,False,0.1348,,,False,34,27,3,7
+2026-27,espn,401909302,2026-11-13,GSW,Golden State Warriors,SAS,Away,Frost Bank Center,SAS,False,4,4,3.19,2,False,0.0806,,,False,11,8,-37,-38
+2026-27,espn,401909302,2026-11-13,SAS,San Antonio Spurs,GSW,Home,Frost Bank Center,SAS,False,4,2,3.044,2,True,0.1116,1.35,T. Reed Jr.,True,23,17,37,38
+2026-27,espn,401909303,2026-11-13,POR,Portland Trail Blazers,SAC,Away,Golden 1 Center,SAC,False,8,8,6.24,3,False,0.1757,,,False,31,29,15,13
+2026-27,espn,401909303,2026-11-13,SAC,Sacramento Kings,POR,Home,Golden 1 Center,SAC,False,2,2,1.649,1,False,0.0308,,,False,23,18,-15,-13
+2026-27,espn,401909304,2026-11-13,OKC,Oklahoma City Thunder,LAC,Away,Intuit Dome,LAC,False,5,4,3.944,2,False,0.0825,,,False,19,13,2,-1
+2026-27,espn,401909304,2026-11-13,LAC,LA Clippers,OKC,Home,Intuit Dome,LAC,False,4,2,3.177,1,True,0.0854,10.6,G. Dick,True,21,17,-2,1
+2026-27,espn,401909980,2026-11-14,DEN,Denver Nuggets,NOP,Away,Smoothie King Center,NOP,False,10,7,8.181,5,False,0.1674,,,False,37,28,4,8
+2026-27,espn,401909980,2026-11-14,NOP,New Orleans Pelicans,DEN,Home,Smoothie King Center,NOP,False,16,10,12.716,6,True,0.2614,9.9,D. Queen,True,33,21,-4,-8
+2026-27,espn,401909981,2026-11-14,DAL,Dallas Mavericks,CLE,Away,Rocket Arena,CLE,False,5,4,3.907,2,False,0.1076,,,False,31,25,-14,-10
+2026-27,espn,401909981,2026-11-14,CLE,Cleveland Cavaliers,DAL,Home,Rocket Arena,CLE,False,8,6,6.165,4,False,0.2007,,,False,18,16,14,10
+2026-27,espn,401909982,2026-11-14,DET,Detroit Pistons,MIA,Away,Kaseya Center,MIA,False,12,10,9.118,5,False,0.2729,,,False,32,28,-17,-20
+2026-27,espn,401909982,2026-11-14,MIA,Miami Heat,DET,Home,Kaseya Center,MIA,False,10,8,7.488,4,False,0.2168,,,False,40,33,17,20
 2026-27,espn,401909983,2026-11-14,BKN,Brooklyn Nets,MEM,Away,FedExForum,MEM,False,0,0,0.0,0,False,0.0,,,False,17,11,-19,-19
-2026-27,espn,401909983,2026-11-14,MEM,Memphis Grizzlies,BKN,Home,FedExForum,MEM,False,10,9,8.049,4,False,0.1584,,,False,29,22,19,19
-2026-27,espn,401909984,2026-11-14,CHI,Chicago Bulls,MIN,Away,Target Center,MIN,False,6,5,4.791,3,False,0.1203,,,False,18,15,8,11
-2026-27,espn,401909984,2026-11-14,MIN,Minnesota Timberwolves,CHI,Home,Target Center,MIN,False,8,6,6.471,4,False,0.1404,,,False,28,21,-8,-11
-2026-27,espn,401909985,2026-11-15,IND,Indiana Pacers,PHI,Away,Xfinity Mobile Arena,PHI,False,8,7,6.081,2,False,0.0972,,,False,23,20,-10,-7
-2026-27,espn,401909985,2026-11-15,PHI,Philadelphia 76ers,IND,Home,Xfinity Mobile Arena,PHI,False,11,8,8.329,5,False,0.2648,,,False,25,19,10,7
-2026-27,espn,401909986,2026-11-15,LAL,Los Angeles Lakers,PHX,Away,Mortgage Matchup Center,PHX,False,11,9,8.627,5,False,0.2099,,,False,36,29,24,8
-2026-27,espn,401909986,2026-11-15,PHX,Phoenix Suns,LAL,Home,Mortgage Matchup Center,PHX,False,10,7,7.757,3,True,0.2039,1.8,J. Goodwin,True,30,24,-24,-8
-2026-27,espn,401909987,2026-11-15,CHA,Charlotte Hornets,LAC,Away,Intuit Dome,LAC,False,7,6,5.97,3,False,0.0812,,,False,20,18,-1,-8
+2026-27,espn,401909983,2026-11-14,MEM,Memphis Grizzlies,BKN,Home,FedExForum,MEM,False,10,9,8.05,4,False,0.1594,,,False,29,22,19,19
+2026-27,espn,401909984,2026-11-14,CHI,Chicago Bulls,MIN,Away,Target Center,MIN,False,6,5,4.792,3,False,0.1202,,,False,18,15,8,11
+2026-27,espn,401909984,2026-11-14,MIN,Minnesota Timberwolves,CHI,Home,Target Center,MIN,False,8,6,6.483,4,False,0.1388,,,False,28,21,-8,-11
+2026-27,espn,401909985,2026-11-15,IND,Indiana Pacers,PHI,Away,Xfinity Mobile Arena,PHI,False,8,7,6.082,2,False,0.0971,,,False,23,20,-10,-7
+2026-27,espn,401909985,2026-11-15,PHI,Philadelphia 76ers,IND,Home,Xfinity Mobile Arena,PHI,False,11,8,8.33,5,False,0.2647,,,False,25,19,10,7
+2026-27,espn,401909986,2026-11-15,LAL,Los Angeles Lakers,PHX,Away,Mortgage Matchup Center,PHX,False,11,9,8.637,5,False,0.2087,,,False,36,29,24,8
+2026-27,espn,401909986,2026-11-15,PHX,Phoenix Suns,LAL,Home,Mortgage Matchup Center,PHX,False,10,7,7.812,3,True,0.1938,1.8,J. Goodwin,True,30,24,-24,-8
+2026-27,espn,401909987,2026-11-15,CHA,Charlotte Hornets,LAC,Away,Intuit Dome,LAC,False,7,6,5.971,3,False,0.0811,,,False,20,18,-1,-8
 2026-27,espn,401909987,2026-11-15,LAC,LA Clippers,CHA,Home,Intuit Dome,LAC,False,0,0,0.0,0,False,0.0,,,False,22,15,1,8
-2026-27,espn,401909988,2026-11-15,SAS,San Antonio Spurs,UTA,Away,Delta Center,UTA,False,8,7,6.51,4,False,0.1363,,,False,20,18,0,8
-2026-27,espn,401909988,2026-11-15,UTA,Utah Jazz,SAS,Home,Delta Center,UTA,False,3,3,2.39,1,False,0.0345,,,False,6,3,0,-8
-2026-27,espn,401909989,2026-11-15,DAL,Dallas Mavericks,BOS,Away,TD Garden,BOS,False,4,3,3.169,2,False,0.0893,,,False,17,14,-33,-37
-2026-27,espn,401909989,2026-11-15,BOS,Boston Celtics,DAL,Home,TD Garden,BOS,False,4,3,3.168,2,False,0.0907,,,False,16,12,33,37
-2026-27,espn,401909990,2026-11-15,NYK,New York Knicks,TOR,Away,Scotiabank Arena,TOR,False,2,2,1.51,1,False,0.06,,,False,28,23,-7,4
+2026-27,espn,401909988,2026-11-15,SAS,San Antonio Spurs,UTA,Away,Delta Center,UTA,False,8,7,6.54,4,False,0.1304,,,False,20,18,0,8
+2026-27,espn,401909988,2026-11-15,UTA,Utah Jazz,SAS,Home,Delta Center,UTA,False,3,3,2.371,1,False,0.0362,,,False,6,3,0,-8
+2026-27,espn,401909989,2026-11-15,DAL,Dallas Mavericks,BOS,Away,TD Garden,BOS,False,4,3,3.169,2,False,0.0891,,,False,17,14,-33,-37
+2026-27,espn,401909989,2026-11-15,BOS,Boston Celtics,DAL,Home,TD Garden,BOS,False,4,3,3.169,2,False,0.0906,,,False,16,12,33,37
+2026-27,espn,401909990,2026-11-15,NYK,New York Knicks,TOR,Away,Scotiabank Arena,TOR,False,2,2,1.493,1,False,0.0643,,,False,28,23,-7,4
 2026-27,espn,401909990,2026-11-15,TOR,Toronto Raptors,NYK,Home,Scotiabank Arena,TOR,False,0,0,0.0,0,False,0.0,,,False,19,11,7,-4
-2026-27,espn,401909991,2026-11-15,HOU,Houston Rockets,WAS,Away,Capital One Arena,WAS,False,5,4,3.984,2,False,0.1096,,,False,34,28,31,28
-2026-27,espn,401909991,2026-11-15,WAS,Washington Wizards,HOU,Home,Capital One Arena,WAS,False,14,10,10.213,5,False,0.3229,,,False,34,24,-31,-28
-2026-27,espn,401909992,2026-11-15,ATL,Atlanta Hawks,MIL,Away,Fiserv Forum,MIL,False,15,11,12.078,7,True,0.2709,5.6,J. Johnson,True,34,25,7,7
-2026-27,espn,401909992,2026-11-15,MIL,Milwaukee Bucks,ATL,Home,Fiserv Forum,MIL,False,9,6,6.845,3,False,0.174,,,True,18,14,-7,-7
-2026-27,espn,401909993,2026-11-15,OKC,Oklahoma City Thunder,SAC,Away,Golden 1 Center,SAC,False,11,9,8.365,5,False,0.2679,,,False,28,23,14,22
-2026-27,espn,401909993,2026-11-15,SAC,Sacramento Kings,OKC,Home,Golden 1 Center,SAC,False,11,9,8.253,5,True,0.3094,3.4,D. Cardwell,True,20,15,-14,-22
-2026-27,espn,401909994,2026-11-16,ORL,Orlando Magic,BOS,Away,TD Garden,BOS,False,4,3,3.19,2,False,0.0806,,,False,25,20,-2,10
-2026-27,espn,401909994,2026-11-16,BOS,Boston Celtics,ORL,Home,TD Garden,BOS,False,7,4,5.365,3,True,0.2126,9.88,M. Robinson,True,17,9,2,-10
-2026-27,espn,401909995,2026-11-16,CHI,Chicago Bulls,CLE,Away,Rocket Arena,CLE,False,5,4,3.956,2,False,0.0829,,,False,28,21,-9,-11
-2026-27,espn,401909995,2026-11-16,CLE,Cleveland Cavaliers,CHI,Home,Rocket Arena,CLE,False,12,8,9.012,5,False,0.2833,,,False,21,14,9,11
-2026-27,espn,401909996,2026-11-16,MEM,Memphis Grizzlies,WAS,Away,Capital One Arena,WAS,False,4,4,3.288,2,False,0.0644,,,False,17,14,14,16
-2026-27,espn,401909996,2026-11-16,WAS,Washington Wizards,MEM,Home,Capital One Arena,WAS,False,13,11,10.174,6,False,0.2587,,,False,36,29,-14,-16
-2026-27,espn,401909997,2026-11-16,PHI,Philadelphia 76ers,BKN,Away,Barclays Center,BKN,False,12,10,9.722,6,False,0.2099,,,False,38,32,10,12
-2026-27,espn,401909997,2026-11-16,BKN,Brooklyn Nets,PHI,Home,Barclays Center,BKN,False,7,3,5.271,3,True,0.1829,7.73,D. Wolf,True,34,22,-10,-12
-2026-27,espn,401909998,2026-11-16,HOU,Houston Rockets,MIA,Away,Kaseya Center,MIA,False,12,8,9.4,5,True,0.2366,5.0,O. Tshiebwe,True,30,24,-20,-18
-2026-27,espn,401909998,2026-11-16,MIA,Miami Heat,HOU,Home,Kaseya Center,MIA,False,4,3,3.2,1,False,0.0562,,,False,25,18,20,18
-2026-27,espn,401909999,2026-11-16,POR,Portland Trail Blazers,MIN,Away,Target Center,MIN,False,3,2,2.321,1,False,0.0373,,,False,15,12,-14,-8
-2026-27,espn,401909999,2026-11-16,MIN,Minnesota Timberwolves,POR,Home,Target Center,MIN,False,14,8,8.885,7,True,0.7089,6.33,R. Gobert,True,39,30,14,8
-2026-27,espn,401910000,2026-11-16,GSW,Golden State Warriors,NOP,Away,Smoothie King Center,NOP,False,5,3,3.747,2,False,0.1156,,,False,30,27,-28,-21
-2026-27,espn,401910000,2026-11-16,NOP,New Orleans Pelicans,GSW,Home,Smoothie King Center,NOP,False,4,3,3.573,2,False,0.0227,,,False,24,18,28,21
-2026-27,espn,401910001,2026-11-16,PHX,Phoenix Suns,DEN,Away,Ball Arena,DEN,False,6,4,4.699,3,True,0.2216,4.22,O. Ighodaro,True,25,15,8,12
-2026-27,espn,401910001,2026-11-16,DEN,Denver Nuggets,PHX,Home,Ball Arena,DEN,False,5,5,4.339,2,False,0.0495,,,False,19,16,-8,-12
-2026-27,espn,401910002,2026-11-17,NYK,New York Knicks,TOR,Away,Scotiabank Arena,TOR,False,9,9,7.269,3,False,0.0918,,,False,19,17,-3,9
+2026-27,espn,401909991,2026-11-15,HOU,Houston Rockets,WAS,Away,Capital One Arena,WAS,False,5,4,3.985,2,False,0.1094,,,False,34,28,31,28
+2026-27,espn,401909991,2026-11-15,WAS,Washington Wizards,HOU,Home,Capital One Arena,WAS,False,14,10,10.215,5,False,0.3227,,,False,34,24,-31,-28
+2026-27,espn,401909992,2026-11-15,ATL,Atlanta Hawks,MIL,Away,Fiserv Forum,MIL,False,15,11,12.04,7,True,0.2786,5.6,J. Johnson,True,34,25,7,7
+2026-27,espn,401909992,2026-11-15,MIL,Milwaukee Bucks,ATL,Home,Fiserv Forum,MIL,False,9,6,6.846,3,False,0.1739,,,True,18,14,-7,-7
+2026-27,espn,401909993,2026-11-15,OKC,Oklahoma City Thunder,SAC,Away,Golden 1 Center,SAC,False,11,9,8.367,5,False,0.2676,,,False,28,23,14,22
+2026-27,espn,401909993,2026-11-15,SAC,Sacramento Kings,OKC,Home,Golden 1 Center,SAC,False,11,9,8.316,5,True,0.3008,3.4,D. Cardwell,True,20,15,-14,-22
+2026-27,espn,401909994,2026-11-16,ORL,Orlando Magic,BOS,Away,TD Garden,BOS,False,4,3,3.133,2,False,0.0944,,,False,25,20,-2,10
+2026-27,espn,401909994,2026-11-16,BOS,Boston Celtics,ORL,Home,TD Garden,BOS,False,7,4,5.378,3,True,0.2108,9.88,M. Robinson,True,17,9,2,-10
+2026-27,espn,401909995,2026-11-16,CHI,Chicago Bulls,CLE,Away,Rocket Arena,CLE,False,5,4,3.957,2,False,0.0828,,,False,28,21,-9,-11
+2026-27,espn,401909995,2026-11-16,CLE,Cleveland Cavaliers,CHI,Home,Rocket Arena,CLE,False,12,8,8.933,5,False,0.2937,,,False,21,14,9,11
+2026-27,espn,401909996,2026-11-16,MEM,Memphis Grizzlies,WAS,Away,Capital One Arena,WAS,False,4,4,3.307,2,False,0.0606,,,False,17,14,14,16
+2026-27,espn,401909996,2026-11-16,WAS,Washington Wizards,MEM,Home,Capital One Arena,WAS,False,13,11,10.176,6,False,0.2584,,,False,36,29,-14,-16
+2026-27,espn,401909997,2026-11-16,PHI,Philadelphia 76ers,BKN,Away,Barclays Center,BKN,False,12,10,9.723,6,False,0.2098,,,False,38,32,10,12
+2026-27,espn,401909997,2026-11-16,BKN,Brooklyn Nets,PHI,Home,Barclays Center,BKN,False,7,3,5.272,3,True,0.1828,7.73,D. Wolf,True,34,22,-10,-12
+2026-27,espn,401909998,2026-11-16,HOU,Houston Rockets,MIA,Away,Kaseya Center,MIA,False,12,8,9.402,5,True,0.2362,5.0,O. Tshiebwe,True,30,24,-20,-18
+2026-27,espn,401909998,2026-11-16,MIA,Miami Heat,HOU,Home,Kaseya Center,MIA,False,4,3,3.218,1,False,0.0517,,,False,25,18,20,18
+2026-27,espn,401909999,2026-11-16,POR,Portland Trail Blazers,MIN,Away,Target Center,MIN,False,3,2,2.322,1,False,0.0372,,,False,15,12,-14,-8
+2026-27,espn,401909999,2026-11-16,MIN,Minnesota Timberwolves,POR,Home,Target Center,MIN,False,14,8,8.775,7,True,0.7241,6.33,R. Gobert,True,39,30,14,8
+2026-27,espn,401910000,2026-11-16,GSW,Golden State Warriors,NOP,Away,Smoothie King Center,NOP,False,5,3,3.743,2,False,0.1155,,,False,30,27,-28,-21
+2026-27,espn,401910000,2026-11-16,NOP,New Orleans Pelicans,GSW,Home,Smoothie King Center,NOP,False,4,3,3.58,2,False,0.0219,,,False,24,18,28,21
+2026-27,espn,401910001,2026-11-16,PHX,Phoenix Suns,DEN,Away,Ball Arena,DEN,False,6,4,4.708,3,True,0.2208,4.22,O. Ighodaro,True,25,15,8,12
+2026-27,espn,401910001,2026-11-16,DEN,Denver Nuggets,PHX,Home,Ball Arena,DEN,False,5,5,4.359,2,False,0.0467,,,False,19,16,-8,-12
+2026-27,espn,401910002,2026-11-17,NYK,New York Knicks,TOR,Away,Scotiabank Arena,TOR,False,9,9,7.296,3,False,0.0873,,,False,19,17,-3,9
 2026-27,espn,401910002,2026-11-17,TOR,Toronto Raptors,NYK,Home,Scotiabank Arena,TOR,False,0,0,0.0,0,False,0.0,,,False,18,10,3,-9
 2026-27,espn,401910003,2026-11-17,POR,Portland Trail Blazers,MIN,Away,Target Center,MIN,False,0,0,0.0,0,False,0.0,,,False,20,13,0,-1
-2026-27,espn,401910003,2026-11-17,MIN,Minnesota Timberwolves,POR,Home,Target Center,MIN,False,6,2,4.268,3,True,0.2421,10.63,J. Beringer,True,24,12,0,1
-2026-27,espn,401910004,2026-11-17,DET,Detroit Pistons,SAS,Away,Frost Bank Center,SAS,False,4,3,3.123,1,False,0.0466,,,False,12,9,6,12
-2026-27,espn,401910004,2026-11-17,SAS,San Antonio Spurs,DET,Home,Frost Bank Center,SAS,False,7,5,5.937,3,False,0.0668,,,False,14,10,-6,-12
-2026-27,espn,401910005,2026-11-17,CHA,Charlotte Hornets,LAL,Away,crypto.com Arena,LAL,False,6,3,4.908,3,False,0.1109,,,True,20,16,13,-4
-2026-27,espn,401910005,2026-11-17,LAL,Los Angeles Lakers,CHA,Home,crypto.com Arena,LAL,False,8,6,6.149,4,False,0.2077,,,False,29,18,-13,4
-2026-27,espn,401910006,2026-11-17,UTA,Utah Jazz,LAC,Away,Intuit Dome,LAC,False,3,2,2.442,1,False,0.0346,,,False,18,14,2,25
-2026-27,espn,401910006,2026-11-17,LAC,LA Clippers,UTA,Home,Intuit Dome,LAC,False,4,4,3.434,1,False,0.0226,,,False,27,21,-2,-25
-2026-27,espn,401910007,2026-11-18,MEM,Memphis Grizzlies,CLE,Away,Rocket Arena,CLE,False,8,7,6.365,4,False,0.1172,,,False,29,24,1,3
-2026-27,espn,401910007,2026-11-18,CLE,Cleveland Cavaliers,MEM,Home,Rocket Arena,CLE,False,8,6,6.376,4,True,0.1598,0.11,S. Merrill,True,20,18,-1,-3
+2026-27,espn,401910003,2026-11-17,MIN,Minnesota Timberwolves,POR,Home,Target Center,MIN,False,6,2,4.255,3,True,0.2442,10.63,J. Beringer,True,24,12,0,1
+2026-27,espn,401910004,2026-11-17,DET,Detroit Pistons,SAS,Away,Frost Bank Center,SAS,False,4,3,3.107,1,False,0.0511,,,False,12,9,6,12
+2026-27,espn,401910004,2026-11-17,SAS,San Antonio Spurs,DET,Home,Frost Bank Center,SAS,False,7,5,5.947,3,False,0.0655,,,False,14,10,-6,-12
+2026-27,espn,401910005,2026-11-17,CHA,Charlotte Hornets,LAL,Away,crypto.com Arena,LAL,False,6,3,4.909,3,False,0.1108,,,True,20,16,13,-4
+2026-27,espn,401910005,2026-11-17,LAL,Los Angeles Lakers,CHA,Home,crypto.com Arena,LAL,False,8,6,6.159,4,False,0.2064,,,False,29,18,-13,4
+2026-27,espn,401910006,2026-11-17,UTA,Utah Jazz,LAC,Away,Intuit Dome,LAC,False,3,2,2.391,1,False,0.0438,,,False,18,14,2,25
+2026-27,espn,401910006,2026-11-17,LAC,LA Clippers,UTA,Home,Intuit Dome,LAC,False,4,4,3.422,1,False,0.0248,,,False,27,21,-2,-25
+2026-27,espn,401910007,2026-11-18,MEM,Memphis Grizzlies,CLE,Away,Rocket Arena,CLE,False,8,7,6.346,4,False,0.1218,,,False,29,24,1,3
+2026-27,espn,401910007,2026-11-18,CLE,Cleveland Cavaliers,MEM,Home,Rocket Arena,CLE,False,8,6,6.389,4,True,0.1567,0.11,S. Merrill,True,20,18,-1,-3
 2026-27,espn,401910008,2026-11-18,HOU,Houston Rockets,IND,Away,Gainbridge Fieldhouse,IND,False,1,1,0.842,0,False,0.0,,,False,17,12,17,15
-2026-27,espn,401910008,2026-11-18,IND,Indiana Pacers,HOU,Home,Gainbridge Fieldhouse,IND,False,6,5,4.651,2,False,0.1123,,,False,10,8,-17,-15
-2026-27,espn,401910009,2026-11-18,MIL,Milwaukee Bucks,MIA,Away,Kaseya Center,MIA,False,14,13,10.939,6,False,0.2547,,,False,39,30,-26,-7
-2026-27,espn,401910009,2026-11-18,MIA,Miami Heat,MIL,Home,Kaseya Center,MIA,False,9,8,6.41,4,False,0.2959,,,False,44,35,26,7
-2026-27,espn,401910010,2026-11-18,PHI,Philadelphia 76ers,ORL,Away,Kia Center,ORL,False,10,8,8.292,5,True,0.1473,5.65,J. Embiid,True,26,23,-5,5
-2026-27,espn,401910010,2026-11-18,ORL,Orlando Magic,PHI,Home,Kia Center,ORL,False,6,3,4.51,3,False,0.1733,,,False,17,9,5,-5
-2026-27,espn,401910011,2026-11-18,CHI,Chicago Bulls,BKN,Away,Barclays Center,BKN,False,2,2,1.596,1,False,0.0407,,,False,12,10,34,30
-2026-27,espn,401910011,2026-11-18,BKN,Brooklyn Nets,CHI,Home,Barclays Center,BKN,False,6,5,4.564,3,False,0.1627,,,False,19,14,-34,-30
-2026-27,espn,401910012,2026-11-18,WAS,Washington Wizards,TOR,Away,Scotiabank Arena,TOR,False,13,8,10.201,6,False,0.2467,,,True,27,20,-1,4
-2026-27,espn,401910012,2026-11-18,TOR,Toronto Raptors,WAS,Home,Scotiabank Arena,TOR,False,3,0,2.331,1,True,0.0372,10.07,I. Quickley,True,14,7,1,-4
-2026-27,espn,401910013,2026-11-18,DET,Detroit Pistons,NOP,Away,Smoothie King Center,NOP,False,16,15,12.342,7,False,0.3478,,,False,27,23,6,13
-2026-27,espn,401910013,2026-11-18,NOP,New Orleans Pelicans,DET,Home,Smoothie King Center,NOP,False,9,7,7.28,4,False,0.1628,,,False,28,24,-6,-13
-2026-27,espn,401910014,2026-11-18,ATL,Atlanta Hawks,OKC,Away,Paycom Center,OKC,False,5,4,3.864,2,False,0.1131,,,False,12,9,0,5
+2026-27,espn,401910008,2026-11-18,IND,Indiana Pacers,HOU,Home,Gainbridge Fieldhouse,IND,False,6,5,4.651,2,False,0.1122,,,False,10,8,-17,-15
+2026-27,espn,401910009,2026-11-18,MIL,Milwaukee Bucks,MIA,Away,Kaseya Center,MIA,False,14,13,10.941,6,False,0.2544,,,False,39,30,-26,-7
+2026-27,espn,401910009,2026-11-18,MIA,Miami Heat,MIL,Home,Kaseya Center,MIA,False,9,8,6.506,4,False,0.2766,,,False,44,35,26,7
+2026-27,espn,401910010,2026-11-18,PHI,Philadelphia 76ers,ORL,Away,Kia Center,ORL,False,10,8,8.292,5,True,0.1472,5.65,J. Embiid,True,26,23,-5,5
+2026-27,espn,401910010,2026-11-18,ORL,Orlando Magic,PHI,Home,Kia Center,ORL,False,6,3,4.511,3,False,0.1731,,,False,17,9,5,-5
+2026-27,espn,401910011,2026-11-18,CHI,Chicago Bulls,BKN,Away,Barclays Center,BKN,False,2,2,1.597,1,False,0.0406,,,False,12,10,34,30
+2026-27,espn,401910011,2026-11-18,BKN,Brooklyn Nets,CHI,Home,Barclays Center,BKN,False,6,5,4.565,3,False,0.1626,,,False,19,14,-34,-30
+2026-27,espn,401910012,2026-11-18,WAS,Washington Wizards,TOR,Away,Scotiabank Arena,TOR,False,13,8,10.202,6,False,0.2466,,,True,27,20,-1,4
+2026-27,espn,401910012,2026-11-18,TOR,Toronto Raptors,WAS,Home,Scotiabank Arena,TOR,False,3,0,2.356,1,True,0.0363,10.07,I. Quickley,True,14,7,1,-4
+2026-27,espn,401910013,2026-11-18,DET,Detroit Pistons,NOP,Away,Smoothie King Center,NOP,False,16,15,12.311,7,False,0.3521,,,False,27,23,6,13
+2026-27,espn,401910013,2026-11-18,NOP,New Orleans Pelicans,DET,Home,Smoothie King Center,NOP,False,9,7,7.287,4,False,0.1623,,,False,28,24,-6,-13
+2026-27,espn,401910014,2026-11-18,ATL,Atlanta Hawks,OKC,Away,Paycom Center,OKC,False,5,4,3.839,2,False,0.1154,,,False,12,9,0,5
 2026-27,espn,401910014,2026-11-18,OKC,Oklahoma City Thunder,ATL,Home,Paycom Center,OKC,False,0,0,0.0,0,False,0.0,,,False,21,11,0,-5
-2026-27,espn,401910015,2026-11-18,BOS,Boston Celtics,DEN,Away,Ball Arena,DEN,False,3,2,2.129,1,False,0.0662,,,False,12,10,0,-4
-2026-27,espn,401910015,2026-11-18,DEN,Denver Nuggets,BOS,Home,Ball Arena,DEN,False,17,15,13.741,8,False,0.2757,,,False,29,24,0,4
-2026-27,espn,401910016,2026-11-18,GSW,Golden State Warriors,DAL,Away,American Airlines Center,DAL,False,2,2,1.614,1,False,0.0373,,,False,17,9,-20,-22
-2026-27,espn,401910016,2026-11-18,DAL,Dallas Mavericks,GSW,Home,American Airlines Center,DAL,False,6,2,4.598,3,True,0.1654,9.23,D. Gafford,True,19,15,20,22
-2026-27,espn,401910017,2026-11-18,UTA,Utah Jazz,LAL,Away,crypto.com Arena,LAL,False,10,8,8.099,5,False,0.168,,,False,27,21,2,12
-2026-27,espn,401910017,2026-11-18,LAL,Los Angeles Lakers,UTA,Home,crypto.com Arena,LAL,False,4,1,2.592,2,True,0.2326,10.08,W. Kessler,True,28,20,-2,-12
-2026-27,espn,401910018,2026-11-18,PHX,Phoenix Suns,SAC,Away,Golden 1 Center,SAC,False,5,4,4.06,2,False,0.1126,,,False,22,17,15,21
-2026-27,espn,401910018,2026-11-18,SAC,Sacramento Kings,PHX,Home,Golden 1 Center,SAC,False,3,1,2.264,1,True,0.0759,3.77,D. Plowden,True,15,11,-15,-21
-2026-27,espn,401910019,2026-11-19,GSW,Golden State Warriors,MEM,Away,FedExForum,MEM,False,12,10,9.316,6,False,0.2691,,,False,32,27,-19,-28
-2026-27,espn,401910019,2026-11-19,MEM,Memphis Grizzlies,GSW,Home,FedExForum,MEM,False,5,5,3.891,0,False,0.0,,,False,17,17,19,28
-2026-27,espn,401910020,2026-11-19,POR,Portland Trail Blazers,MIL,Away,Fiserv Forum,MIL,False,7,6,5.869,3,False,0.0783,,,False,32,25,4,10
-2026-27,espn,401910020,2026-11-19,MIL,Milwaukee Bucks,POR,Home,Fiserv Forum,MIL,False,3,2,2.281,1,False,0.0643,,,False,26,18,-4,-10
-2026-27,espn,401910021,2026-11-19,NYK,New York Knicks,MIN,Away,Target Center,MIN,False,4,4,3.279,1,False,0.0251,,,False,11,11,14,5
+2026-27,espn,401910015,2026-11-18,BOS,Boston Celtics,DEN,Away,Ball Arena,DEN,False,3,2,2.129,1,False,0.0661,,,False,12,10,0,-4
+2026-27,espn,401910015,2026-11-18,DEN,Denver Nuggets,BOS,Home,Ball Arena,DEN,False,17,15,13.789,8,False,0.27,,,False,29,24,0,4
+2026-27,espn,401910016,2026-11-18,GSW,Golden State Warriors,DAL,Away,American Airlines Center,DAL,False,2,2,1.614,1,False,0.0372,,,False,17,9,-20,-22
+2026-27,espn,401910016,2026-11-18,DAL,Dallas Mavericks,GSW,Home,American Airlines Center,DAL,False,6,2,4.599,3,True,0.1653,9.23,D. Gafford,True,19,15,20,22
+2026-27,espn,401910017,2026-11-18,UTA,Utah Jazz,LAL,Away,crypto.com Arena,LAL,False,10,8,7.999,5,False,0.1851,,,False,27,21,2,12
+2026-27,espn,401910017,2026-11-18,LAL,Los Angeles Lakers,UTA,Home,crypto.com Arena,LAL,False,4,1,2.579,2,True,0.2365,10.08,W. Kessler,True,28,20,-2,-12
+2026-27,espn,401910018,2026-11-18,PHX,Phoenix Suns,SAC,Away,Golden 1 Center,SAC,False,5,4,4.067,2,False,0.1121,,,False,22,17,15,21
+2026-27,espn,401910018,2026-11-18,SAC,Sacramento Kings,PHX,Home,Golden 1 Center,SAC,False,3,1,2.24,1,True,0.0758,3.77,D. Plowden,True,15,11,-15,-21
+2026-27,espn,401910019,2026-11-19,GSW,Golden State Warriors,MEM,Away,FedExForum,MEM,False,12,10,9.298,6,False,0.2724,,,False,32,27,-19,-28
+2026-27,espn,401910019,2026-11-19,MEM,Memphis Grizzlies,GSW,Home,FedExForum,MEM,False,5,5,3.882,0,False,0.0,,,False,17,17,19,28
+2026-27,espn,401910020,2026-11-19,POR,Portland Trail Blazers,MIL,Away,Fiserv Forum,MIL,False,7,6,5.932,3,False,0.0706,,,False,32,25,4,10
+2026-27,espn,401910020,2026-11-19,MIL,Milwaukee Bucks,POR,Home,Fiserv Forum,MIL,False,3,2,2.282,1,False,0.0642,,,False,26,18,-4,-10
+2026-27,espn,401910021,2026-11-19,NYK,New York Knicks,MIN,Away,Target Center,MIN,False,4,4,3.271,1,False,0.0251,,,False,11,11,14,5
 2026-27,espn,401910021,2026-11-19,MIN,Minnesota Timberwolves,NYK,Home,Target Center,MIN,False,1,1,0.829,0,False,0.0,,,False,17,15,-14,-5
-2026-27,espn,401910022,2026-11-19,LAC,LA Clippers,SAS,Away,Frost Bank Center,SAS,False,5,4,3.279,2,False,0.2217,,,False,17,15,-4,-12
-2026-27,espn,401910022,2026-11-19,SAS,San Antonio Spurs,LAC,Home,Frost Bank Center,SAS,False,5,5,3.992,2,False,0.0716,,,False,23,21,4,12
-2026-27,espn,401909305,2026-11-20,CHA,Charlotte Hornets,ATL,Away,State Farm Arena,ATL,False,4,2,2.875,2,False,0.1519,,,False,16,10,-11,-14
-2026-27,espn,401909305,2026-11-20,ATL,Atlanta Hawks,CHA,Home,State Farm Arena,ATL,False,5,4,3.715,2,False,0.1557,,,False,15,12,11,14
-2026-27,espn,401909306,2026-11-20,ORL,Orlando Magic,BKN,Away,Barclays Center,BKN,False,2,0,1.464,1,True,0.0718,11.52,A. Black,True,23,16,3,2
+2026-27,espn,401910022,2026-11-19,LAC,LA Clippers,SAS,Away,Frost Bank Center,SAS,False,5,4,3.251,2,False,0.2285,,,False,17,15,-4,-12
+2026-27,espn,401910022,2026-11-19,SAS,San Antonio Spurs,LAC,Home,Frost Bank Center,SAS,False,5,5,4.012,2,False,0.0697,,,False,23,21,4,12
+2026-27,espn,401909305,2026-11-20,CHA,Charlotte Hornets,ATL,Away,State Farm Arena,ATL,False,4,2,2.875,2,False,0.1518,,,False,16,10,-11,-14
+2026-27,espn,401909305,2026-11-20,ATL,Atlanta Hawks,CHA,Home,State Farm Arena,ATL,False,5,4,3.727,2,False,0.1542,,,False,15,12,11,14
+2026-27,espn,401909306,2026-11-20,ORL,Orlando Magic,BKN,Away,Barclays Center,BKN,False,2,0,1.453,1,True,0.0749,11.52,A. Black,True,23,16,3,2
 2026-27,espn,401909306,2026-11-20,BKN,Brooklyn Nets,ORL,Home,Barclays Center,BKN,False,3,3,2.37,1,False,0.0401,,,False,27,23,-3,-2
-2026-27,espn,401909307,2026-11-20,IND,Indiana Pacers,CLE,Away,Rocket Arena,CLE,False,14,11,10.539,7,False,0.3639,,,False,27,19,-22,-9
-2026-27,espn,401909307,2026-11-20,CLE,Cleveland Cavaliers,IND,Home,Rocket Arena,CLE,False,9,8,7.621,4,False,0.0892,,,False,20,17,22,9
-2026-27,espn,401909308,2026-11-20,TOR,Toronto Raptors,DET,Away,Little Caesars Arena,DET,False,2,2,1.589,1,False,0.0422,,,False,14,12,5,3
-2026-27,espn,401909308,2026-11-20,DET,Detroit Pistons,TOR,Home,Little Caesars Arena,DET,False,11,7,8.57,5,True,0.2309,0.04,C. Cunningham,True,21,16,-5,-3
+2026-27,espn,401909307,2026-11-20,IND,Indiana Pacers,CLE,Away,Rocket Arena,CLE,False,14,11,10.54,7,False,0.3637,,,False,27,19,-22,-9
+2026-27,espn,401909307,2026-11-20,CLE,Cleveland Cavaliers,IND,Home,Rocket Arena,CLE,False,9,8,7.614,4,False,0.09,,,False,20,17,22,9
+2026-27,espn,401909308,2026-11-20,TOR,Toronto Raptors,DET,Away,Little Caesars Arena,DET,False,2,2,1.594,1,False,0.0412,,,False,14,12,5,3
+2026-27,espn,401909308,2026-11-20,DET,Detroit Pistons,TOR,Home,Little Caesars Arena,DET,False,11,7,8.564,5,True,0.2303,0.04,C. Cunningham,True,21,16,-5,-3
 2026-27,espn,401909309,2026-11-20,WAS,Washington Wizards,CHI,Away,United Center,CHI,False,4,3,3.333,2,False,0.0557,,,False,17,9,6,4
-2026-27,espn,401909309,2026-11-20,CHI,Chicago Bulls,WAS,Home,United Center,CHI,False,13,10,10.113,6,True,0.2735,7.87,N. Essengue,True,16,13,-6,-4
-2026-27,espn,401909310,2026-11-20,NOP,New Orleans Pelicans,OKC,Away,Paycom Center,OKC,False,5,5,4.038,2,False,0.08,,,False,24,19,6,-6
-2026-27,espn,401909310,2026-11-20,OKC,Oklahoma City Thunder,NOP,Home,Paycom Center,OKC,False,11,8,8.627,5,False,0.2212,,,False,20,14,-6,6
-2026-27,espn,401909311,2026-11-20,PHX,Phoenix Suns,UTA,Away,Delta Center,UTA,False,3,2,2.551,1,False,0.0089,,,False,25,17,13,10
-2026-27,espn,401909311,2026-11-20,UTA,Utah Jazz,PHX,Home,Delta Center,UTA,False,7,4,5.491,3,False,0.1353,,,True,34,21,-13,-10
-2026-27,espn,401909312,2026-11-20,HOU,Houston Rockets,DEN,Away,Ball Arena,DEN,False,9,3,6.888,4,True,0.2175,7.02,A. Thompson,True,35,23,3,-9
-2026-27,espn,401909312,2026-11-20,DEN,Denver Nuggets,HOU,Home,Ball Arena,DEN,False,15,15,12.39,7,False,0.2228,,,False,28,26,-3,9
-2026-27,espn,401909313,2026-11-20,SAC,Sacramento Kings,LAL,Away,crypto.com Arena,LAL,False,5,4,3.939,2,False,0.0833,,,False,12,9,2,-2
-2026-27,espn,401909313,2026-11-20,LAL,Los Angeles Lakers,SAC,Home,crypto.com Arena,LAL,False,7,4,5.161,3,True,0.245,0.09,W. Kessler,True,22,17,-2,2
+2026-27,espn,401909309,2026-11-20,CHI,Chicago Bulls,WAS,Home,United Center,CHI,False,13,10,10.115,6,True,0.2733,7.87,N. Essengue,True,16,13,-6,-4
+2026-27,espn,401909310,2026-11-20,NOP,New Orleans Pelicans,OKC,Away,Paycom Center,OKC,False,5,5,4.056,2,False,0.0768,,,False,24,19,6,-6
+2026-27,espn,401909310,2026-11-20,OKC,Oklahoma City Thunder,NOP,Home,Paycom Center,OKC,False,11,8,8.628,5,False,0.221,,,False,20,14,-6,6
+2026-27,espn,401909311,2026-11-20,PHX,Phoenix Suns,UTA,Away,Delta Center,UTA,False,3,2,2.524,1,False,0.0085,,,False,25,17,13,10
+2026-27,espn,401909311,2026-11-20,UTA,Utah Jazz,PHX,Home,Delta Center,UTA,False,7,4,5.457,3,False,0.1401,,,True,34,21,-13,-10
+2026-27,espn,401909312,2026-11-20,HOU,Houston Rockets,DEN,Away,Ball Arena,DEN,False,9,3,6.889,4,True,0.2174,7.02,A. Thompson,True,35,23,3,-9
+2026-27,espn,401909312,2026-11-20,DEN,Denver Nuggets,HOU,Home,Ball Arena,DEN,False,15,15,12.446,7,False,0.2158,,,False,28,26,-3,9
+2026-27,espn,401909313,2026-11-20,SAC,Sacramento Kings,LAL,Away,crypto.com Arena,LAL,False,5,4,3.975,2,False,0.0766,,,False,12,9,2,-2
+2026-27,espn,401909313,2026-11-20,LAL,Los Angeles Lakers,SAC,Home,crypto.com Arena,LAL,False,7,4,5.155,3,True,0.2469,0.09,W. Kessler,True,22,17,-2,2
 2026-27,espn,401910023,2026-11-21,MIL,Milwaukee Bucks,PHI,Away,Xfinity Mobile Arena,PHI,False,7,6,5.768,3,False,0.0805,,,False,18,17,-6,-3
-2026-27,espn,401910023,2026-11-21,PHI,Philadelphia 76ers,MIL,Home,Xfinity Mobile Arena,PHI,False,12,11,9.794,5,False,0.1481,,,False,37,33,6,3
-2026-27,espn,401910024,2026-11-21,POR,Portland Trail Blazers,NYK,Away,Madison Square Garden,NYK,False,7,4,4.963,3,True,0.221,5.23,D. Avdija,True,17,13,-9,-1
-2026-27,espn,401910024,2026-11-21,NYK,New York Knicks,POR,Home,Madison Square Garden,NYK,False,1,1,0.841,0,False,0.0,,,False,6,4,9,1
-2026-27,espn,401910025,2026-11-21,LAC,LA Clippers,DAL,Away,American Airlines Center,DAL,False,8,6,6.028,3,False,0.1743,,,True,24,19,-4,-10
-2026-27,espn,401910025,2026-11-21,DAL,Dallas Mavericks,LAC,Home,American Airlines Center,DAL,False,7,5,5.893,3,True,0.0731,5.87,C. Flagg,True,34,23,4,10
-2026-27,espn,401910026,2026-11-21,MEM,Memphis Grizzlies,MIN,Away,Target Center,MIN,False,1,1,0.901,0,False,0.0,,,False,16,11,-21,-9
+2026-27,espn,401910023,2026-11-21,PHI,Philadelphia 76ers,MIL,Home,Xfinity Mobile Arena,PHI,False,12,11,9.795,5,False,0.148,,,False,37,33,6,3
+2026-27,espn,401910024,2026-11-21,POR,Portland Trail Blazers,NYK,Away,Madison Square Garden,NYK,False,7,4,4.952,3,True,0.2198,5.23,D. Avdija,True,17,13,-9,-1
+2026-27,espn,401910024,2026-11-21,NYK,New York Knicks,POR,Home,Madison Square Garden,NYK,False,1,1,0.842,0,False,0.0,,,False,6,4,9,1
+2026-27,espn,401910025,2026-11-21,LAC,LA Clippers,DAL,Away,American Airlines Center,DAL,False,8,6,5.999,3,False,0.1775,,,True,24,19,-4,-10
+2026-27,espn,401910025,2026-11-21,DAL,Dallas Mavericks,LAC,Home,American Airlines Center,DAL,False,7,5,5.894,3,True,0.0731,5.87,C. Flagg,True,34,23,4,10
+2026-27,espn,401910026,2026-11-21,MEM,Memphis Grizzlies,MIN,Away,Target Center,MIN,False,1,1,0.887,0,False,0.0,,,False,16,11,-21,-9
 2026-27,espn,401910026,2026-11-21,MIN,Minnesota Timberwolves,MEM,Home,Target Center,MIN,False,0,0,0.0,0,False,0.0,,,False,10,8,21,9
-2026-27,espn,401910027,2026-11-21,NOP,New Orleans Pelicans,SAS,Away,Frost Bank Center,SAS,False,4,3,2.926,2,False,0.1473,,,False,25,17,-23,-23
-2026-27,espn,401910027,2026-11-21,SAS,San Antonio Spurs,NOP,Home,Frost Bank Center,SAS,False,3,3,2.3,1,False,0.0694,,,False,20,15,23,23
-2026-27,espn,401910028,2026-11-21,BOS,Boston Celtics,SAC,Away,Golden 1 Center,SAC,False,9,5,6.289,4,True,0.3517,2.52,N. Queta,True,25,15,-9,-1
-2026-27,espn,401910028,2026-11-21,SAC,Sacramento Kings,BOS,Home,Golden 1 Center,SAC,False,5,5,4.074,2,False,0.0696,,,False,32,26,9,1
+2026-27,espn,401910027,2026-11-21,NOP,New Orleans Pelicans,SAS,Away,Frost Bank Center,SAS,False,4,3,2.927,2,False,0.1471,,,False,25,17,-23,-23
+2026-27,espn,401910027,2026-11-21,SAS,San Antonio Spurs,NOP,Home,Frost Bank Center,SAS,False,3,3,2.315,1,False,0.0656,,,False,20,15,23,23
+2026-27,espn,401910028,2026-11-21,BOS,Boston Celtics,SAC,Away,Golden 1 Center,SAC,False,9,5,6.285,4,True,0.3523,2.52,N. Queta,True,25,15,-9,-1
+2026-27,espn,401910028,2026-11-21,SAC,Sacramento Kings,BOS,Home,Golden 1 Center,SAC,False,5,5,4.124,2,False,0.0607,,,False,32,26,9,1
 2026-27,espn,401910029,2026-11-22,DET,Detroit Pistons,ATL,Away,State Farm Arena,ATL,False,0,0,0.0,0,False,0.0,,,False,14,14,11,-10
-2026-27,espn,401910029,2026-11-22,ATL,Atlanta Hawks,DET,Home,State Farm Arena,ATL,False,7,6,5.24,3,False,0.2042,,,False,23,20,-11,10
-2026-27,espn,401910030,2026-11-22,OKC,Oklahoma City Thunder,MIA,Away,Kaseya Center,MIA,False,5,5,3.956,2,False,0.083,,,False,19,13,-15,-10
-2026-27,espn,401910030,2026-11-22,MIA,Miami Heat,OKC,Home,Kaseya Center,MIA,False,6,5,4.493,3,False,0.1774,,,False,21,18,15,10
-2026-27,espn,401910031,2026-11-22,ORL,Orlando Magic,WAS,Away,Capital One Arena,WAS,False,2,2,1.651,1,False,0.0305,,,False,13,12,-20,-20
-2026-27,espn,401910031,2026-11-22,WAS,Washington Wizards,ORL,Home,Capital One Arena,WAS,False,2,1,1.501,1,False,0.0622,,,False,20,16,20,20
-2026-27,espn,401910032,2026-11-22,DEN,Denver Nuggets,CHI,Away,United Center,CHI,False,7,5,5.989,3,False,0.0642,,,False,30,26,10,6
+2026-27,espn,401910029,2026-11-22,ATL,Atlanta Hawks,DET,Home,State Farm Arena,ATL,False,7,6,5.277,3,False,0.2018,,,False,23,20,-11,10
+2026-27,espn,401910030,2026-11-22,OKC,Oklahoma City Thunder,MIA,Away,Kaseya Center,MIA,False,5,5,3.956,2,False,0.0828,,,False,19,13,-15,-10
+2026-27,espn,401910030,2026-11-22,MIA,Miami Heat,OKC,Home,Kaseya Center,MIA,False,6,5,4.488,3,False,0.1787,,,False,21,18,15,10
+2026-27,espn,401910031,2026-11-22,ORL,Orlando Magic,WAS,Away,Capital One Arena,WAS,False,2,2,1.657,1,False,0.0293,,,False,13,12,-20,-20
+2026-27,espn,401910031,2026-11-22,WAS,Washington Wizards,ORL,Home,Capital One Arena,WAS,False,2,1,1.501,1,False,0.0621,,,False,20,16,20,20
+2026-27,espn,401910032,2026-11-22,DEN,Denver Nuggets,CHI,Away,United Center,CHI,False,7,5,6.023,3,False,0.0602,,,False,30,26,10,6
 2026-27,espn,401910032,2026-11-22,CHI,Chicago Bulls,DEN,Home,United Center,CHI,False,4,3,3.055,1,False,0.0322,,,False,20,16,-10,-6
 2026-27,espn,401910033,2026-11-22,DAL,Dallas Mavericks,UTA,Away,Delta Center,UTA,False,4,3,3.372,2,False,0.0487,,,False,17,14,17,2
-2026-27,espn,401910033,2026-11-22,UTA,Utah Jazz,DAL,Home,Delta Center,UTA,False,7,4,4.972,3,True,0.293,6.13,K. Filipowski,True,25,16,-17,-2
-2026-27,espn,401910034,2026-11-22,IND,Indiana Pacers,NYK,Away,Madison Square Garden,NYK,False,10,8,8.052,3,False,0.1,,,False,33,28,-11,-7
-2026-27,espn,401910034,2026-11-22,NYK,New York Knicks,IND,Home,Madison Square Garden,NYK,False,1,1,0.807,0,False,0.0,,,False,22,16,11,7
-2026-27,espn,401910035,2026-11-22,BOS,Boston Celtics,GSW,Away,Chase Center,GSW,False,2,1,1.667,1,False,0.0276,,,False,12,9,6,-1
+2026-27,espn,401910033,2026-11-22,UTA,Utah Jazz,DAL,Home,Delta Center,UTA,False,7,4,4.973,3,True,0.2928,6.13,K. Filipowski,True,25,16,-17,-2
+2026-27,espn,401910034,2026-11-22,IND,Indiana Pacers,NYK,Away,Madison Square Garden,NYK,False,10,8,8.053,3,False,0.0999,,,False,33,28,-11,-7
+2026-27,espn,401910034,2026-11-22,NYK,New York Knicks,IND,Home,Madison Square Garden,NYK,False,1,1,0.805,0,False,0.0,,,False,22,16,11,7
+2026-27,espn,401910035,2026-11-22,BOS,Boston Celtics,GSW,Away,Chase Center,GSW,False,2,1,1.68,1,False,0.0256,,,False,12,9,6,-1
 2026-27,espn,401910035,2026-11-22,GSW,Golden State Warriors,BOS,Home,Chase Center,GSW,False,0,0,0.0,0,False,0.0,,,False,10,8,-6,1
-2026-27,espn,401910036,2026-11-23,MEM,Memphis Grizzlies,CHA,Away,Spectrum Center,CHA,False,9,9,7.888,4,False,0.08,,,False,24,24,7,6
+2026-27,espn,401910036,2026-11-23,MEM,Memphis Grizzlies,CHA,Away,Spectrum Center,CHA,False,9,9,7.79,4,False,0.0906,,,False,24,24,7,6
 2026-27,espn,401910036,2026-11-23,CHA,Charlotte Hornets,MEM,Home,Spectrum Center,CHA,False,3,3,2.565,1,False,0.0199,,,False,19,17,-7,-6
 2026-27,espn,401910037,2026-11-23,POR,Portland Trail Blazers,PHI,Away,Xfinity Mobile Arena,PHI,False,2,0,1.565,1,True,0.0473,2.17,B. Carlson,True,26,17,9,17
-2026-27,espn,401910037,2026-11-23,PHI,Philadelphia 76ers,POR,Home,Xfinity Mobile Arena,PHI,False,3,2,2.253,1,False,0.0736,,,False,24,20,-9,-17
+2026-27,espn,401910037,2026-11-23,PHI,Philadelphia 76ers,POR,Home,Xfinity Mobile Arena,PHI,False,3,2,2.253,1,False,0.0735,,,False,24,20,-9,-17
 2026-27,espn,401910038,2026-11-23,OKC,Oklahoma City Thunder,IND,Away,Gainbridge Fieldhouse,IND,False,4,3,3.127,1,False,0.0353,,,False,21,19,-5,-5
 2026-27,espn,401910038,2026-11-23,IND,Indiana Pacers,OKC,Home,Gainbridge Fieldhouse,IND,False,2,1,1.612,1,False,0.0376,,,False,15,12,5,5
-2026-27,espn,401910039,2026-11-23,MIL,Milwaukee Bucks,TOR,Away,Scotiabank Arena,TOR,False,10,10,8.165,4,False,0.1364,,,False,24,20,5,5
-2026-27,espn,401910039,2026-11-23,TOR,Toronto Raptors,MIL,Home,Scotiabank Arena,TOR,False,8,5,5.93,4,True,0.2436,1.85,J. Shead,True,22,15,-5,-5
-2026-27,espn,401910040,2026-11-23,BKN,Brooklyn Nets,MIN,Away,Target Center,MIN,False,3,2,2.281,1,False,0.1017,,,False,21,18,-24,-26
-2026-27,espn,401910040,2026-11-23,MIN,Minnesota Timberwolves,BKN,Home,Target Center,MIN,False,5,5,4.081,2,False,0.0725,,,False,28,23,24,26
-2026-27,espn,401910041,2026-11-23,CLE,Cleveland Cavaliers,CHI,Away,United Center,CHI,False,8,8,6.208,4,False,0.1873,,,False,32,28,-4,-14
-2026-27,espn,401910041,2026-11-23,CHI,Chicago Bulls,CLE,Home,United Center,CHI,False,1,1,0.763,0,False,0.0,,,False,17,14,4,14
-2026-27,espn,401910042,2026-11-23,PHX,Phoenix Suns,NOP,Away,Smoothie King Center,NOP,False,4,3,3.057,2,False,0.1132,,,False,27,20,-4,4
-2026-27,espn,401910042,2026-11-23,NOP,New Orleans Pelicans,PHX,Home,Smoothie King Center,NOP,False,12,6,9.684,5,True,0.1758,6.25,D. Queen,True,26,18,4,-4
-2026-27,espn,401910043,2026-11-23,LAC,LA Clippers,HOU,Away,Toyota Center (Houston),HOU,False,8,6,6.356,2,False,0.0561,,,False,13,11,-10,-12
+2026-27,espn,401910039,2026-11-23,MIL,Milwaukee Bucks,TOR,Away,Scotiabank Arena,TOR,False,10,10,8.166,4,False,0.1364,,,False,24,20,5,5
+2026-27,espn,401910039,2026-11-23,TOR,Toronto Raptors,MIL,Home,Scotiabank Arena,TOR,False,8,5,5.992,4,True,0.23,1.85,J. Shead,True,22,15,-5,-5
+2026-27,espn,401910040,2026-11-23,BKN,Brooklyn Nets,MIN,Away,Target Center,MIN,False,3,2,2.282,1,False,0.1017,,,False,21,18,-24,-26
+2026-27,espn,401910040,2026-11-23,MIN,Minnesota Timberwolves,BKN,Home,Target Center,MIN,False,5,5,4.036,2,False,0.0833,,,False,28,23,24,26
+2026-27,espn,401910041,2026-11-23,CLE,Cleveland Cavaliers,CHI,Away,United Center,CHI,False,8,8,6.219,4,False,0.1849,,,False,32,28,-4,-14
+2026-27,espn,401910041,2026-11-23,CHI,Chicago Bulls,CLE,Home,United Center,CHI,False,1,1,0.764,0,False,0.0,,,False,17,14,4,14
+2026-27,espn,401910042,2026-11-23,PHX,Phoenix Suns,NOP,Away,Smoothie King Center,NOP,False,4,3,3.017,2,False,0.1217,,,False,27,20,-4,4
+2026-27,espn,401910042,2026-11-23,NOP,New Orleans Pelicans,PHX,Home,Smoothie King Center,NOP,False,12,6,9.609,5,True,0.1852,6.25,D. Queen,True,26,18,4,-4
+2026-27,espn,401910043,2026-11-23,LAC,LA Clippers,HOU,Away,Toyota Center (Houston),HOU,False,8,6,6.343,2,False,0.0581,,,False,13,11,-10,-12
 2026-27,espn,401910043,2026-11-23,HOU,Houston Rockets,LAC,Home,Toyota Center (Houston),HOU,False,1,0,0.735,0,False,0.0,,,False,15,12,10,12
-2026-27,espn,401910044,2026-11-23,UTA,Utah Jazz,LAL,Away,crypto.com Arena,LAL,False,6,5,4.492,3,False,0.1981,,,False,21,14,-1,-15
-2026-27,espn,401910044,2026-11-23,LAL,Los Angeles Lakers,UTA,Home,crypto.com Arena,LAL,False,15,11,11.255,7,True,0.3952,1.47,W. Kessler,True,35,27,1,15
-2026-27,espn,401910045,2026-11-23,SAS,San Antonio Spurs,SAC,Away,Golden 1 Center,SAC,False,5,5,4.046,2,False,0.0716,,,False,25,23,18,16
-2026-27,espn,401910045,2026-11-23,SAC,Sacramento Kings,SAS,Home,Golden 1 Center,SAC,False,5,3,3.8,2,False,0.1185,,,False,14,9,-18,-16
-2026-27,espn,401909314,2026-11-24,DET,Detroit Pistons,ORL,Away,Kia Center,ORL,False,6,5,4.66,2,False,0.1221,,,False,15,11,12,18
-2026-27,espn,401909314,2026-11-24,ORL,Orlando Magic,DET,Home,Kia Center,ORL,False,1,1,0.809,0,False,0.0,,,False,8,6,-12,-18
-2026-27,espn,401909315,2026-11-24,BOS,Boston Celtics,WAS,Away,Capital One Arena,WAS,False,11,7,9.097,5,False,0.1644,,,True,25,17,15,15
-2026-27,espn,401909315,2026-11-24,WAS,Washington Wizards,BOS,Home,Capital One Arena,WAS,False,7,6,5.852,3,False,0.1014,,,False,26,22,-15,-15
-2026-27,espn,401909316,2026-11-24,DAL,Dallas Mavericks,DEN,Away,Ball Arena,DEN,False,11,8,8.525,5,True,0.2503,3.07,D. Gafford,True,20,13,7,19
-2026-27,espn,401909316,2026-11-24,DEN,Denver Nuggets,DAL,Home,Ball Arena,DEN,False,9,8,7.487,3,False,0.1179,,,False,24,21,-7,-19
-2026-27,espn,401909317,2026-11-25,MIA,Miami Heat,PHI,Away,Xfinity Mobile Arena,PHI,False,3,2,2.066,1,False,0.1159,,,False,26,18,-9,-7
-2026-27,espn,401909317,2026-11-25,PHI,Philadelphia 76ers,MIA,Home,Xfinity Mobile Arena,PHI,False,4,2,3.064,2,True,0.1084,4.37,D. Wade,True,17,13,9,7
-2026-27,espn,401909318,2026-11-25,CHI,Chicago Bulls,CHA,Away,Spectrum Center,CHA,False,8,7,6.433,4,False,0.1601,,,False,20,16,2,2
-2026-27,espn,401909318,2026-11-25,CHA,Charlotte Hornets,CHI,Home,Spectrum Center,CHA,False,13,11,10.498,6,True,0.2264,6.63,N. Reid,True,26,22,-2,-2
-2026-27,espn,401909319,2026-11-25,CLE,Cleveland Cavaliers,NYK,Away,Madison Square Garden,NYK,False,3,1,2.376,1,False,0.0437,,,False,28,22,3,-19
-2026-27,espn,401909319,2026-11-25,NYK,New York Knicks,CLE,Home,Madison Square Garden,NYK,False,3,2,2.161,1,False,0.0847,,,False,15,12,-3,19
-2026-27,espn,401909320,2026-11-25,MIN,Minnesota Timberwolves,OKC,Away,Paycom Center,OKC,False,6,5,4.617,3,False,0.1649,,,False,24,16,4,7
+2026-27,espn,401910044,2026-11-23,UTA,Utah Jazz,LAL,Away,crypto.com Arena,LAL,False,6,5,4.484,3,False,0.1993,,,False,21,14,-1,-15
+2026-27,espn,401910044,2026-11-23,LAL,Los Angeles Lakers,UTA,Home,crypto.com Arena,LAL,False,15,11,11.261,7,True,0.3966,1.47,W. Kessler,True,35,27,1,15
+2026-27,espn,401910045,2026-11-23,SAS,San Antonio Spurs,SAC,Away,Golden 1 Center,SAC,False,5,5,4.061,2,False,0.0697,,,False,25,23,18,16
+2026-27,espn,401910045,2026-11-23,SAC,Sacramento Kings,SAS,Home,Golden 1 Center,SAC,False,5,3,3.832,2,False,0.1142,,,False,14,9,-18,-16
+2026-27,espn,401909314,2026-11-24,DET,Detroit Pistons,ORL,Away,Kia Center,ORL,False,6,5,4.613,2,False,0.1334,,,False,15,11,12,18
+2026-27,espn,401909314,2026-11-24,ORL,Orlando Magic,DET,Home,Kia Center,ORL,False,1,1,0.818,0,False,0.0,,,False,8,6,-12,-18
+2026-27,espn,401909315,2026-11-24,BOS,Boston Celtics,WAS,Away,Capital One Arena,WAS,False,11,7,9.141,5,False,0.1576,,,True,25,17,15,15
+2026-27,espn,401909315,2026-11-24,WAS,Washington Wizards,BOS,Home,Capital One Arena,WAS,False,7,6,5.852,3,False,0.1013,,,False,26,22,-15,-15
+2026-27,espn,401909316,2026-11-24,DAL,Dallas Mavericks,DEN,Away,Ball Arena,DEN,False,11,8,8.526,5,True,0.2501,3.07,D. Gafford,True,20,13,7,19
+2026-27,espn,401909316,2026-11-24,DEN,Denver Nuggets,DAL,Home,Ball Arena,DEN,False,9,8,7.51,3,False,0.1161,,,False,24,21,-7,-19
+2026-27,espn,401909317,2026-11-25,MIA,Miami Heat,PHI,Away,Xfinity Mobile Arena,PHI,False,3,2,2.098,1,False,0.1063,,,False,26,18,-9,-7
+2026-27,espn,401909317,2026-11-25,PHI,Philadelphia 76ers,MIA,Home,Xfinity Mobile Arena,PHI,False,4,2,3.064,2,True,0.1083,4.37,D. Wade,True,17,13,9,7
+2026-27,espn,401909318,2026-11-25,CHI,Chicago Bulls,CHA,Away,Spectrum Center,CHA,False,8,7,6.433,4,False,0.16,,,False,20,16,2,2
+2026-27,espn,401909318,2026-11-25,CHA,Charlotte Hornets,CHI,Home,Spectrum Center,CHA,False,13,11,10.499,6,True,0.2262,6.63,N. Reid,True,26,22,-2,-2
+2026-27,espn,401909319,2026-11-25,CLE,Cleveland Cavaliers,NYK,Away,Madison Square Garden,NYK,False,3,1,2.374,1,False,0.0441,,,False,28,22,3,-19
+2026-27,espn,401909319,2026-11-25,NYK,New York Knicks,CLE,Home,Madison Square Garden,NYK,False,3,2,2.162,1,False,0.0846,,,False,15,12,-3,19
+2026-27,espn,401909320,2026-11-25,MIN,Minnesota Timberwolves,OKC,Away,Paycom Center,OKC,False,6,5,4.618,3,False,0.1628,,,False,24,16,4,7
 2026-27,espn,401909320,2026-11-25,OKC,Oklahoma City Thunder,MIN,Home,Paycom Center,OKC,False,1,1,0.789,0,False,0.0,,,False,18,11,-4,-7
-2026-27,espn,401909321,2026-11-25,LAC,LA Clippers,MEM,Away,FedExForum,MEM,False,17,14,13.61,8,False,0.3261,,,False,28,25,-13,-18
-2026-27,espn,401909321,2026-11-25,MEM,Memphis Grizzlies,LAC,Home,FedExForum,MEM,False,4,4,3.161,2,False,0.0861,,,False,14,12,13,18
-2026-27,espn,401909322,2026-11-25,BKN,Brooklyn Nets,MIL,Away,Fiserv Forum,MIL,False,13,10,10.228,6,False,0.2424,,,True,26,20,6,7
+2026-27,espn,401909321,2026-11-25,LAC,LA Clippers,MEM,Away,FedExForum,MEM,False,17,14,13.628,8,False,0.3243,,,False,28,25,-13,-18
+2026-27,espn,401909321,2026-11-25,MEM,Memphis Grizzlies,LAC,Home,FedExForum,MEM,False,4,4,3.161,2,False,0.086,,,False,14,12,13,18
+2026-27,espn,401909322,2026-11-25,BKN,Brooklyn Nets,MIL,Away,Fiserv Forum,MIL,False,13,10,10.229,6,False,0.2422,,,True,26,20,6,7
 2026-27,espn,401909322,2026-11-25,MIL,Milwaukee Bucks,BKN,Home,Fiserv Forum,MIL,False,0,0,0.0,0,False,0.0,,,False,16,10,-6,-7
-2026-27,espn,401909323,2026-11-25,PHX,Phoenix Suns,HOU,Away,Toyota Center (Houston),HOU,False,7,5,5.397,2,False,0.058,,,False,28,23,-11,-12
+2026-27,espn,401909323,2026-11-25,PHX,Phoenix Suns,HOU,Away,Toyota Center (Houston),HOU,False,7,5,5.412,2,False,0.0584,,,False,28,23,-11,-12
 2026-27,espn,401909323,2026-11-25,HOU,Houston Rockets,PHX,Home,Toyota Center (Houston),HOU,False,2,1,1.625,1,False,0.0351,,,False,30,16,11,12
 2026-27,espn,401909324,2026-11-25,SAC,Sacramento Kings,GSW,Away,Chase Center,GSW,False,0,0,0.0,0,False,0.0,,,False,19,14,-12,-19
-2026-27,espn,401909324,2026-11-25,GSW,Golden State Warriors,SAC,Home,Chase Center,GSW,False,3,2,2.252,1,False,0.0551,,,False,14,11,12,19
-2026-27,espn,401909325,2026-11-25,SAS,San Antonio Spurs,POR,Away,Moda Center,POR,False,7,5,5.468,3,False,0.1036,,,False,29,23,3,-5
-2026-27,espn,401909325,2026-11-25,POR,Portland Trail Blazers,SAS,Home,Moda Center,POR,False,9,5,6.649,4,False,0.2753,,,False,31,23,-3,5
-2026-27,espn,401909326,2026-11-27,MIA,Miami Heat,NYK,Away,Madison Square Garden,NYK,False,12,7,8.991,6,True,0.3361,0.23,G. Antetokounmpo,True,27,19,7,3
-2026-27,espn,401909326,2026-11-27,NYK,New York Knicks,MIA,Home,Madison Square Garden,NYK,False,18,13,13.949,8,False,0.3991,,,True,30,23,-7,-3
+2026-27,espn,401909324,2026-11-25,GSW,Golden State Warriors,SAC,Home,Chase Center,GSW,False,3,2,2.227,1,False,0.0597,,,False,14,11,12,19
+2026-27,espn,401909325,2026-11-25,SAS,San Antonio Spurs,POR,Away,Moda Center,POR,False,7,5,5.507,3,False,0.0999,,,False,29,23,3,-5
+2026-27,espn,401909325,2026-11-25,POR,Portland Trail Blazers,SAS,Home,Moda Center,POR,False,9,5,6.635,4,False,0.2817,,,False,31,23,-3,5
+2026-27,espn,401909326,2026-11-27,MIA,Miami Heat,NYK,Away,Madison Square Garden,NYK,False,12,7,9.008,6,True,0.3313,0.23,G. Antetokounmpo,True,27,19,7,3
+2026-27,espn,401909326,2026-11-27,NYK,New York Knicks,MIA,Home,Madison Square Garden,NYK,False,18,13,13.902,8,False,0.4088,,,True,30,23,-7,-3
 2026-27,espn,401909327,2026-11-27,MIL,Milwaukee Bucks,DET,Away,Little Caesars Arena,DET,False,4,4,3.094,1,False,0.0608,,,False,13,10,-14,-15
-2026-27,espn,401909327,2026-11-27,DET,Detroit Pistons,MIL,Home,Little Caesars Arena,DET,False,7,3,5.462,3,True,0.1396,3.62,J. Collins,True,25,17,14,15
+2026-27,espn,401909327,2026-11-27,DET,Detroit Pistons,MIL,Home,Little Caesars Arena,DET,False,7,3,5.393,3,True,0.1542,3.62,J. Collins,True,25,17,14,15
 2026-27,espn,401909328,2026-11-27,PHI,Philadelphia 76ers,IND,Away,Gainbridge Fieldhouse,IND,False,0,0,0.0,0,False,0.0,,,False,17,14,27,24
-2026-27,espn,401909328,2026-11-27,IND,Indiana Pacers,PHI,Home,Gainbridge Fieldhouse,IND,False,8,5,5.912,4,True,0.249,5.63,J. Huff,True,32,22,-27,-24
+2026-27,espn,401909328,2026-11-27,IND,Indiana Pacers,PHI,Home,Gainbridge Fieldhouse,IND,False,8,5,5.913,4,True,0.2488,5.63,J. Huff,True,32,22,-27,-24
 2026-27,espn,401909329,2026-11-27,BKN,Brooklyn Nets,TOR,Away,Scotiabank Arena,TOR,False,1,1,0.8,0,False,0.0,,,False,24,18,-23,-24
-2026-27,espn,401909329,2026-11-27,TOR,Toronto Raptors,BKN,Home,Scotiabank Arena,TOR,False,11,9,8.391,5,False,0.2708,,,False,33,30,23,24
-2026-27,espn,401909330,2026-11-27,ATL,Atlanta Hawks,BOS,Away,TD Garden,BOS,False,6,6,4.932,3,False,0.0988,,,False,20,16,1,1
-2026-27,espn,401909330,2026-11-27,BOS,Boston Celtics,ATL,Home,TD Garden,BOS,False,6,4,4.289,3,False,0.2476,,,True,16,11,-1,-1
-2026-27,espn,401909331,2026-11-27,MEM,Memphis Grizzlies,MIN,Away,Target Center,MIN,False,8,7,6.639,4,False,0.114,,,False,17,13,1,5
-2026-27,espn,401909331,2026-11-27,MIN,Minnesota Timberwolves,MEM,Home,Target Center,MIN,False,4,2,3.052,2,True,0.1233,0.87,J. Kuminga,True,23,14,-1,-5
-2026-27,espn,401909332,2026-11-27,DAL,Dallas Mavericks,PHX,Away,Mortgage Matchup Center,PHX,False,8,7,6.28,4,False,0.1931,,,False,18,16,-17,4
+2026-27,espn,401909329,2026-11-27,TOR,Toronto Raptors,BKN,Home,Scotiabank Arena,TOR,False,11,9,8.329,5,False,0.2698,,,False,33,30,23,24
+2026-27,espn,401909330,2026-11-27,ATL,Atlanta Hawks,BOS,Away,TD Garden,BOS,False,6,6,4.98,3,False,0.0901,,,False,20,16,1,1
+2026-27,espn,401909330,2026-11-27,BOS,Boston Celtics,ATL,Home,TD Garden,BOS,False,6,4,4.302,3,False,0.246,,,True,16,11,-1,-1
+2026-27,espn,401909331,2026-11-27,MEM,Memphis Grizzlies,MIN,Away,Target Center,MIN,False,8,7,6.645,4,False,0.1133,,,False,17,13,1,5
+2026-27,espn,401909331,2026-11-27,MIN,Minnesota Timberwolves,MEM,Home,Target Center,MIN,False,4,2,3.077,2,True,0.1174,0.87,J. Kuminga,True,23,14,-1,-5
+2026-27,espn,401909332,2026-11-27,DAL,Dallas Mavericks,PHX,Away,Mortgage Matchup Center,PHX,False,8,7,6.281,4,False,0.1929,,,False,18,16,-17,4
 2026-27,espn,401909332,2026-11-27,PHX,Phoenix Suns,DAL,Home,Mortgage Matchup Center,PHX,False,0,0,0.0,0,False,0.0,,,False,14,12,17,-4
-2026-27,espn,401909333,2026-11-27,LAL,Los Angeles Lakers,SAS,Away,Frost Bank Center,SAS,False,5,4,3.652,2,False,0.1475,,,False,14,10,0,-3
-2026-27,espn,401909333,2026-11-27,SAS,San Antonio Spurs,LAL,Home,Frost Bank Center,SAS,False,8,6,6.374,4,False,0.161,,,False,16,9,0,3
-2026-27,espn,401909334,2026-11-27,DEN,Denver Nuggets,UTA,Away,Delta Center,UTA,False,7,6,5.977,3,False,0.0665,,,False,26,24,0,13
-2026-27,espn,401909334,2026-11-27,UTA,Utah Jazz,DEN,Home,Delta Center,UTA,False,4,3,2.876,2,False,0.1727,,,False,17,13,0,-13
-2026-27,espn,401909335,2026-11-27,NOP,New Orleans Pelicans,LAC,Away,Intuit Dome,LAC,False,6,4,4.438,3,False,0.194,,,False,26,20,3,1
-2026-27,espn,401909335,2026-11-27,LAC,LA Clippers,NOP,Home,Intuit Dome,LAC,False,10,8,7.212,5,False,0.3541,,,True,25,19,-3,-1
-2026-27,espn,401909336,2026-11-27,GSW,Golden State Warriors,POR,Away,Moda Center,POR,False,5,4,3.985,2,False,0.0667,,,False,24,16,-13,-22
-2026-27,espn,401909336,2026-11-27,POR,Portland Trail Blazers,GSW,Home,Moda Center,POR,False,7,6,5.063,3,False,0.2202,,,False,23,22,13,22
-2026-27,espn,401910046,2026-11-28,ORL,Orlando Magic,WAS,Away,Capital One Arena,WAS,False,5,4,4.088,2,False,0.0671,,,False,16,12,27,25
-2026-27,espn,401910046,2026-11-28,WAS,Washington Wizards,ORL,Home,Capital One Arena,WAS,False,10,7,7.713,4,True,0.2474,10.47,D. Ayton,True,28,23,-27,-25
+2026-27,espn,401909333,2026-11-27,LAL,Los Angeles Lakers,SAS,Away,Frost Bank Center,SAS,False,5,4,3.653,2,False,0.1474,,,False,14,10,0,-3
+2026-27,espn,401909333,2026-11-27,SAS,San Antonio Spurs,LAL,Home,Frost Bank Center,SAS,False,8,6,6.413,4,False,0.1528,,,False,16,9,0,3
+2026-27,espn,401909334,2026-11-27,DEN,Denver Nuggets,UTA,Away,Delta Center,UTA,False,7,6,6.01,3,False,0.0624,,,False,26,24,0,13
+2026-27,espn,401909334,2026-11-27,UTA,Utah Jazz,DEN,Home,Delta Center,UTA,False,4,3,2.867,2,False,0.1741,,,False,17,13,0,-13
+2026-27,espn,401909335,2026-11-27,NOP,New Orleans Pelicans,LAC,Away,Intuit Dome,LAC,False,6,4,4.439,3,False,0.1937,,,False,26,20,3,1
+2026-27,espn,401909335,2026-11-27,LAC,LA Clippers,NOP,Home,Intuit Dome,LAC,False,10,8,7.161,5,False,0.3637,,,True,25,19,-3,-1
+2026-27,espn,401909336,2026-11-27,GSW,Golden State Warriors,POR,Away,Moda Center,POR,False,5,4,3.992,2,False,0.0644,,,False,24,16,-13,-22
+2026-27,espn,401909336,2026-11-27,POR,Portland Trail Blazers,GSW,Home,Moda Center,POR,False,7,6,5.034,3,False,0.2294,,,False,23,22,13,22
+2026-27,espn,401910046,2026-11-28,ORL,Orlando Magic,WAS,Away,Capital One Arena,WAS,False,5,4,4.104,2,False,0.0659,,,False,16,12,27,25
+2026-27,espn,401910046,2026-11-28,WAS,Washington Wizards,ORL,Home,Capital One Arena,WAS,False,10,7,7.714,4,True,0.2472,10.47,D. Ayton,True,28,23,-27,-25
 2026-27,espn,401910047,2026-11-28,BKN,Brooklyn Nets,CHA,Away,Spectrum Center,CHA,False,9,6,7.018,4,True,0.175,0.4,M. Brown Jr.,True,22,15,8,2
-2026-27,espn,401910047,2026-11-28,CHA,Charlotte Hornets,BKN,Home,Spectrum Center,CHA,False,15,11,12.165,7,True,0.2747,6.28,G. Williams,True,30,25,-8,-2
-2026-27,espn,401910048,2026-11-28,IND,Indiana Pacers,CHI,Away,United Center,CHI,False,9,7,7.35,4,False,0.1278,,,True,24,21,6,-1
-2026-27,espn,401910048,2026-11-28,CHI,Chicago Bulls,IND,Home,United Center,CHI,False,7,6,5.656,3,False,0.1069,,,False,22,20,-6,1
-2026-27,espn,401910049,2026-11-28,OKC,Oklahoma City Thunder,MIL,Away,Fiserv Forum,MIL,False,2,2,1.578,1,False,0.0444,,,False,9,5,-10,-8
-2026-27,espn,401910049,2026-11-28,MIL,Milwaukee Bucks,OKC,Home,Fiserv Forum,MIL,False,10,6,7.479,4,False,0.2325,,,True,27,19,10,8
-2026-27,espn,401910050,2026-11-28,PHI,Philadelphia 76ers,HOU,Away,Toyota Center (Houston),HOU,False,3,2,2.366,1,False,0.0447,,,False,11,8,-18,-38
+2026-27,espn,401910047,2026-11-28,CHA,Charlotte Hornets,BKN,Home,Spectrum Center,CHA,False,15,11,12.167,7,True,0.2745,6.28,G. Williams,True,30,25,-8,-2
+2026-27,espn,401910048,2026-11-28,IND,Indiana Pacers,CHI,Away,United Center,CHI,False,9,7,7.351,4,False,0.1277,,,True,24,21,6,-1
+2026-27,espn,401910048,2026-11-28,CHI,Chicago Bulls,IND,Home,United Center,CHI,False,7,6,5.657,3,False,0.1067,,,False,22,20,-6,1
+2026-27,espn,401910049,2026-11-28,OKC,Oklahoma City Thunder,MIL,Away,Fiserv Forum,MIL,False,2,2,1.579,1,False,0.0444,,,False,9,5,-10,-8
+2026-27,espn,401910049,2026-11-28,MIL,Milwaukee Bucks,OKC,Home,Fiserv Forum,MIL,False,10,6,7.48,4,False,0.2324,,,True,27,19,10,8
+2026-27,espn,401910050,2026-11-28,PHI,Philadelphia 76ers,HOU,Away,Toyota Center (Houston),HOU,False,3,2,2.366,1,False,0.0446,,,False,11,8,-18,-38
 2026-27,espn,401910050,2026-11-28,HOU,Houston Rockets,PHI,Home,Toyota Center (Houston),HOU,False,3,2,2.18,1,False,0.0743,,,False,13,12,18,38
+2026-27,espn,401910051,2026-11-29,LAL,Los Angeles Lakers,MEM,Away,FedExForum,MEM,False,2,2,1.77,1,False,0.0132,,,False,26,22,13,8
+2026-27,espn,401910051,2026-11-29,MEM,Memphis Grizzlies,LAL,Home,FedExForum,MEM,False,7,6,5.861,3,False,0.0727,,,False,25,19,-13,-8
+2026-27,espn,401910052,2026-11-29,BOS,Boston Celtics,SAS,Away,Frost Bank Center,SAS,False,2,2,1.563,1,False,0.0478,,,False,13,12,-6,-21
+2026-27,espn,401910052,2026-11-29,SAS,San Antonio Spurs,BOS,Home,Frost Bank Center,SAS,False,4,3,3.046,2,False,0.1104,,,False,24,21,6,21
+2026-27,espn,401910053,2026-11-29,PHX,Phoenix Suns,UTA,Away,Delta Center,UTA,False,6,2,4.587,2,True,0.1522,11.18,J. Green,True,22,14,0,-7
+2026-27,espn,401910053,2026-11-29,UTA,Utah Jazz,PHX,Home,Delta Center,UTA,False,5,3,3.935,2,False,0.0897,,,False,16,9,0,7
+2026-27,espn,401910054,2026-11-29,MIA,Miami Heat,CLE,Away,Rocket Arena,CLE,False,11,10,8.538,4,False,0.2129,,,False,30,26,10,5
+2026-27,espn,401910054,2026-11-29,CLE,Cleveland Cavaliers,MIA,Home,Rocket Arena,CLE,False,10,8,7.725,3,False,0.1798,,,False,28,21,-10,-5
+2026-27,espn,401910055,2026-11-29,ORL,Orlando Magic,DET,Away,Little Caesars Arena,DET,False,13,10,10.441,6,True,0.222,0.86,W. Carter Jr.,True,27,19,6,7
+2026-27,espn,401910055,2026-11-29,DET,Detroit Pistons,ORL,Home,Little Caesars Arena,DET,False,12,9,9.484,5,False,0.265,,,False,17,12,-6,-7
+2026-27,espn,401910056,2026-11-29,ATL,Atlanta Hawks,NYK,Away,Madison Square Garden,NYK,False,9,7,7.158,3,False,0.1085,,,False,23,19,28,24
+2026-27,espn,401910056,2026-11-29,NYK,New York Knicks,ATL,Home,Madison Square Garden,NYK,False,9,7,6.976,3,False,0.1698,,,False,23,17,-28,-24
+2026-27,espn,401910057,2026-11-29,DEN,Denver Nuggets,TOR,Away,Scotiabank Arena,TOR,False,4,4,3.401,2,False,0.0453,,,False,20,20,0,-13
+2026-27,espn,401910057,2026-11-29,TOR,Toronto Raptors,DEN,Home,Scotiabank Arena,TOR,False,7,6,5.319,3,False,0.1611,,,False,30,23,0,13
+2026-27,espn,401910058,2026-11-29,NOP,New Orleans Pelicans,POR,Away,Moda Center,POR,False,13,11,10.951,6,False,0.1506,,,False,41,35,7,-3
+2026-27,espn,401910058,2026-11-29,POR,Portland Trail Blazers,NOP,Home,Moda Center,POR,False,7,5,5.013,3,False,0.2556,,,False,34,28,-7,3
+2026-27,espn,401910059,2026-11-29,LAC,LA Clippers,GSW,Away,Chase Center,GSW,False,2,2,1.714,1,False,0.0204,,,False,8,5,4,-2
+2026-27,espn,401910059,2026-11-29,GSW,Golden State Warriors,LAC,Home,Chase Center,GSW,False,6,4,4.473,3,False,0.1837,,,False,10,7,-4,2
+2026-27,espn,401910060,2026-11-29,MIN,Minnesota Timberwolves,SAC,Away,Golden 1 Center,SAC,False,2,2,1.623,1,False,0.0356,,,False,21,13,17,18
+2026-27,espn,401910060,2026-11-29,SAC,Sacramento Kings,MIN,Home,Golden 1 Center,SAC,False,4,3,3.174,2,False,0.0837,,,False,29,25,-17,-18
