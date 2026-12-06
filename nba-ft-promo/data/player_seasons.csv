@@ -1856,11 +1856,11 @@ season,personId,team,player,player_short,fta,ftm,road_q4_fta,road_q4_ftm,road_q4
 2026-27,1630168,ATL,Onyeka Okongwu,O. Okongwu,49,35,8,5,5.87,4,0,11,8,espn
 2026-27,1642484,ATL,RayJ Dennis,R. Dennis,5,5,1,1,0.81,0,0,0,0,espn
 2026-27,15106262,ATL,Zuby Ejiofor,Z. Ejiofor,18,12,1,1,0.72,0,0,1,0,espn
-2026-27,1643052,BKN,Chaney Johnson,C. Johnson,16,12,3,3,2.28,1,0,0,0,espn
+2026-27,1643052,BKN,Chaney Johnson,C. Johnson,16,12,3,3,2.27,1,0,0,0,espn
 2026-27,1642874,BKN,Danny Wolf,D. Wolf,28,20,9,5,6.7,4,1,7,4,espn
 2026-27,1630549,BKN,Day'Ron Sharpe,D. Sharpe,48,36,4,3,3.03,2,0,5,2,espn
-2026-27,1642962,BKN,Drake Powell,D. Powell,4,1,2,1,1.4,1,0,2,0,espn
-2026-27,1642856,BKN,Egor Demin,E. Demin,43,36,14,12,11.45,6,0,2,2,espn
+2026-27,1642962,BKN,Drake Powell,D. Powell,4,1,2,1,1.39,1,0,2,0,espn
+2026-27,1642856,BKN,Egor Demin,E. Demin,43,36,14,12,11.44,6,0,2,2,espn
 2026-27,1641761,BKN,Grant Nelson,G. Nelson,6,3,0,0,0.0,0,0,0,0,espn
 2026-27,1631169,BKN,Josh Minott,J. Minott,4,4,0,0,0.0,0,0,2,2,espn
 2026-27,203944,BKN,Julius Randle,J. Randle,140,113,21,18,16.86,10,0,6,5,espn
@@ -1870,17 +1870,17 @@ season,personId,team,player,player_short,fta,ftm,road_q4_fta,road_q4_ftm,road_q4
 2026-27,1629021,BKN,Moritz Wagner,M. Wagner,40,29,2,2,1.48,1,0,0,0,espn
 2026-27,1641730,BKN,Noah Clowney,N. Clowney,31,22,4,2,2.96,2,0,4,2,espn
 2026-27,1642849,BKN,Nolan Traore,N. Traore,30,21,0,0,0.0,0,0,5,5,espn
-2026-27,1631248,BOS,Baylor Scheierman,B. Scheierman,14,14,4,4,3.46,2,0,2,2,espn
+2026-27,1631248,BOS,Baylor Scheierman,B. Scheierman,18,18,8,8,7.03,4,0,2,2,espn
 2026-27,15142621,BOS,Chris Cenac Jr.,C. Cenac Jr.,4,2,2,1,1.48,1,0,2,1,espn
-2026-27,1628401,BOS,Derrick White,D. White,32,29,2,2,1.71,1,0,16,16,espn
+2026-27,1628401,BOS,Derrick White,D. White,34,31,2,2,1.72,1,0,16,16,espn
 2026-27,1642864,BOS,Hugo Gonzalez,H. Gonzalez,17,11,4,3,2.87,2,0,5,4,espn
-2026-27,1628369,BOS,Jayson Tatum,J. Tatum,160,134,17,10,14.15,7,0,16,12,espn
+2026-27,1628369,BOS,Jayson Tatum,J. Tatum,164,137,19,12,15.77,8,0,16,12,espn
 2026-27,1641775,BOS,Jordan Walsh,J. Walsh,10,7,2,2,1.49,0,0,0,0,espn
 2026-27,1630568,BOS,Luka Garza,L. Garza,29,18,6,2,4.15,3,1,6,4,espn
 2026-27,201144,BOS,Mike Conley,M. Conley,3,3,1,1,0.8,0,0,0,0,espn
-2026-27,1629011,BOS,Mitchell Robinson,M. Robinson,27,9,4,0,2.13,2,2,6,1,espn
-2026-27,1629674,BOS,Neemias Queta,N. Queta,69,43,11,7,7.24,5,1,9,5,espn
-2026-27,202331,BOS,Paul George,P. George,49,39,10,8,7.9,4,0,8,5,espn
+2026-27,1629011,BOS,Mitchell Robinson,M. Robinson,30,9,6,0,3.0,3,3,6,1,espn
+2026-27,1629674,BOS,Neemias Queta,N. Queta,70,44,11,7,7.28,5,1,9,5,espn
+2026-27,202331,BOS,Paul George,P. George,56,45,17,14,13.53,7,0,8,5,espn
 2026-27,1630202,BOS,Payton Pritchard,P. Pritchard,44,38,5,3,4.2,1,0,11,10,espn
 2026-27,1631199,BOS,Ron Harper Jr.,R. Harper Jr.,3,1,0,0,0.0,0,0,0,0,espn
 2026-27,1630573,BOS,Sam Hauser,S. Hauser,4,3,4,3,3.09,2,0,0,0,espn
@@ -1906,7 +1906,7 @@ season,personId,team,player,player_short,fta,ftm,road_q4_fta,road_q4_ftm,road_q4
 2026-27,1630188,CHI,Jalen Smith,J. Smith,29,22,1,1,0.76,0,0,6,3,espn
 2026-27,14898010,CHI,Jaylin Sellers,J. Sellers,4,3,4,3,3.09,2,0,0,0,espn
 2026-27,1641722,CHI,Jordan Hawkins,J. Hawkins,9,8,3,2,2.45,1,0,3,3,espn
-2026-27,1630581,CHI,Josh Giddey,J. Giddey,36,23,8,5,5.52,4,0,6,4,espn
+2026-27,1630581,CHI,Josh Giddey,J. Giddey,36,23,8,5,5.51,4,0,6,4,espn
 2026-27,1631159,CHI,Leonard Miller,L. Miller,12,9,6,4,4.62,2,0,2,1,espn
 2026-27,1641824,CHI,Matas Buzelis,M. Buzelis,87,77,22,19,19.03,11,0,12,12,espn
 2026-27,1629651,CHI,Nic Claxton,N. Claxton,29,23,0,0,0.0,0,0,5,5,espn
@@ -1927,7 +1927,7 @@ season,personId,team,player,player_short,fta,ftm,road_q4_fta,road_q4_ftm,road_q4
 2026-27,1641807,CLE,Norchad Omier,N. Omier,2,2,0,0,0.0,0,0,0,0,espn
 2026-27,1631212,CLE,Peyton Watson,P. Watson,45,29,4,2,2.75,2,0,6,3,espn
 2026-27,1630241,CLE,Sam Merrill,S. Merrill,22,19,0,0,0.0,0,0,6,4,espn
-2026-27,1628418,CLE,Thomas Bryant,T. Bryant,39,30,7,7,5.38,3,0,5,4,espn
+2026-27,1628418,CLE,Thomas Bryant,T. Bryant,39,30,7,7,5.37,3,0,5,4,espn
 2026-27,1642400,CLE,Tristan Enaruna,T. Enaruna,2,1,0,0,0.0,0,0,2,1,espn
 2026-27,1642878,CLE,Tyrese Proctor,T. Proctor,21,14,1,1,0.71,0,0,6,5,espn
 2026-27,1628997,DAL,Caleb Martin,C. Martin,4,4,0,0,0.0,0,0,0,0,espn
@@ -1935,7 +1935,7 @@ season,personId,team,player,player_short,fta,ftm,road_q4_fta,road_q4_ftm,road_q4
 2026-27,1629655,DAL,Daniel Gafford,D. Gafford,56,35,6,2,4.02,3,1,11,8,espn
 2026-27,1641724,DAL,Jett Howard,J. Howard,2,2,0,0,0.0,0,0,2,2,espn
 2026-27,10006442,DAL,Kyrie Irving,K. Irving,61,54,0,0,0.0,0,0,11,11,espn
-2026-27,1631204,DAL,Marcus Sasser,M. Sasser,6,5,3,2,2.39,1,0,2,2,espn
+2026-27,1631204,DAL,Marcus Sasser,M. Sasser,6,5,3,2,2.38,1,0,2,2,espn
 2026-27,1631108,DAL,Max Christie,M. Christie,12,12,6,6,5.14,3,0,0,0,espn
 2026-27,14873153,DAL,Morez Johnson Jr.,M. Johnson Jr.,33,25,4,3,3.06,2,0,2,0,espn
 2026-27,1630619,DAL,Moussa Cisse,M. Cisse,8,5,6,3,4.45,3,0,2,2,espn
@@ -1949,7 +1949,7 @@ season,personId,team,player,player_short,fta,ftm,road_q4_fta,road_q4_ftm,road_q4
 2026-27,1641715,DEN,Cam Whitmore,C. Whitmore,7,5,2,2,1.5,1,0,1,0,espn
 2026-27,1629661,DEN,Cameron Johnson,C. Johnson,33,26,2,1,1.58,1,0,6,6,espn
 2026-27,1631128,DEN,Christian Braun,C. Braun,34,29,4,2,3.32,2,1,2,1,espn
-2026-27,201942,DEN,DeMar DeRozan,D. DeRozan,64,54,15,11,12.44,7,0,14,13,espn
+2026-27,201942,DEN,DeMar DeRozan,D. DeRozan,64,54,15,11,12.43,7,0,14,13,espn
 2026-27,1627750,DEN,Jamal Murray,J. Murray,121,108,18,17,15.76,7,0,22,21,espn
 2026-27,1631124,DEN,Julian Strawther,J. Strawther,13,11,4,4,3.19,2,0,0,0,espn
 2026-27,1628963,DEN,Marvin Bagley III,M. Bagley III,32,22,6,3,4.36,3,0,2,1,espn
@@ -1959,21 +1959,21 @@ season,personId,team,player,player_short,fta,ftm,road_q4_fta,road_q4_ftm,road_q4
 2026-27,14698719,DEN,Trevon Brazile,T. Brazile,15,8,0,0,0.0,0,0,0,0,espn
 2026-27,1626145,DEN,Tyus Jones,T. Jones,6,6,0,0,0.0,0,0,2,2,espn
 2026-27,1630192,DEN,Zeke Nnaji,Z. Nnaji,6,5,0,0,0.0,0,0,6,5,espn
-2026-27,1641709,DET,Ausar Thompson,A. Thompson,46,34,7,3,5.29,3,0,10,6,espn
+2026-27,1641709,DET,Ausar Thompson,A. Thompson,51,38,7,3,5.31,3,0,12,8,espn
 2026-27,1630595,DET,Cade Cunningham,C. Cunningham,94,78,20,19,16.39,9,0,13,7,espn
-2026-27,1642450,DET,Daniss Jenkins,D. Jenkins,49,45,9,8,7.9,4,0,11,10,espn
-2026-27,1629130,DET,Duncan Robinson,D. Robinson,48,41,1,1,0.83,0,0,14,10,espn
+2026-27,1642450,DET,Daniss Jenkins,D. Jenkins,51,47,9,8,7.93,4,0,11,10,espn
+2026-27,1629130,DET,Duncan Robinson,D. Robinson,49,42,1,1,0.83,0,0,14,10,espn
 2026-27,15258459,DET,Ebuka Okorie,E. Okorie,3,3,0,0,0.0,0,0,1,1,espn
 2026-27,1641989,DET,Elijah Harkless,E. Harkless,15,12,6,6,4.68,3,0,4,2,espn
 2026-27,1630198,DET,Isaiah Joe,I. Joe,31,26,0,0,0.0,0,0,11,10,espn
 2026-27,1631105,DET,Jalen Duren,J. Duren,7,6,0,0,0.0,0,0,1,1,espn
 2026-27,1629750,DET,Javonte Green,J. Green,30,27,0,0,0.0,0,0,4,4,espn
-2026-27,1628381,DET,John Collins,J. Collins,45,33,13,10,9.7,6,1,8,4,espn
+2026-27,1628381,DET,John Collins,J. Collins,49,35,13,10,9.51,6,1,10,5,espn
 2026-27,1628989,DET,Kevin Huerter,K. Huerter,29,21,6,5,4.46,2,0,0,0,espn
 2026-27,1630194,DET,Paul Reed,P. Reed,50,35,8,5,5.79,3,1,6,3,espn
 2026-27,1641842,DET,Ronald Holland II,R. Holland II,27,17,0,0,0.0,0,0,4,4,espn
 2026-27,1627752,DET,Taurean Prince,T. Prince,2,1,0,0,0.0,0,0,0,0,espn
-2026-27,1642449,DET,Tolu Smith,T. Smith,15,6,3,1,1.87,1,0,0,0,espn
+2026-27,1642449,DET,Tolu Smith,T. Smith,17,7,3,1,1.85,1,0,0,0,espn
 2026-27,201143,GSW,Al Horford,A. Horford,2,1,0,0,0.0,0,0,1,0,espn
 2026-27,1641764,GSW,Brandin Podziemski,B. Podziemski,65,45,3,2,2.14,0,0,11,8,espn
 2026-27,1630314,GSW,Brandon Williams,B. Williams,49,40,8,5,6.46,3,1,2,2,espn
@@ -1985,20 +1985,20 @@ season,personId,team,player,player_short,fta,ftm,road_q4_fta,road_q4_ftm,road_q4
 2026-27,14703396,GSW,Graham Ike,G. Ike,16,13,14,11,11.1,7,0,0,0,espn
 2026-27,1630611,GSW,Gui Santos,G. Santos,43,30,6,3,4.36,3,0,2,2,espn
 2026-27,1643018,GSW,LJ Cryer,L. Cryer,8,7,6,5,4.82,3,0,0,0,espn
-2026-27,1642502,GSW,Malevy Leons,M. Leons,4,4,4,4,3.23,2,0,0,0,espn
+2026-27,1642502,GSW,Malevy Leons,M. Leons,4,4,4,4,3.22,2,0,0,0,espn
 2026-27,201939,GSW,Stephen Curry,S. Curry,76,75,9,9,8.48,3,0,11,10,espn
 2026-27,1642954,GSW,Will Richard,W. Richard,16,13,5,4,3.96,2,0,0,0,espn
 2026-27,15175737,GSW,Yaxel Lendeborg,Y. Lendeborg,116,87,6,4,4.53,3,0,11,11,espn
-2026-27,1630578,HOU,Alperen Sengun,A. Sengun,127,91,12,9,8.7,5,0,29,17,espn
+2026-27,1630578,HOU,Alperen Sengun,A. Sengun,127,91,12,9,8.69,5,0,29,17,espn
 2026-27,1641708,HOU,Amen Thompson,A. Thompson,96,67,6,1,4.3,3,1,13,6,espn
 2026-27,203992,HOU,Bogdan Bogdanovic,B. Bogdanovic,14,11,5,4,3.9,2,0,2,2,espn
 2026-27,15105837,HOU,Bruce Thornton,B. Thornton,5,5,5,5,4.07,2,0,0,0,espn
 2026-27,203991,HOU,Clint Capela,C. Capela,3,1,2,1,1.46,1,0,0,0,espn
 2026-27,12991230,HOU,Fred VanVleet,F. VanVleet,29,21,4,2,3.0,2,0,4,2,espn
-2026-27,1642384,HOU,Isaiah Crawford,I. Crawford,4,4,4,4,3.23,2,0,0,0,espn
+2026-27,1642384,HOU,Isaiah Crawford,I. Crawford,4,4,4,4,3.22,2,0,0,0,espn
 2026-27,1631095,HOU,Jabari Smith Jr.,J. Smith Jr.,58,49,6,5,4.96,2,0,17,14,espn
 2026-27,1630256,HOU,Jae'Sean Tate,J. Tate,2,1,2,1,1.53,1,0,0,0,espn
-2026-27,201142,HOU,Kevin Durant,K. Durant,146,128,11,9,9.52,5,1,10,9,espn
+2026-27,201142,HOU,Kevin Durant,K. Durant,146,128,11,9,9.51,5,1,10,9,espn
 2026-27,203935,HOU,Marcus Smart,M. Smart,19,15,0,0,0.0,0,0,0,0,espn
 2026-27,1631131,HOU,Oscar Tshiebwe,O. Tshiebwe,8,3,2,0,1.37,1,1,1,0,espn
 2026-27,1642263,HOU,Reed Sheppard,R. Sheppard,13,11,1,0,0.83,0,0,7,6,espn
@@ -2007,7 +2007,7 @@ season,personId,team,player,player_short,fta,ftm,road_q4_fta,road_q4_ftm,road_q4
 2026-27,1630174,IND,Aaron Nesmith,A. Nesmith,57,47,13,10,10.57,5,1,9,7,espn
 2026-27,1629614,IND,Andrew Nembhard,A. Nembhard,61,49,12,8,9.58,4,0,6,5,espn
 2026-27,15105854,IND,Braden Smith,B. Smith,8,5,0,0,0.0,0,0,0,0,espn
-2026-27,1627826,IND,Ivica Zubac,I. Zubac,48,35,8,6,5.95,4,0,2,2,espn
+2026-27,1627826,IND,Ivica Zubac,I. Zubac,48,35,8,6,5.94,4,0,2,2,espn
 2026-27,1641771,IND,Jalen Slawson,J. Slawson,28,20,5,3,3.72,2,0,4,2,espn
 2026-27,1641716,IND,Jarace Walker,J. Walker,29,19,8,5,5.65,4,0,3,3,espn
 2026-27,1630643,IND,Jay Huff,J. Huff,16,12,2,2,1.52,1,0,6,3,espn
@@ -2020,7 +2020,7 @@ season,personId,team,player,player_short,fta,ftm,road_q4_fta,road_q4_ftm,road_q4
 2026-27,204456,IND,T.J. McConnell,T. McConnell,3,3,0,0,0.0,0,0,0,0,espn
 2026-27,14396993,IND,Tyrese Haliburton,T. Haliburton,20,17,11,9,8.95,3,0,0,0,espn
 2026-27,15075626,LAC,Baba Miller,B. Miller,28,22,18,14,14.08,9,0,2,2,espn
-2026-27,1631104,LAC,Blake Wesley,B. Wesley,2,2,2,2,1.58,1,0,0,0,espn
+2026-27,1631104,LAC,Blake Wesley,B. Wesley,2,2,2,2,1.57,1,0,0,0,espn
 2026-27,1627742,LAC,Brandon Ingram,B. Ingram,16,13,3,2,2.39,1,0,0,0,espn
 2026-27,201572,LAC,Brook Lopez,B. Lopez,55,42,7,6,5.36,2,0,8,8,espn
 2026-27,1642353,LAC,Cam Christie,C. Christie,2,2,0,0,0.0,0,0,2,2,espn
@@ -2035,9 +2035,9 @@ season,personId,team,player,player_short,fta,ftm,road_q4_fta,road_q4_ftm,road_q4
 2026-27,15105832,LAC,Nick Martinelli,N. Martinelli,1,1,1,1,0.78,0,0,0,0,espn
 2026-27,1629060,LAC,Rui Hachimura,R. Hachimura,43,29,6,3,4.26,2,0,3,2,espn
 2026-27,1642949,LAC,Yanic Konan Niederhauser,Y. Konan Niederhauser,3,2,0,0,0.0,0,0,0,0,espn
-2026-27,1642876,LAL,Adou Thiero,A. Thiero,2,2,2,2,1.58,1,0,0,0,espn
-2026-27,1630559,LAL,Austin Reaves,A. Reaves,105,95,21,18,18.58,9,0,11,11,espn
-2026-27,1642355,LAL,Bronny James,B. James,4,4,4,4,3.23,2,0,0,0,espn
+2026-27,1642876,LAL,Adou Thiero,A. Thiero,2,2,2,2,1.57,1,0,0,0,espn
+2026-27,1630559,LAL,Austin Reaves,A. Reaves,105,95,21,18,18.57,9,0,11,11,espn
+2026-27,1642355,LAL,Bronny James,B. James,4,4,4,4,3.22,2,0,0,0,espn
 2026-27,15113969,LAL,Cameron Carr,C. Carr,2,2,0,0,0.0,0,0,0,0,espn
 2026-27,15105817,LAL,Carson Cooper,C. Cooper,6,3,0,0,0.0,0,0,2,1,espn
 2026-27,1629012,LAL,Collin Sexton,C. Sexton,58,42,16,11,11.81,7,1,7,5,espn
@@ -2050,26 +2050,26 @@ season,personId,team,player,player_short,fta,ftm,road_q4_fta,road_q4_ftm,road_q4
 2026-27,1629656,LAL,Quentin Grimes,Q. Grimes,67,52,14,10,10.88,7,0,15,12,espn
 2026-27,1630572,LAL,Sandro Mamukelashvili,S. Mamukelashvili,31,25,4,2,3.2,2,1,2,1,espn
 2026-27,1631117,LAL,Walker Kessler,W. Kessler,76,45,9,5,5.68,4,0,20,9,espn
-2026-27,1630533,LAL,Ziaire Williams,Z. Williams,26,20,9,6,6.98,4,0,2,1,espn
-2026-27,1642285,MEM,Cam Spencer,C. Spencer,45,42,10,10,8.83,4,0,1,1,espn
+2026-27,1630533,LAL,Ziaire Williams,Z. Williams,26,20,9,6,6.97,4,0,2,1,espn
+2026-27,1642285,MEM,Cam Spencer,C. Spencer,48,45,10,10,8.89,4,0,1,1,espn
 2026-27,15041935,MEM,Cameron Boozer,C. Boozer,67,60,10,10,8.67,5,0,5,2,espn
 2026-27,15105817,MEM,Carson Cooper,C. Cooper,2,1,0,0,0.0,0,0,2,1,espn
 2026-27,1642907,MEM,Cedric Coward,C. Coward,57,47,3,3,2.43,2,0,8,7,espn
 2026-27,1641713,MEM,GG Jackson,G. Jackson,18,13,0,0,0.0,0,0,0,0,espn
-2026-27,1630191,MEM,Isaiah Stewart,I. Stewart,25,22,5,3,4.2,2,1,2,2,espn
+2026-27,1630191,MEM,Isaiah Stewart,I. Stewart,29,25,7,5,5.81,3,1,2,2,espn
 2026-27,1642942,MEM,Jahmai Mashack,J. Mashack,4,3,0,0,0.0,0,0,0,0,espn
 2026-27,1642914,MEM,Javon Small,J. Small,26,22,0,0,0.0,0,0,8,7,espn
-2026-27,1642377,MEM,Jaylen Wells,J. Wells,36,30,13,11,10.56,6,0,4,3,espn
+2026-27,1642377,MEM,Jaylen Wells,J. Wells,38,31,15,12,12.04,7,0,4,3,espn
 2026-27,203924,MEM,Jerami Grant,J. Grant,30,23,0,0,0.0,0,0,0,0,espn
 2026-27,15231919,MEM,Karim Lopez,K. Lopez,2,2,0,0,0.0,0,0,2,2,espn
 2026-27,1631200,MEM,Kris Murray,K. Murray,9,5,2,1,1.43,1,0,1,0,espn
 2026-27,1643133,MEM,Lawson Lovering,L. Lovering,2,1,0,0,0.0,0,0,0,0,espn
-2026-27,1641765,MEM,Olivier-Maxence Prosper,O. Prosper,26,21,10,7,7.97,5,0,6,6,espn
+2026-27,1641765,MEM,Olivier-Maxence Prosper,O. Prosper,26,21,10,7,7.96,5,0,6,6,espn
 2026-27,1642366,MEM,Quinten Post,Q. Post,9,6,0,0,0.0,0,0,1,1,espn
 2026-27,1630590,MEM,Scotty Pippen Jr.,S. Pippen Jr.,10,8,0,0,0.0,0,0,0,0,espn
-2026-27,1641707,MEM,Taylor Hendricks,T. Hendricks,38,27,5,4,3.66,2,0,5,4,espn
+2026-27,1641707,MEM,Taylor Hendricks,T. Hendricks,41,30,7,6,5.21,3,0,5,4,espn
 2026-27,1629660,MEM,Ty Jerome,T. Jerome,75,68,16,16,14.05,7,0,9,8,espn
-2026-27,1641744,MEM,Zach Edey,Z. Edey,34,31,8,8,6.87,4,0,10,9,espn
+2026-27,1641744,MEM,Zach Edey,Z. Edey,38,34,8,8,6.81,4,0,10,9,espn
 2026-27,203952,MIA,Andrew Wiggins,A. Wiggins,34,29,3,2,2.48,1,0,9,7,espn
 2026-27,1628389,MIA,Bam Adebayo,B. Adebayo,149,107,23,18,16.67,10,0,19,14,espn
 2026-27,1626171,MIA,Bobby Portis,B. Portis,15,12,0,0,0.0,0,0,0,0,espn
@@ -2089,7 +2089,7 @@ season,personId,team,player,player_short,fta,ftm,road_q4_fta,road_q4_ftm,road_q4
 2026-27,1627747,MIL,Caris LeVert,C. LeVert,2,2,1,1,0.79,0,0,1,1,espn
 2026-27,1629018,MIL,Gary Trent Jr.,G. Trent Jr.,6,2,0,0,0.0,0,0,1,0,espn
 2026-27,1631170,MIL,Jaime Jaquez Jr.,J. Jaquez Jr.,58,43,11,5,8.3,4,1,6,4,espn
-2026-27,1630579,MIL,Jericho Sims,J. Sims,2,2,2,2,1.58,1,0,0,0,espn
+2026-27,1630579,MIL,Jericho Sims,J. Sims,2,2,2,2,1.57,1,0,0,0,espn
 2026-27,1642857,MIL,Kasparas Jakucionis,K. Jakucionis,42,35,10,8,8.15,5,0,5,4,espn
 2026-27,1642276,MIL,Kel'el Ware,K. Ware,47,36,1,1,0.77,0,0,23,19,espn
 2026-27,1628398,MIL,Kyle Kuzma,K. Kuzma,55,29,10,6,5.94,5,0,2,1,espn
@@ -2102,11 +2102,11 @@ season,personId,team,player,player_short,fta,ftm,road_q4_fta,road_q4_ftm,road_q4
 2026-27,1630162,MIN,Anthony Edwards,A. Edwards,20,15,5,4,3.81,2,0,1,1,espn
 2026-27,1630245,MIN,Ayo Dosunmu,A. Dosunmu,48,41,4,3,3.33,1,0,9,9,espn
 2026-27,1630538,MIN,Bones Hyland,B. Hyland,39,31,6,3,4.76,3,1,9,7,espn
-2026-27,1630183,MIN,Jaden McDaniels,J. McDaniels,48,41,5,5,4.15,2,0,4,4,espn
+2026-27,1630183,MIN,Jaden McDaniels,J. McDaniels,48,41,5,5,4.14,2,0,4,4,espn
 2026-27,1641740,MIN,Jaylen Clark,J. Clark,14,9,4,1,2.94,2,0,2,1,espn
 2026-27,1642866,MIN,Joan Beringer,J. Beringer,52,34,4,4,2.73,2,0,10,4,espn
 2026-27,1630228,MIN,Jonathan Kuminga,J. Kuminga,77,51,16,7,11.02,8,1,3,1,espn
-2026-27,1630163,MIN,LaMelo Ball,L. Ball,39,30,6,5,4.63,2,0,4,3,espn
+2026-27,1630163,MIN,LaMelo Ball,L. Ball,39,30,6,5,4.62,2,0,4,3,espn
 2026-27,203497,MIN,Rudy Gobert,R. Gobert,108,47,10,3,4.9,5,1,19,8,espn
 2026-27,1630545,MIN,Terrence Shannon Jr.,T. Shannon Jr.,82,64,8,6,6.24,4,1,12,9,espn
 2026-27,13136196,MIN,Trey Lyles,T. Lyles,37,24,4,2,2.79,2,0,2,1,espn
@@ -2123,7 +2123,7 @@ season,personId,team,player,player_short,fta,ftm,road_q4_fta,road_q4_ftm,road_q4
 2026-27,1629673,NOP,Jordan Poole,J. Poole,81,75,8,7,7.17,4,0,15,12,espn
 2026-27,1642882,NOP,Julian Reese,J. Reese,2,2,0,0,0.0,0,0,2,2,espn
 2026-27,1631255,NOP,Karlo Matkovic,K. Matkovic,15,9,0,0,0.0,0,0,0,0,espn
-2026-27,1630180,NOP,Saddiq Bey,S. Bey,80,68,4,4,3.34,1,0,18,14,espn
+2026-27,1630180,NOP,Saddiq Bey,S. Bey,80,68,4,4,3.33,1,0,18,14,espn
 2026-27,1630570,NOP,Trendon Watford,T. Watford,29,25,0,0,0.0,0,0,6,6,espn
 2026-27,1630530,NOP,Trey Murphy III,T. Murphy III,55,48,6,6,5.07,3,0,5,4,espn
 2026-27,1642274,NOP,Yves Missi,Y. Missi,19,9,2,1,1.27,1,0,2,0,espn
@@ -2146,7 +2146,7 @@ season,personId,team,player,player_short,fta,ftm,road_q4_fta,road_q4_ftm,road_q4
 2026-27,1642349,OKC,Ajay Mitchell,A. Mitchell,62,50,10,10,7.97,4,0,14,11,espn
 2026-27,1627936,OKC,Alex Caruso,A. Caruso,28,24,6,6,4.92,3,0,4,3,espn
 2026-27,15241364,OKC,Bennett Stirtz,B. Stirtz,18,16,5,4,4.15,2,0,2,2,espn
-2026-27,1642964,OKC,Brooks Barnhizer,B. Barnhizer,14,11,9,7,7.03,3,1,0,0,espn
+2026-27,1642964,OKC,Brooks Barnhizer,B. Barnhizer,14,11,9,7,7.02,3,1,0,0,espn
 2026-27,1631096,OKC,Chet Holmgren,C. Holmgren,12,12,0,0,0.0,0,0,2,2,espn
 2026-27,1628392,OKC,Isaiah Hartenstein,I. Hartenstein,31,23,5,4,3.77,1,0,2,2,espn
 2026-27,1631114,OKC,Jalen Williams,J. Williams,10,8,2,1,1.59,1,0,4,4,espn
@@ -2171,7 +2171,7 @@ season,personId,team,player,player_short,fta,ftm,road_q4_fta,road_q4_ftm,road_q4
 2026-27,1628976,ORL,Wendell Carter Jr.,W. Carter Jr.,70,51,6,2,4.46,3,1,3,3,espn
 2026-27,1641737,PHI,Adem Bona,A. Bona,7,3,0,0,0.0,0,0,0,0,espn
 2026-27,1629014,PHI,Anfernee Simons,A. Simons,23,20,0,0,0.0,0,0,2,2,espn
-2026-27,1631126,PHI,Caleb Love,C. Love,2,2,2,2,1.58,1,0,0,0,espn
+2026-27,1631126,PHI,Caleb Love,C. Love,2,2,2,2,1.57,1,0,0,0,espn
 2026-27,1629731,PHI,Dean Wade,D. Wade,13,8,0,0,0.0,0,0,6,2,espn
 2026-27,1631230,PHI,Dominick Barlow,D. Barlow,3,2,0,0,0.0,0,0,1,1,espn
 2026-27,1631133,PHI,Jabari Walker,J. Walker,31,20,4,1,2.82,2,1,0,0,espn
@@ -2188,7 +2188,7 @@ season,personId,team,player,player_short,fta,ftm,road_q4_fta,road_q4_ftm,road_q4
 2026-27,1626164,PHX,Devin Booker,D. Booker,133,121,13,12,11.6,5,0,9,8,espn
 2026-27,1628415,PHX,Dillon Brooks,D. Brooks,46,32,8,7,5.74,4,0,0,0,espn
 2026-27,1641871,PHX,Duop Reath,D. Reath,2,2,0,0,0.0,0,0,0,0,espn
-2026-27,1630224,PHX,Jalen Green,J. Green,63,43,5,2,3.55,2,1,8,6,espn
+2026-27,1630224,PHX,Jalen Green,J. Green,63,43,5,2,3.54,2,1,8,6,espn
 2026-27,1631123,PHX,Jamaree Bouyea,J. Bouyea,4,4,1,1,0.81,0,0,3,3,espn
 2026-27,1630692,PHX,Jordan Goodwin,J. Goodwin,12,10,0,0,0.0,0,0,5,3,espn
 2026-27,1642863,PHX,Khaman Maluach,K. Maluach,44,34,2,1,1.56,1,0,3,3,espn
@@ -2200,18 +2200,18 @@ season,personId,team,player,player_short,fta,ftm,road_q4_fta,road_q4_ftm,road_q4
 2026-27,1642346,PHX,Ryan Dunn,R. Dunn,19,10,4,2,2.64,2,0,0,0,espn
 2026-27,1642382,POR,Branden Carlson,B. Carlson,6,4,2,0,1.56,1,1,0,0,espn
 2026-27,1642959,POR,Chris Youngblood,C. Youngblood,10,8,4,3,3.14,2,0,4,3,espn
-2026-27,10006606,POR,Damian Lillard,D. Lillard,119,108,17,17,15.1,7,0,2,2,espn
-2026-27,1630166,POR,Deni Avdija,D. Avdija,171,124,29,19,21.2,13,2,23,16,espn
+2026-27,10006606,POR,Damian Lillard,D. Lillard,119,108,17,17,15.09,7,0,2,2,espn
+2026-27,1630166,POR,Deni Avdija,D. Avdija,177,125,29,19,20.7,13,2,23,16,espn
 2026-27,1642270,POR,Donovan Clingan,D. Clingan,48,28,10,9,6.36,4,0,10,6,espn
-2026-27,1629630,POR,Ja Morant,J. Morant,13,12,0,0,0.0,0,0,2,2,espn
+2026-27,1629630,POR,Ja Morant,J. Morant,16,14,0,0,0.0,0,0,4,4,espn
 2026-27,1643257,POR,Jayson Kent,J. Kent,3,0,1,0,0.71,0,0,0,0,espn
 2026-27,1642910,POR,John Tonje,J. Tonje,4,4,2,2,1.61,1,0,2,2,espn
 2026-27,201950,POR,Jrue Holiday,J. Holiday,50,44,5,3,4.27,2,0,4,4,espn
 2026-27,1630695,POR,Micah Potter,M. Potter,9,8,4,3,3.26,2,0,3,3,espn
 2026-27,1629057,POR,Robert Williams III,R. Williams III,19,16,1,1,0.8,0,0,1,0,espn
-2026-27,1630703,POR,Scoot Henderson,S. Henderson,72,57,6,5,4.73,3,0,5,5,espn
+2026-27,1630703,POR,Scoot Henderson,S. Henderson,75,59,6,5,4.7,3,0,5,5,espn
 2026-27,1631321,POR,Sidy Cissoko,S. Cissoko,45,34,2,2,1.52,1,0,6,4,espn
-2026-27,1641739,POR,Toumani Camara,T. Camara,30,25,6,2,4.92,3,1,6,5,espn
+2026-27,1641739,POR,Toumani Camara,T. Camara,32,25,6,2,4.73,3,1,8,5,espn
 2026-27,1630249,POR,Vit Krejci,V. Krejci,6,4,0,0,0.0,0,0,3,3,espn
 2026-27,15217746,POR,Yang Hansen,Y. Hansen,10,7,0,0,0.0,0,0,2,2,espn
 2026-27,14917149,SAC,Alex Karaban,A. Karaban,2,1,2,1,1.53,1,0,0,0,espn
@@ -2227,7 +2227,7 @@ season,personId,team,player,player_short,fta,ftm,road_q4_fta,road_q4_ftm,road_q4
 2026-27,1641778,SAC,Leaky Black,L. Black,2,1,0,0,0.0,0,0,2,1,espn
 2026-27,1628370,SAC,Malik Monk,M. Monk,31,28,0,0,0.0,0,0,1,1,espn
 2026-27,203486,SAC,Mason Plumlee,M. Plumlee,2,2,0,0,0.0,0,0,2,2,espn
-2026-27,1642875,SAC,Maxime Raynaud,M. Raynaud,2,2,2,2,1.58,1,0,0,0,espn
+2026-27,1642875,SAC,Maxime Raynaud,M. Raynaud,2,2,2,2,1.57,1,0,0,0,espn
 2026-27,1630173,SAC,Precious Achiuwa,P. Achiuwa,44,27,4,2,2.67,2,1,7,5,espn
 2026-27,203897,SAC,Zach LaVine,Z. LaVine,70,59,6,2,5.0,3,1,13,12,espn
 2026-27,1642868,SAS,Carter Bryant,C. Bryant,8,6,2,2,1.52,1,0,2,2,espn
@@ -2248,7 +2248,7 @@ season,personId,team,player,player_short,fta,ftm,road_q4_fta,road_q4_ftm,road_q4
 2026-27,1642867,TOR,Collin Murray-Boyles,C. Murray-Boyles,54,43,10,9,7.9,5,0,9,7,espn
 2026-27,1630193,TOR,Immanuel Quickley,I. Quickley,62,50,17,15,13.57,7,0,2,0,espn
 2026-27,1642266,TOR,Ja'Kobe Walter,J. Walter,49,35,4,2,2.94,2,0,4,4,espn
-2026-27,14432737,TOR,Jaden Bradley,J. Bradley,15,12,11,9,8.65,5,0,0,0,espn
+2026-27,14432737,TOR,Jaden Bradley,J. Bradley,15,12,11,9,8.64,5,0,0,0,espn
 2026-27,1627751,TOR,Jakob Poeltl,J. Poeltl,40,28,3,3,2.16,1,0,5,3,espn
 2026-27,1642347,TOR,Jamal Shead,J. Shead,40,31,4,3,3.1,2,0,4,2,espn
 2026-27,1642419,TOR,Jamison Battle,J. Battle,16,13,1,1,0.79,0,0,2,1,espn
