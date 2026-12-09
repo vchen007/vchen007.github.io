@@ -2604,6 +2604,7 @@ key,season,home,team,team_name,games,q4_fta,q4_ftm,q4_line,q4_ft_pct,promos,rate
 2025-26|WAS|TOR,2025-26,WAS,TOR,Toronto Raptors,2,8,8,8/8,1.0,0,0.0
 2025-26|WAS|UTA,2025-26,WAS,UTA,Utah Jazz,1,1,1,1/1,1.0,0,0.0
 2026-27|ATL|BKN,2026-27,ATL,BKN,Brooklyn Nets,1,5,2,2/5,0.4,1,1.0
+2026-27|ATL|BOS,2026-27,ATL,BOS,Boston Celtics,1,2,2,2/2,1.0,0,0.0
 2026-27|ATL|CHA,2026-27,ATL,CHA,Charlotte Hornets,1,4,2,2/4,0.5,0,0.0
 2026-27|ATL|CLE,2026-27,ATL,CLE,Cleveland Cavaliers,1,14,10,10/14,0.7143,0,0.0
 2026-27|ATL|DET,2026-27,ATL,DET,Detroit Pistons,1,0,0,0/0,,0,0.0
@@ -2747,6 +2748,7 @@ key,season,home,team,team_name,games,q4_fta,q4_ftm,q4_line,q4_ft_pct,promos,rate
 2026-27|MEM|NOP,2026-27,MEM,NOP,New Orleans Pelicans,1,0,0,0/0,,0,0.0
 2026-27|MEM|OKC,2026-27,MEM,OKC,Oklahoma City Thunder,1,5,5,5/5,1.0,0,0.0
 2026-27|MEM|SAC,2026-27,MEM,SAC,Sacramento Kings,1,6,4,4/6,0.6667,1,1.0
+2026-27|MEM|SAS,2026-27,MEM,SAS,San Antonio Spurs,1,9,8,8/9,0.8889,0,0.0
 2026-27|MEM|UTA,2026-27,MEM,UTA,Utah Jazz,1,12,9,9/12,0.75,1,1.0
 2026-27|MIA|ATL,2026-27,MIA,ATL,Atlanta Hawks,1,3,3,3/3,1.0,0,0.0
 2026-27|MIA|CLE,2026-27,MIA,CLE,Cleveland Cavaliers,1,3,2,2/3,0.6667,0,0.0
@@ -2909,7 +2911,7 @@ key,season,home,team,team_name,games,q4_fta,q4_ftm,q4_line,q4_ft_pct,promos,rate
 2026-27|WAS|ORL,2026-27,WAS,ORL,Orlando Magic,2,7,6,6/7,0.8571,0,0.0
 2026-27|WAS|TOR,2026-27,WAS,TOR,Toronto Raptors,1,8,6,6/8,0.75,0,0.0
 All|ATL|BKN,All,ATL,BKN,Brooklyn Nets,6,35,24,24/35,0.6857,2,0.3333
-All|ATL|BOS,All,ATL,BOS,Boston Celtics,5,22,12,12/22,0.5455,1,0.2
+All|ATL|BOS,All,ATL,BOS,Boston Celtics,6,24,14,14/24,0.5833,1,0.1667
 All|ATL|CHA,All,ATL,CHA,Charlotte Hornets,7,46,40,40/46,0.8696,0,0.0
 All|ATL|CHI,All,ATL,CHI,Chicago Bulls,5,41,32,32/41,0.7805,0,0.0
 All|ATL|CLE,All,ATL,CLE,Cleveland Cavaliers,6,35,28,28/35,0.8,0,0.0
@@ -3339,7 +3341,7 @@ All|MEM|PHI,All,MEM,PHI,Philadelphia 76ers,3,15,13,13/15,0.8667,0,0.0
 All|MEM|PHX,All,MEM,PHX,Phoenix Suns,5,25,17,17/25,0.68,1,0.2
 All|MEM|POR,All,MEM,POR,Portland Trail Blazers,5,33,25,25/33,0.7576,0,0.0
 All|MEM|SAC,All,MEM,SAC,Sacramento Kings,6,31,22,22/31,0.7097,2,0.3333
-All|MEM|SAS,All,MEM,SAS,San Antonio Spurs,6,42,33,33/42,0.7857,2,0.3333
+All|MEM|SAS,All,MEM,SAS,San Antonio Spurs,7,51,41,41/51,0.8039,2,0.2857
 All|MEM|TOR,All,MEM,TOR,Toronto Raptors,3,20,14,14/20,0.7,0,0.0
 All|MEM|UTA,All,MEM,UTA,Utah Jazz,7,45,32,32/45,0.7111,2,0.2857
 All|MEM|WAS,All,MEM,WAS,Washington Wizards,3,19,15,15/19,0.7895,0,0.0
