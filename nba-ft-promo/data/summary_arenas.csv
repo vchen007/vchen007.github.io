@@ -89,63 +89,63 @@ key,season,home,home_name,arena,arena_note,games,q4_fta,q4_ftm,q4_line,q4_ft_pct
 2025-26|TOR,2025-26,TOR,Toronto Raptors,Scotiabank Arena,,41,244,185,185/244,0.7582,0.7829,-2.47,9,0.2195,5.7,0.139,9.0
 2025-26|UTA,2025-26,UTA,Utah Jazz,Delta Center,,41,345,267,267/345,0.7739,0.7813,-0.74,9,0.2195,7.6,0.1854,9.0
 2025-26|WAS,2025-26,WAS,Washington Wizards,Capital One Arena,,41,266,221,221/266,0.8308,0.7712,5.96,8,0.1951,6.3,0.1537,8.0
-2026-27|ATL,2026-27,ATL,Atlanta Hawks,State Farm Arena,,11,61,43,43/61,0.7049,0.7558,-5.08,2,0.1818,1.8,0.1636,7.5
-2026-27|BKN,2026-27,BKN,Brooklyn Nets,Barclays Center,,8,41,29,29/41,0.7073,0.8079,-10.06,2,0.25,0.7,0.0875,10.2
-2026-27|BOS,2026-27,BOS,Boston Celtics,TD Garden,,9,58,36,36/58,0.6207,0.7757,-15.5,4,0.4444,1.3,0.1444,18.2
-2026-27|CHA,2026-27,CHA,Charlotte Hornets,Spectrum Center,,11,63,49,49/63,0.7778,0.7973,-1.95,3,0.2727,1.3,0.1182,11.2
-2026-27|CHI,2026-27,CHI,Chicago Bulls,United Center,,12,84,70,70/84,0.8333,0.794,3.94,2,0.1667,1.6,0.1333,6.8
-2026-27|CLE,2026-27,CLE,Cleveland Cavaliers,Rocket Arena,,13,94,75,75/94,0.7979,0.7733,2.46,2,0.1538,2.1,0.1615,6.3
-2026-27|DAL,2026-27,DAL,Dallas Mavericks,American Airlines Center,,12,85,63,63/85,0.7412,0.7888,-4.76,3,0.25,1.8,0.15,10.2
-2026-27|DEN,2026-27,DEN,Denver Nuggets,Ball Arena,,9,68,48,48/68,0.7059,0.7667,-6.08,4,0.4444,1.7,0.1889,18.2
-2026-27|DET,2026-27,DET,Detroit Pistons,Little Caesars Arena,,11,79,64,64/79,0.8101,0.7944,1.57,4,0.3636,1.7,0.1545,14.9
-2026-27|GSW,2026-27,GSW,Golden State Warriors,Chase Center,,11,58,49,49/58,0.8448,0.8049,3.99,1,0.0909,1.1,0.1,3.7
-2026-27|HOU,2026-27,HOU,Houston Rockets,Toyota Center,,14,84,58,58/84,0.6905,0.7798,-8.93,3,0.2143,1.5,0.1071,8.8
-2026-27|IND,2026-27,IND,Indiana Pacers,Gainbridge Fieldhouse,,10,46,35,35/46,0.7609,0.7966,-3.57,0,0.0,0.8,0.08,0.0
-2026-27|LAC,2026-27,LAC,LA Clippers,Intuit Dome,,10,84,60,60/84,0.7143,0.7561,-4.18,3,0.3,2.0,0.2,12.3
-2026-27|LAL,2026-27,LAL,Los Angeles Lakers,Crypto.com Arena,,10,91,65,65/91,0.7143,0.7741,-5.98,1,0.1,2.0,0.2,4.1
-2026-27|MEM,2026-27,MEM,Memphis Grizzlies,FedExForum,,11,72,59,59/72,0.8194,0.7967,2.27,2,0.1818,1.4,0.1273,7.5
-2026-27|MIA,2026-27,MIA,Miami Heat,Kaseya Center,,11,88,66,66/88,0.75,0.7709,-2.09,3,0.2727,1.9,0.1727,11.2
-2026-27|MIL,2026-27,MIL,Milwaukee Bucks,Fiserv Forum,,13,99,79,79/99,0.798,0.7946,0.34,1,0.0769,1.9,0.1462,3.2
-2026-27|MIN,2026-27,MIN,Minnesota Timberwolves,Target Center,,14,81,66,66/81,0.8148,0.801,1.39,1,0.0714,1.4,0.1,2.9
-2026-27|NOP,2026-27,NOP,New Orleans Pelicans,Smoothie King Center,,14,136,104,104/136,0.7647,0.7902,-2.55,2,0.1429,2.8,0.2,5.9
-2026-27|NYK,2026-27,NYK,New York Knicks,Madison Square Garden,,13,105,74,74/105,0.7048,0.7914,-8.67,3,0.2308,1.9,0.1462,9.5
-2026-27|OKC,2026-27,OKC,Oklahoma City Thunder,Paycom Center,,10,51,39,39/51,0.7647,0.7838,-1.91,1,0.1,1.1,0.11,4.1
-2026-27|ORL,2026-27,ORL,Orlando Magic,Kia Center,,7,64,47,47/64,0.7344,0.7412,-0.68,2,0.2857,1.8,0.2571,11.7
-2026-27|PHI,2026-27,PHI,Philadelphia 76ers,Xfinity Mobile Arena,,13,75,55,55/75,0.7333,0.7892,-5.59,3,0.2308,1.3,0.1,9.5
-2026-27|PHX,2026-27,PHX,Phoenix Suns,Mortgage Matchup Center,,12,82,64,64/82,0.7805,0.7904,-1.0,3,0.25,1.6,0.1333,10.2
-2026-27|POR,2026-27,POR,Portland Trail Blazers,Moda Center,,11,83,63,63/83,0.759,0.7839,-2.48,1,0.0909,1.7,0.1545,3.7
-2026-27|SAC,2026-27,SAC,Sacramento Kings,Golden 1 Center,,13,104,85,85/104,0.8173,0.7708,4.65,2,0.1538,2.5,0.1923,6.3
-2026-27|SAS,2026-27,SAS,San Antonio Spurs,Frost Bank Center,,13,73,57,57/73,0.7808,0.7469,3.39,2,0.1538,2.0,0.1538,6.3
-2026-27|TOR,2026-27,TOR,Toronto Raptors,Scotiabank Arena,,12,100,88,88/100,0.88,0.8091,7.09,0,0.0,1.7,0.1417,0.0
-2026-27|UTA,2026-27,UTA,Utah Jazz,Delta Center,,13,102,81,81/102,0.7941,0.8072,-1.3,3,0.2308,1.8,0.1385,9.5
-2026-27|WAS,2026-27,WAS,Washington Wizards,Capital One Arena,,10,56,43,43/56,0.7679,0.8052,-3.73,1,0.1,1.0,0.1,4.1
-All|ATL,All,ATL,Atlanta Hawks,State Farm Arena,,133,850,659,659/850,0.7753,0.7806,-0.53,14,0.1053,18.2,0.1368,4.3
-All|BKN,All,BKN,Brooklyn Nets,Barclays Center,,131,816,632,632/816,0.7745,0.7831,-0.86,16,0.1221,17.6,0.1344,5.0
-All|BOS,All,BOS,Boston Celtics,TD Garden,,132,764,567,567/764,0.7421,0.7808,-3.87,19,0.1439,16.2,0.1227,5.9
-All|CHA,All,CHA,Charlotte Hornets,Spectrum Center,,134,787,623,623/787,0.7916,0.8006,-0.9,18,0.1343,14.3,0.1067,5.5
+2026-27|ATL,2026-27,ATL,Atlanta Hawks,State Farm Arena,,11,61,43,43/61,0.7049,0.7543,-4.94,2,0.1818,1.8,0.1636,7.5
+2026-27|BKN,2026-27,BKN,Brooklyn Nets,Barclays Center,,9,49,37,37/49,0.7551,0.8089,-5.38,2,0.2222,0.8,0.0889,9.1
+2026-27|BOS,2026-27,BOS,Boston Celtics,TD Garden,,9,58,36,36/58,0.6207,0.7793,-15.86,4,0.4444,1.3,0.1444,18.2
+2026-27|CHA,2026-27,CHA,Charlotte Hornets,Spectrum Center,,12,71,57,57/71,0.8028,0.795,0.79,3,0.25,1.4,0.1167,10.2
+2026-27|CHI,2026-27,CHI,Chicago Bulls,United Center,,12,84,70,70/84,0.8333,0.7944,3.89,2,0.1667,1.6,0.1333,6.8
+2026-27|CLE,2026-27,CLE,Cleveland Cavaliers,Rocket Arena,,13,94,75,75/94,0.7979,0.7761,2.18,2,0.1538,2.0,0.1538,6.3
+2026-27|DAL,2026-27,DAL,Dallas Mavericks,American Airlines Center,,13,86,64,64/86,0.7442,0.7894,-4.52,3,0.2308,1.7,0.1308,9.5
+2026-27|DEN,2026-27,DEN,Denver Nuggets,Ball Arena,,9,68,48,48/68,0.7059,0.7675,-6.16,4,0.4444,1.7,0.1889,18.2
+2026-27|DET,2026-27,DET,Detroit Pistons,Little Caesars Arena,,11,79,64,64/79,0.8101,0.7958,1.43,4,0.3636,1.6,0.1455,14.9
+2026-27|GSW,2026-27,GSW,Golden State Warriors,Chase Center,,12,73,60,60/73,0.8219,0.8048,1.71,1,0.0833,1.3,0.1083,3.4
+2026-27|HOU,2026-27,HOU,Houston Rockets,Toyota Center,,14,84,58,58/84,0.6905,0.7802,-8.97,3,0.2143,1.5,0.1071,8.8
+2026-27|IND,2026-27,IND,Indiana Pacers,Gainbridge Fieldhouse,,10,46,35,35/46,0.7609,0.7978,-3.7,0,0.0,0.8,0.08,0.0
+2026-27|LAC,2026-27,LAC,LA Clippers,Intuit Dome,,11,92,64,64/92,0.6957,0.7538,-5.81,4,0.3636,2.3,0.2091,14.9
+2026-27|LAL,2026-27,LAL,Los Angeles Lakers,Crypto.com Arena,,11,95,69,69/95,0.7263,0.7788,-5.25,1,0.0909,2.0,0.1818,3.7
+2026-27|MEM,2026-27,MEM,Memphis Grizzlies,FedExForum,,11,72,59,59/72,0.8194,0.7969,2.25,2,0.1818,1.4,0.1273,7.5
+2026-27|MIA,2026-27,MIA,Miami Heat,Kaseya Center,,12,95,73,73/95,0.7684,0.7736,-0.51,3,0.25,2.0,0.1667,10.2
+2026-27|MIL,2026-27,MIL,Milwaukee Bucks,Fiserv Forum,,14,106,85,85/106,0.8019,0.7922,0.96,1,0.0714,2.1,0.15,2.9
+2026-27|MIN,2026-27,MIN,Minnesota Timberwolves,Target Center,,14,81,66,66/81,0.8148,0.8023,1.25,1,0.0714,1.4,0.1,2.9
+2026-27|NOP,2026-27,NOP,New Orleans Pelicans,Smoothie King Center,,14,136,104,104/136,0.7647,0.793,-2.83,2,0.1429,2.7,0.1929,5.9
+2026-27|NYK,2026-27,NYK,New York Knicks,Madison Square Garden,,13,105,74,74/105,0.7048,0.7921,-8.74,3,0.2308,1.8,0.1385,9.5
+2026-27|OKC,2026-27,OKC,Oklahoma City Thunder,Paycom Center,,10,51,39,39/51,0.7647,0.7871,-2.24,1,0.1,1.0,0.1,4.1
+2026-27|ORL,2026-27,ORL,Orlando Magic,Kia Center,,8,70,52,52/70,0.7429,0.7489,-0.61,2,0.25,1.9,0.2375,10.2
+2026-27|PHI,2026-27,PHI,Philadelphia 76ers,Xfinity Mobile Arena,,14,79,58,58/79,0.7342,0.7844,-5.02,3,0.2143,1.5,0.1071,8.8
+2026-27|PHX,2026-27,PHX,Phoenix Suns,Mortgage Matchup Center,,13,91,71,71/91,0.7802,0.7833,-0.31,4,0.3077,2.0,0.1538,12.6
+2026-27|POR,2026-27,POR,Portland Trail Blazers,Moda Center,,11,83,63,63/83,0.759,0.7849,-2.59,1,0.0909,1.7,0.1545,3.7
+2026-27|SAC,2026-27,SAC,Sacramento Kings,Golden 1 Center,,14,110,90,90/110,0.8182,0.7647,5.35,2,0.1429,2.9,0.2071,5.9
+2026-27|SAS,2026-27,SAS,San Antonio Spurs,Frost Bank Center,,13,73,57,57/73,0.7808,0.749,3.18,2,0.1538,2.0,0.1538,6.3
+2026-27|TOR,2026-27,TOR,Toronto Raptors,Scotiabank Arena,,12,100,88,88/100,0.88,0.8108,6.92,0,0.0,1.6,0.1333,0.0
+2026-27|UTA,2026-27,UTA,Utah Jazz,Delta Center,,13,102,81,81/102,0.7941,0.8083,-1.42,3,0.2308,1.8,0.1385,9.5
+2026-27|WAS,2026-27,WAS,Washington Wizards,Capital One Arena,,11,58,45,45/58,0.7759,0.8045,-2.86,1,0.0909,1.1,0.1,3.7
+All|ATL,All,ATL,Atlanta Hawks,State Farm Arena,,133,850,659,659/850,0.7753,0.7805,-0.52,14,0.1053,18.3,0.1376,4.3
+All|BKN,All,BKN,Brooklyn Nets,Barclays Center,,132,824,640,640/824,0.7767,0.7834,-0.67,16,0.1212,17.7,0.1341,5.0
+All|BOS,All,BOS,Boston Celtics,TD Garden,,132,764,567,567/764,0.7421,0.7811,-3.89,19,0.1439,16.2,0.1227,5.9
+All|CHA,All,CHA,Charlotte Hornets,Spectrum Center,,135,795,631,631/795,0.7937,0.8004,-0.67,18,0.1333,14.4,0.1067,5.5
 All|CHI,All,CHI,Chicago Bulls,United Center,,135,864,664,664/864,0.7685,0.7835,-1.5,21,0.1556,18.5,0.137,6.4
-All|CLE,All,CLE,Cleveland Cavaliers,Rocket Arena,,135,847,688,688/847,0.8123,0.7868,2.55,18,0.1333,17.5,0.1296,5.5
-All|DAL,All,DAL,Dallas Mavericks,American Airlines Center,,134,794,601,601/794,0.7569,0.7839,-2.7,20,0.1493,16.3,0.1216,6.1
+All|CLE,All,CLE,Cleveland Cavaliers,Rocket Arena,,135,847,688,688/847,0.8123,0.7871,2.52,18,0.1333,17.4,0.1289,5.5
+All|DAL,All,DAL,Dallas Mavericks,American Airlines Center,,135,795,602,602/795,0.7572,0.784,-2.68,20,0.1481,16.3,0.1207,6.1
 All|DEN,All,DEN,Denver Nuggets,Ball Arena,,132,918,685,685/918,0.7462,0.7742,-2.8,26,0.197,21.0,0.1591,8.1
-All|DET,All,DET,Detroit Pistons,Little Caesars Arena,,132,979,766,766/979,0.7824,0.7831,-0.07,27,0.2045,20.7,0.1568,8.4
-All|GSW,All,GSW,Golden State Warriors,Chase Center,,134,794,618,618/794,0.7783,0.7834,-0.5,21,0.1567,17.1,0.1276,6.4
-All|HOU,All,HOU,Houston Rockets,Toyota Center,,137,934,680,680/934,0.7281,0.7804,-5.23,30,0.219,19.8,0.1445,9.0
-All|IND,All,IND,Indiana Pacers,Gainbridge Fieldhouse,,132,884,665,665/884,0.7523,0.7809,-2.87,17,0.1288,19.5,0.1477,5.3
-All|LAC,All,LAC,LA Clippers,Intuit Dome,Crypto.com Arena in 2023-24,133,811,608,608/811,0.7497,0.782,-3.23,25,0.188,17.4,0.1308,7.7
-All|LAL,All,LAL,Los Angeles Lakers,Crypto.com Arena,,133,725,559,559/725,0.771,0.7858,-1.48,14,0.1053,14.8,0.1113,4.3
-All|MEM,All,MEM,Memphis Grizzlies,FedExForum,,133,837,641,641/837,0.7658,0.7821,-1.63,21,0.1579,18.3,0.1376,6.5
-All|MIA,All,MIA,Miami Heat,Kaseya Center,,134,829,628,628/829,0.7575,0.7859,-2.84,22,0.1642,17.2,0.1284,6.7
-All|MIL,All,MIL,Milwaukee Bucks,Fiserv Forum,,136,967,761,761/967,0.787,0.7898,-0.28,25,0.1838,19.3,0.1419,7.5
-All|MIN,All,MIN,Minnesota Timberwolves,Target Center,,137,860,663,663/860,0.7709,0.7839,-1.29,22,0.1606,18.3,0.1336,6.6
-All|NOP,All,NOP,New Orleans Pelicans,Smoothie King Center,,136,927,716,716/927,0.7724,0.7849,-1.25,24,0.1765,19.5,0.1434,7.2
-All|NYK,All,NYK,New York Knicks,Madison Square Garden,,135,883,668,668/883,0.7565,0.7835,-2.7,27,0.2,18.9,0.14,8.2
-All|OKC,All,OKC,Oklahoma City Thunder,Paycom Center,,133,800,605,605/800,0.7562,0.7771,-2.08,24,0.1805,18.3,0.1376,7.4
-All|ORL,All,ORL,Orlando Magic,Kia Center,,128,813,627,627/813,0.7712,0.7865,-1.53,16,0.125,16.7,0.1305,5.1
-All|PHI,All,PHI,Philadelphia 76ers,Xfinity Mobile Arena,,136,814,633,633/814,0.7776,0.7836,-0.59,25,0.1838,16.8,0.1235,7.5
-All|PHX,All,PHX,Phoenix Suns,Mortgage Matchup Center,,135,923,696,696/923,0.7541,0.7882,-3.41,25,0.1852,18.4,0.1363,7.6
-All|POR,All,POR,Portland Trail Blazers,Moda Center,,134,894,718,718/894,0.8031,0.7845,1.86,15,0.1119,19.4,0.1448,4.6
-All|SAC,All,SAC,Sacramento Kings,Golden 1 Center,,136,935,755,755/935,0.8075,0.7821,2.54,15,0.1103,20.1,0.1478,4.5
-All|SAS,All,SAS,San Antonio Spurs,Frost Bank Center,,134,742,579,579/742,0.7803,0.7869,-0.66,22,0.1642,15.3,0.1142,6.7
-All|TOR,All,TOR,Toronto Raptors,Scotiabank Arena,,135,811,638,638/811,0.7867,0.7846,0.21,18,0.1333,17.3,0.1281,5.5
-All|UTA,All,UTA,Utah Jazz,Delta Center,,136,991,754,754/991,0.7608,0.7874,-2.65,27,0.1985,20.8,0.1529,8.1
-All|WAS,All,WAS,Washington Wizards,Capital One Arena,,132,923,729,729/923,0.7898,0.7794,1.04,19,0.1439,20.3,0.1538,5.9
+All|DET,All,DET,Detroit Pistons,Little Caesars Arena,,132,979,766,766/979,0.7824,0.7832,-0.08,27,0.2045,20.7,0.1568,8.4
+All|GSW,All,GSW,Golden State Warriors,Chase Center,,135,809,629,629/809,0.7775,0.7838,-0.62,21,0.1556,17.4,0.1289,6.4
+All|HOU,All,HOU,Houston Rockets,Toyota Center,,137,934,680,680/934,0.7281,0.7804,-5.24,30,0.219,19.8,0.1445,9.0
+All|IND,All,IND,Indiana Pacers,Gainbridge Fieldhouse,,132,884,665,665/884,0.7523,0.781,-2.87,17,0.1288,19.5,0.1477,5.3
+All|LAC,All,LAC,LA Clippers,Intuit Dome,Crypto.com Arena in 2023-24,134,819,612,612/819,0.7473,0.7814,-3.42,26,0.194,17.6,0.1313,8.0
+All|LAL,All,LAL,Los Angeles Lakers,Crypto.com Arena,,134,729,563,563/729,0.7723,0.7863,-1.4,14,0.1045,14.8,0.1104,4.3
+All|MEM,All,MEM,Memphis Grizzlies,FedExForum,,133,837,641,641/837,0.7658,0.7822,-1.63,21,0.1579,18.3,0.1376,6.5
+All|MIA,All,MIA,Miami Heat,Kaseya Center,,135,836,635,635/836,0.7596,0.7861,-2.65,22,0.163,17.3,0.1281,6.7
+All|MIL,All,MIL,Milwaukee Bucks,Fiserv Forum,,137,974,767,767/974,0.7875,0.7895,-0.21,25,0.1825,19.5,0.1423,7.5
+All|MIN,All,MIN,Minnesota Timberwolves,Target Center,,137,860,663,663/860,0.7709,0.784,-1.31,22,0.1606,18.3,0.1336,6.6
+All|NOP,All,NOP,New Orleans Pelicans,Smoothie King Center,,136,927,716,716/927,0.7724,0.7853,-1.29,24,0.1765,19.4,0.1426,7.2
+All|NYK,All,NYK,New York Knicks,Madison Square Garden,,135,883,668,668/883,0.7565,0.7836,-2.71,27,0.2,18.9,0.14,8.2
+All|OKC,All,OKC,Oklahoma City Thunder,Paycom Center,,133,800,605,605/800,0.7562,0.7773,-2.11,24,0.1805,18.3,0.1376,7.4
+All|ORL,All,ORL,Orlando Magic,Kia Center,,129,819,632,632/819,0.7717,0.7868,-1.52,16,0.124,16.8,0.1302,5.1
+All|PHI,All,PHI,Philadelphia 76ers,Xfinity Mobile Arena,,137,818,636,636/818,0.7775,0.7831,-0.56,25,0.1825,17.1,0.1248,7.5
+All|PHX,All,PHX,Phoenix Suns,Mortgage Matchup Center,,136,932,703,703/932,0.7543,0.7875,-3.32,26,0.1912,18.8,0.1382,7.8
+All|POR,All,POR,Portland Trail Blazers,Moda Center,,134,894,718,718/894,0.8031,0.7846,1.85,15,0.1119,19.4,0.1448,4.6
+All|SAC,All,SAC,Sacramento Kings,Golden 1 Center,,137,941,760,760/941,0.8077,0.7813,2.63,15,0.1095,20.4,0.1489,4.5
+All|SAS,All,SAS,San Antonio Spurs,Frost Bank Center,,134,742,579,579/742,0.7803,0.7871,-0.68,22,0.1642,15.3,0.1142,6.7
+All|TOR,All,TOR,Toronto Raptors,Scotiabank Arena,,135,811,638,638/811,0.7867,0.7848,0.19,18,0.1333,17.3,0.1281,5.5
+All|UTA,All,UTA,Utah Jazz,Delta Center,,136,991,754,754/991,0.7608,0.7875,-2.66,27,0.1985,20.8,0.1529,8.1
+All|WAS,All,WAS,Washington Wizards,Capital One Arena,,133,925,731,731/925,0.7903,0.7794,1.09,19,0.1429,20.3,0.1526,5.9
