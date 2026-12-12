@@ -44,10 +44,10 @@
    "sha256": "6f1e87c811e471ba3a09e60c21d2a0b1f269193f095126ed5020027ac1e5822f"
   },
   "model_info": {
-   "blob": "6dd5810704c67c893914688f7a9f82a0",
+   "blob": "b373884a2e517eaf9730f950f4a5f5f9",
    "bytes": 285,
    "file": "model_info.json",
-   "sha256": "12d97662e356fdcec8f45989407dce891c8cb6f7500a8ab84fe201b4784a5bc7"
+   "sha256": "896a41479103b84a3ca1838710b1ab56c4cfa44220db0cc4d1ed5c08fd646cb4"
   },
   "models": {
    "blob": "bebcb2522e6ca641fc8f36b3ac641c5c",
@@ -68,10 +68,10 @@
    "sha256": "ef72aee9774f3e2ff5a539847819e3f6f83ee1892358645d9496800f499923a9"
   },
   "upcoming": {
-   "blob": "6641a27392766fe37c31c6f72a4b5496",
+   "blob": "2c2354e184a1165a99e13d679c5f69f6",
    "bytes": 354295,
    "file": "upcoming.json",
-   "sha256": "794945cc592964c9db264738270b5f0a5955570a859a0faafae654c064064589"
+   "sha256": "a83c74bdb51ca98dec88d1cb1d33b205b049f57620c1d4a6a2170ea86ca6d6de"
   },
   "visitors": {
    "blob": "8ac5c79775d29e80a6ba57ff2a78e6c1",

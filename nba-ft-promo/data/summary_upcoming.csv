@@ -43,12 +43,12 @@ game_id,start_utc,date,time_et,home,home_name,away,away_name,arena,note,prob,exp
 401910131,2026-12-18T00:00Z,2026-12-17,7:00 PM,PHI,Philadelphia 76ers,DAL,Dallas Mavericks,Xfinity Mobile Arena,,0.1745,2.82,0.7715,0.959,D. Gafford (68%),0.191,P. Washington (71%),0.134,327
 401910132,2026-12-18T02:00Z,2026-12-17,9:00 PM,DEN,Denver Nuggets,ATL,Atlanta Hawks,Ball Arena,,0.1341,2.57,0.7925,0.941,J. Johnson (79%),0.269,O. Okongwu (75%),0.16,658
 401910133,2026-12-19T00:00Z,2026-12-18,7:00 PM,CHA,Charlotte Hornets,OKC,Oklahoma City Thunder,Spectrum Center,,0.1306,2.46,0.7957,0.941,A. Mara (61%),0.273,I. Hartenstein (66%),0.116,692
-401910134,2026-12-19T00:00Z,2026-12-18,7:00 PM,MIA,Miami Heat,LAC,LA Clippers,Kaseya Center,,0.121,2.7,0.8077,1.084,B. Miller (77%),0.169,D. Jones Jr. (73%),0.154,762
 401910135,2026-12-19T00:00Z,2026-12-18,7:00 PM,WAS,Washington Wizards,NYK,New York Knicks,Capital One Arena,,0.0919,1.85,0.797,0.974,J. Brunson (83%),0.178,J. Hart (71%),0.135,863
+401910139,2026-12-19T00:00Z,2026-12-18,7:00 PM,TOR,Toronto Raptors,GSW,Golden State Warriors,Scotiabank Arena,,0.1622,3.55,0.8031,1.317,Y. Lendeborg (75%),0.17,B. Williams (80%),0.15,451
 401910136,2026-12-19T00:30Z,2026-12-18,7:30 PM,BOS,Boston Celtics,UTA,Utah Jazz,TD Garden,,0.1625,3.05,0.7899,0.956,J. Nurkic (59%),0.172,J. Hayes (68%),0.16,447
 401910137,2026-12-19T00:30Z,2026-12-18,7:30 PM,BKN,Brooklyn Nets,ORL,Orlando Magic,Barclays Center,,0.1308,3.48,0.8221,1.121,A. Black (74%),0.3,F. Wagner (83%),0.215,687
 401910138,2026-12-19T00:30Z,2026-12-18,7:30 PM,DET,Detroit Pistons,CLE,Cleveland Cavaliers,Little Caesars Arena,,0.1949,3.86,0.7881,1.019,J. Allen (71%),0.258,E. Mobley (62%),0.14,170
-401910139,2026-12-19T00:30Z,2026-12-18,7:30 PM,TOR,Toronto Raptors,GSW,Golden State Warriors,Scotiabank Arena,,0.1622,3.55,0.8031,1.317,Y. Lendeborg (75%),0.17,B. Williams (80%),0.15,451
+401910134,2026-12-19T01:00Z,2026-12-18,8:00 PM,MIA,Miami Heat,LAC,LA Clippers,Kaseya Center,,0.121,2.7,0.8077,1.084,B. Miller (77%),0.169,D. Jones Jr. (73%),0.154,762
 401910140,2026-12-19T01:00Z,2026-12-18,8:00 PM,MEM,Memphis Grizzlies,HOU,Houston Rockets,FedExForum,,0.1798,3.03,0.7686,0.968,A. Sengun (70%),0.381,A. Thompson (76%),0.133,269
 401910141,2026-12-19T01:00Z,2026-12-18,8:00 PM,MIL,Milwaukee Bucks,PHX,Phoenix Suns,Fiserv Forum,,0.1662,2.64,0.7779,1.18,O. Ighodaro (48%),0.204,R. Fleming (63%),0.191,411
 401910142,2026-12-19T01:00Z,2026-12-18,8:00 PM,MIN,Minnesota Timberwolves,LAL,Los Angeles Lakers,Target Center,,0.2083,3.77,0.78,0.915,W. Kessler (61%),0.447,L. Doncic (80%),0.098,117
