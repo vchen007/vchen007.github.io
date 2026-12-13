@@ -2653,6 +2653,7 @@ key,season,home,team,team_name,games,q4_fta,q4_ftm,q4_line,q4_ft_pct,promos,rate
 2026-27|CLE|BKN,2026-27,CLE,BKN,Brooklyn Nets,1,7,6,6/7,0.8571,0,0.0
 2026-27|CLE|CHI,2026-27,CLE,CHI,Chicago Bulls,1,5,4,4/5,0.8,0,0.0
 2026-27|CLE|DAL,2026-27,CLE,DAL,Dallas Mavericks,1,5,4,4/5,0.8,0,0.0
+2026-27|CLE|GSW,2026-27,CLE,GSW,Golden State Warriors,1,6,5,5/6,0.8333,0,0.0
 2026-27|CLE|IND,2026-27,CLE,IND,Indiana Pacers,2,23,18,18/23,0.7826,1,0.5
 2026-27|CLE|MEM,2026-27,CLE,MEM,Memphis Grizzlies,1,8,7,7/8,0.875,0,0.0
 2026-27|CLE|MIA,2026-27,CLE,MIA,Miami Heat,1,11,10,10/11,0.9091,0,0.0
@@ -2750,6 +2751,7 @@ key,season,home,team,team_name,games,q4_fta,q4_ftm,q4_line,q4_ft_pct,promos,rate
 2026-27|MEM|IND,2026-27,MEM,IND,Indiana Pacers,1,4,3,3/4,0.75,0,0.0
 2026-27|MEM|LAC,2026-27,MEM,LAC,LA Clippers,1,17,14,14/17,0.8235,0,0.0
 2026-27|MEM|LAL,2026-27,MEM,LAL,Los Angeles Lakers,1,2,2,2/2,1.0,0,0.0
+2026-27|MEM|MIL,2026-27,MEM,MIL,Milwaukee Bucks,1,4,4,4/4,1.0,0,0.0
 2026-27|MEM|NOP,2026-27,MEM,NOP,New Orleans Pelicans,1,0,0,0/0,,0,0.0
 2026-27|MEM|OKC,2026-27,MEM,OKC,Oklahoma City Thunder,1,5,5,5/5,1.0,0,0.0
 2026-27|MEM|SAC,2026-27,MEM,SAC,Sacramento Kings,1,6,4,4/6,0.6667,1,1.0
@@ -2763,6 +2765,7 @@ key,season,home,team,team_name,games,q4_fta,q4_ftm,q4_line,q4_ft_pct,promos,rate
 2026-27|MIA|IND,2026-27,MIA,IND,Indiana Pacers,1,13,9,9/13,0.6923,0,0.0
 2026-27|MIA|MIL,2026-27,MIA,MIL,Milwaukee Bucks,1,14,13,13/14,0.9286,0,0.0
 2026-27|MIA|MIN,2026-27,MIA,MIN,Minnesota Timberwolves,1,11,6,6/11,0.5455,1,1.0
+2026-27|MIA|NYK,2026-27,MIA,NYK,New York Knicks,1,5,3,3/5,0.6,0,0.0
 2026-27|MIA|OKC,2026-27,MIA,OKC,Oklahoma City Thunder,1,5,5,5/5,1.0,0,0.0
 2026-27|MIA|WAS,2026-27,MIA,WAS,Washington Wizards,1,4,1,1/4,0.25,1,1.0
 2026-27|MIL|ATL,2026-27,MIL,ATL,Atlanta Hawks,1,15,11,11/15,0.7333,1,1.0
@@ -2841,6 +2844,7 @@ key,season,home,team,team_name,games,q4_fta,q4_ftm,q4_line,q4_ft_pct,promos,rate
 2026-27|PHI|MIA,2026-27,PHI,MIA,Miami Heat,1,3,2,2/3,0.6667,0,0.0
 2026-27|PHI|MIL,2026-27,PHI,MIL,Milwaukee Bucks,2,11,9,9/11,0.8182,0,0.0
 2026-27|PHI|NYK,2026-27,PHI,NYK,New York Knicks,1,4,2,2/4,0.5,0,0.0
+2026-27|PHI|ORL,2026-27,PHI,ORL,Orlando Magic,1,2,2,2/2,1.0,0,0.0
 2026-27|PHI|POR,2026-27,PHI,POR,Portland Trail Blazers,1,2,0,0/2,0.0,1,1.0
 2026-27|PHI|TOR,2026-27,PHI,TOR,Toronto Raptors,1,10,8,8/10,0.8,0,0.0
 2026-27|PHX|CHA,2026-27,PHX,CHA,Charlotte Hornets,1,7,5,5/7,0.7143,0,0.0
@@ -2850,11 +2854,13 @@ key,season,home,team,team_name,games,q4_fta,q4_ftm,q4_line,q4_ft_pct,promos,rate
 2026-27|PHX|HOU,2026-27,PHX,HOU,Houston Rockets,1,2,2,2/2,1.0,0,0.0
 2026-27|PHX|LAC,2026-27,PHX,LAC,LA Clippers,2,10,8,8/10,0.8,0,0.0
 2026-27|PHX|LAL,2026-27,PHX,LAL,Los Angeles Lakers,1,11,9,9/11,0.8182,0,0.0
+2026-27|PHX|MIN,2026-27,PHX,MIN,Minnesota Timberwolves,1,14,6,6/14,0.4286,1,1.0
 2026-27|PHX|OKC,2026-27,PHX,OKC,Oklahoma City Thunder,1,9,7,7/9,0.7778,1,1.0
 2026-27|PHX|ORL,2026-27,PHX,ORL,Orlando Magic,1,0,0,0/0,,0,0.0
 2026-27|PHX|POR,2026-27,PHX,POR,Portland Trail Blazers,1,15,10,10/15,0.6667,1,1.0
 2026-27|PHX|SAC,2026-27,PHX,SAC,Sacramento Kings,1,9,7,7/9,0.7778,1,1.0
 2026-27|PHX|SAS,2026-27,PHX,SAS,San Antonio Spurs,1,6,5,5/6,0.8333,0,0.0
+2026-27|POR|ATL,2026-27,POR,ATL,Atlanta Hawks,1,4,4,4/4,1.0,0,0.0
 2026-27|POR|GSW,2026-27,POR,GSW,Golden State Warriors,1,5,4,4/5,0.8,0,0.0
 2026-27|POR|MEM,2026-27,POR,MEM,Memphis Grizzlies,2,10,9,9/10,0.9,0,0.0
 2026-27|POR|MIN,2026-27,POR,MIN,Minnesota Timberwolves,1,10,3,3/10,0.3,1,1.0
@@ -2898,7 +2904,7 @@ key,season,home,team,team_name,games,q4_fta,q4_ftm,q4_line,q4_ft_pct,promos,rate
 2026-27|TOR|ORL,2026-27,TOR,ORL,Orlando Magic,2,12,12,12/12,1.0,0,0.0
 2026-27|TOR|WAS,2026-27,TOR,WAS,Washington Wizards,1,13,8,8/13,0.6154,0,0.0
 2026-27|UTA|DAL,2026-27,UTA,DAL,Dallas Mavericks,1,4,3,3/4,0.75,0,0.0
-2026-27|UTA|DEN,2026-27,UTA,DEN,Denver Nuggets,1,7,6,6/7,0.8571,0,0.0
+2026-27|UTA|DEN,2026-27,UTA,DEN,Denver Nuggets,2,9,8,8/9,0.8889,0,0.0
 2026-27|UTA|LAL,2026-27,UTA,LAL,Los Angeles Lakers,1,14,10,10/14,0.7143,1,1.0
 2026-27|UTA|MEM,2026-27,UTA,MEM,Memphis Grizzlies,1,6,6,6/6,1.0,0,0.0
 2026-27|UTA|MIA,2026-27,UTA,MIA,Miami Heat,1,13,9,9/13,0.6923,1,1.0
@@ -2910,7 +2916,7 @@ key,season,home,team,team_name,games,q4_fta,q4_ftm,q4_line,q4_ft_pct,promos,rate
 2026-27|UTA|SAS,2026-27,UTA,SAS,San Antonio Spurs,2,13,11,11/13,0.8462,0,0.0
 2026-27|WAS|ATL,2026-27,WAS,ATL,Atlanta Hawks,1,3,3,3/3,1.0,0,0.0
 2026-27|WAS|BOS,2026-27,WAS,BOS,Boston Celtics,1,11,7,7/11,0.6364,0,0.0
-2026-27|WAS|CHA,2026-27,WAS,CHA,Charlotte Hornets,1,4,1,1/4,0.25,1,1.0
+2026-27|WAS|CHA,2026-27,WAS,CHA,Charlotte Hornets,2,10,6,6/10,0.6,1,0.5
 2026-27|WAS|DET,2026-27,WAS,DET,Detroit Pistons,1,10,9,9/10,0.9,0,0.0
 2026-27|WAS|HOU,2026-27,WAS,HOU,Houston Rockets,1,5,4,4/5,0.8,0,0.0
 2026-27|WAS|IND,2026-27,WAS,IND,Indiana Pacers,1,2,2,2/2,1.0,0,0.0
@@ -3071,7 +3077,7 @@ All|CLE|CHI,All,CLE,CHI,Chicago Bulls,7,51,43,43/51,0.8431,0,0.0
 All|CLE|DAL,All,CLE,DAL,Dallas Mavericks,4,18,14,14/18,0.7778,0,0.0
 All|CLE|DEN,All,CLE,DEN,Denver Nuggets,3,21,16,16/21,0.7619,0,0.0
 All|CLE|DET,All,CLE,DET,Detroit Pistons,6,41,36,36/41,0.878,0,0.0
-All|CLE|GSW,All,CLE,GSW,Golden State Warriors,3,15,11,11/15,0.7333,1,0.3333
+All|CLE|GSW,All,CLE,GSW,Golden State Warriors,4,21,16,16/21,0.7619,1,0.25
 All|CLE|HOU,All,CLE,HOU,Houston Rockets,3,36,30,30/36,0.8333,0,0.0
 All|CLE|IND,All,CLE,IND,Indiana Pacers,8,46,39,39/46,0.8478,1,0.125
 All|CLE|LAC,All,CLE,LAC,LA Clippers,3,16,10,10/16,0.625,1,0.3333
@@ -3339,7 +3345,7 @@ All|MEM|IND,All,MEM,IND,Indiana Pacers,4,32,24,24/32,0.75,1,0.25
 All|MEM|LAC,All,MEM,LAC,LA Clippers,6,42,35,35/42,0.8333,0,0.0
 All|MEM|LAL,All,MEM,LAL,Los Angeles Lakers,6,58,46,46/58,0.7931,2,0.3333
 All|MEM|MIA,All,MEM,MIA,Miami Heat,3,22,18,18/22,0.8182,1,0.3333
-All|MEM|MIL,All,MEM,MIL,Milwaukee Bucks,3,16,11,11/16,0.6875,1,0.3333
+All|MEM|MIL,All,MEM,MIL,Milwaukee Bucks,4,20,15,15/20,0.75,1,0.25
 All|MEM|MIN,All,MEM,MIN,Minnesota Timberwolves,6,32,26,26/32,0.8125,0,0.0
 All|MEM|NOP,All,MEM,NOP,New Orleans Pelicans,7,42,32,32/42,0.7619,1,0.1429
 All|MEM|NYK,All,MEM,NYK,New York Knicks,3,11,8,8/11,0.7273,0,0.0
@@ -3371,7 +3377,7 @@ All|MIA|MEM,All,MIA,MEM,Memphis Grizzlies,3,13,11,11/13,0.8462,0,0.0
 All|MIA|MIL,All,MIA,MIL,Milwaukee Bucks,6,47,40,40/47,0.8511,1,0.1667
 All|MIA|MIN,All,MIA,MIN,Minnesota Timberwolves,4,36,25,25/36,0.6944,2,0.5
 All|MIA|NOP,All,MIA,NOP,New Orleans Pelicans,3,14,11,11/14,0.7857,0,0.0
-All|MIA|NYK,All,MIA,NYK,New York Knicks,5,22,17,17/22,0.7727,0,0.0
+All|MIA|NYK,All,MIA,NYK,New York Knicks,6,27,20,20/27,0.7407,0,0.0
 All|MIA|OKC,All,MIA,OKC,Oklahoma City Thunder,4,28,22,22/28,0.7857,0,0.0
 All|MIA|ORL,All,MIA,ORL,Orlando Magic,6,26,18,18/26,0.6923,1,0.1667
 All|MIA|PHI,All,MIA,PHI,Philadelphia 76ers,5,26,15,15/26,0.5769,2,0.4
@@ -3577,7 +3583,7 @@ All|PHI|MIN,All,PHI,MIN,Minnesota Timberwolves,3,22,16,16/22,0.7273,1,0.3333
 All|PHI|NOP,All,PHI,NOP,New Orleans Pelicans,3,20,15,15/20,0.75,1,0.3333
 All|PHI|NYK,All,PHI,NYK,New York Knicks,7,44,28,28/44,0.6364,3,0.4286
 All|PHI|OKC,All,PHI,OKC,Oklahoma City Thunder,3,18,16,16/18,0.8889,0,0.0
-All|PHI|ORL,All,PHI,ORL,Orlando Magic,5,25,22,22/25,0.88,0,0.0
+All|PHI|ORL,All,PHI,ORL,Orlando Magic,6,27,24,24/27,0.8889,0,0.0
 All|PHI|PHX,All,PHI,PHX,Phoenix Suns,3,23,20,20/23,0.8696,0,0.0
 All|PHI|POR,All,PHI,POR,Portland Trail Blazers,4,15,10,10/15,0.6667,2,0.5
 All|PHI|SAC,All,PHI,SAC,Sacramento Kings,3,18,15,15/18,0.8333,0,0.0
@@ -3602,7 +3608,7 @@ All|PHX|LAL,All,PHX,LAL,Los Angeles Lakers,8,57,42,42/57,0.7368,0,0.0
 All|PHX|MEM,All,PHX,MEM,Memphis Grizzlies,5,50,39,39/50,0.78,1,0.2
 All|PHX|MIA,All,PHX,MIA,Miami Heat,3,14,11,11/14,0.7857,0,0.0
 All|PHX|MIL,All,PHX,MIL,Milwaukee Bucks,3,33,18,18/33,0.5455,2,0.6667
-All|PHX|MIN,All,PHX,MIN,Minnesota Timberwolves,5,48,37,37/48,0.7708,2,0.4
+All|PHX|MIN,All,PHX,MIN,Minnesota Timberwolves,6,62,43,43/62,0.6935,3,0.5
 All|PHX|NOP,All,PHX,NOP,New Orleans Pelicans,5,37,29,29/37,0.7838,1,0.2
 All|PHX|NYK,All,PHX,NYK,New York Knicks,3,21,16,16/21,0.7619,1,0.3333
 All|PHX|OKC,All,PHX,OKC,Oklahoma City Thunder,6,41,33,33/41,0.8049,1,0.1667
@@ -3614,7 +3620,7 @@ All|PHX|SAS,All,PHX,SAS,San Antonio Spurs,7,47,34,34/47,0.7234,1,0.1429
 All|PHX|TOR,All,PHX,TOR,Toronto Raptors,3,21,16,16/21,0.7619,0,0.0
 All|PHX|UTA,All,PHX,UTA,Utah Jazz,6,38,25,25/38,0.6579,1,0.1667
 All|PHX|WAS,All,PHX,WAS,Washington Wizards,3,19,17,17/19,0.8947,0,0.0
-All|POR|ATL,All,POR,ATL,Atlanta Hawks,3,24,17,17/24,0.7083,1,0.3333
+All|POR|ATL,All,POR,ATL,Atlanta Hawks,4,28,21,21/28,0.75,1,0.25
 All|POR|BKN,All,POR,BKN,Brooklyn Nets,3,24,20,20/24,0.8333,0,0.0
 All|POR|BOS,All,POR,BOS,Boston Celtics,3,13,8,8/13,0.6154,1,0.3333
 All|POR|CHA,All,POR,CHA,Charlotte Hornets,3,18,16,16/18,0.8889,0,0.0
@@ -3737,7 +3743,7 @@ All|UTA|CHA,All,UTA,CHA,Charlotte Hornets,3,25,17,17/25,0.68,2,0.6667
 All|UTA|CHI,All,UTA,CHI,Chicago Bulls,3,12,11,11/12,0.9167,0,0.0
 All|UTA|CLE,All,UTA,CLE,Cleveland Cavaliers,3,18,17,17/18,0.9444,0,0.0
 All|UTA|DAL,All,UTA,DAL,Dallas Mavericks,7,31,21,21/31,0.6774,0,0.0
-All|UTA|DEN,All,UTA,DEN,Denver Nuggets,7,64,54,54/64,0.8438,1,0.1429
+All|UTA|DEN,All,UTA,DEN,Denver Nuggets,8,66,56,56/66,0.8485,1,0.125
 All|UTA|DET,All,UTA,DET,Detroit Pistons,3,23,19,19/23,0.8261,1,0.3333
 All|UTA|GSW,All,UTA,GSW,Golden State Warriors,6,52,37,37/52,0.7115,1,0.1667
 All|UTA|HOU,All,UTA,HOU,Houston Rockets,6,55,44,44/55,0.8,0,0.0
@@ -3762,7 +3768,7 @@ All|UTA|WAS,All,UTA,WAS,Washington Wizards,3,13,8,8/13,0.6154,1,0.3333
 All|WAS|ATL,All,WAS,ATL,Atlanta Hawks,7,55,43,43/55,0.7818,1,0.1429
 All|WAS|BKN,All,WAS,BKN,Brooklyn Nets,6,39,35,35/39,0.8974,0,0.0
 All|WAS|BOS,All,WAS,BOS,Boston Celtics,7,37,28,28/37,0.7568,0,0.0
-All|WAS|CHA,All,WAS,CHA,Charlotte Hornets,7,47,32,32/47,0.6809,4,0.5714
+All|WAS|CHA,All,WAS,CHA,Charlotte Hornets,8,53,37,37/53,0.6981,4,0.5
 All|WAS|CHI,All,WAS,CHI,Chicago Bulls,5,45,33,33/45,0.7333,0,0.0
 All|WAS|CLE,All,WAS,CLE,Cleveland Cavaliers,6,52,41,41/52,0.7885,2,0.3333
 All|WAS|DAL,All,WAS,DAL,Dallas Mavericks,3,27,18,18/27,0.6667,1,0.3333
