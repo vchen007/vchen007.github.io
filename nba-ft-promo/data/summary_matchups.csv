@@ -2667,6 +2667,7 @@ key,season,home,team,team_name,games,q4_fta,q4_ftm,q4_line,q4_ft_pct,promos,rate
 2026-27|CLE|OKC,2026-27,CLE,OKC,Oklahoma City Thunder,1,5,5,5/5,1.0,0,0.0
 2026-27|CLE|ORL,2026-27,CLE,ORL,Orlando Magic,1,12,9,9/12,0.75,0,0.0
 2026-27|CLE|PHI,2026-27,CLE,PHI,Philadelphia 76ers,1,10,6,6/10,0.6,1,1.0
+2026-27|CLE|SAS,2026-27,CLE,SAS,San Antonio Spurs,1,9,5,5/9,0.5556,1,1.0
 2026-27|CLE|WAS,2026-27,CLE,WAS,Washington Wizards,1,2,2,2/2,1.0,0,0.0
 2026-27|DAL|BKN,2026-27,DAL,BKN,Brooklyn Nets,1,6,5,5/6,0.8333,0,0.0
 2026-27|DAL|BOS,2026-27,DAL,BOS,Boston Celtics,1,9,4,4/9,0.4444,1,1.0
@@ -2873,6 +2874,7 @@ key,season,home,team,team_name,games,q4_fta,q4_ftm,q4_line,q4_ft_pct,promos,rate
 2026-27|PHX|SAC,2026-27,PHX,SAC,Sacramento Kings,1,9,7,7/9,0.7778,1,1.0
 2026-27|PHX|SAS,2026-27,PHX,SAS,San Antonio Spurs,1,6,5,5/6,0.8333,0,0.0
 2026-27|POR|ATL,2026-27,POR,ATL,Atlanta Hawks,1,4,4,4/4,1.0,0,0.0
+2026-27|POR|DEN,2026-27,POR,DEN,Denver Nuggets,1,14,12,12/14,0.8571,0,0.0
 2026-27|POR|GSW,2026-27,POR,GSW,Golden State Warriors,1,5,4,4/5,0.8,0,0.0
 2026-27|POR|MEM,2026-27,POR,MEM,Memphis Grizzlies,2,10,9,9/10,0.9,0,0.0
 2026-27|POR|MIN,2026-27,POR,MIN,Minnesota Timberwolves,1,10,3,3/10,0.3,1,1.0
@@ -3107,7 +3109,7 @@ All|CLE|PHI,All,CLE,PHI,Philadelphia 76ers,6,35,24,24/35,0.6857,2,0.3333
 All|CLE|PHX,All,CLE,PHX,Phoenix Suns,3,10,10,10/10,1.0,0,0.0
 All|CLE|POR,All,CLE,POR,Portland Trail Blazers,3,19,19,19/19,1.0,0,0.0
 All|CLE|SAC,All,CLE,SAC,Sacramento Kings,3,21,16,16/21,0.7619,2,0.6667
-All|CLE|SAS,All,CLE,SAS,San Antonio Spurs,3,20,15,15/20,0.75,1,0.3333
+All|CLE|SAS,All,CLE,SAS,San Antonio Spurs,4,29,20,20/29,0.6897,2,0.5
 All|CLE|TOR,All,CLE,TOR,Toronto Raptors,5,37,28,28/37,0.7568,1,0.2
 All|CLE|UTA,All,CLE,UTA,Utah Jazz,3,39,32,32/39,0.8205,1,0.3333
 All|CLE|WAS,All,CLE,WAS,Washington Wizards,7,22,18,18/22,0.8182,0,0.0
@@ -3640,7 +3642,7 @@ All|POR|CHA,All,POR,CHA,Charlotte Hornets,3,18,16,16/18,0.8889,0,0.0
 All|POR|CHI,All,POR,CHI,Chicago Bulls,3,24,17,17/24,0.7083,1,0.3333
 All|POR|CLE,All,POR,CLE,Cleveland Cavaliers,3,10,9,9/10,0.9,0,0.0
 All|POR|DAL,All,POR,DAL,Dallas Mavericks,6,40,34,34/40,0.85,0,0.0
-All|POR|DEN,All,POR,DEN,Denver Nuggets,6,38,28,28/38,0.7368,0,0.0
+All|POR|DEN,All,POR,DEN,Denver Nuggets,7,52,40,40/52,0.7692,0,0.0
 All|POR|DET,All,POR,DET,Detroit Pistons,3,35,24,24/35,0.6857,2,0.6667
 All|POR|GSW,All,POR,GSW,Golden State Warriors,7,52,44,44/52,0.8462,0,0.0
 All|POR|HOU,All,POR,HOU,Houston Rockets,5,45,34,34/45,0.7556,1,0.2
